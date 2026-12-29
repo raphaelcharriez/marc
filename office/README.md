@@ -12,6 +12,8 @@ Before each session run `git pull --ff-only` from the checkout. Without Git, [do
 1. Open [Office00](../marc/v8/V8.4/Office00/) and read [Prompts.md](../marc/v8/V8.4/Office00/Prompts.md). Check the actual printer and material against Settings.csv.
 2. Import 00-Fit84-PETG.3mf at 100%. Check five objects against Dimensions.csv, then preview every layer. Skip duplicate STLs.
 3. Print [Bench.pdf](../marc/v8/V8.4/Office00/Bench.pdf) for the bench. Test cooled parts, log results in Start.html and export CSV. Browser storage stays on that computer.
+   - **623 bearing** — Record the fit and compare free rotation before and after seating. Stop if the bearing binds or the coupon splits.
+   - **M3 ring** — Nominal wall is (4.60 − 3.28) / 2 = 0.66 mm. Inspect the sliced wall for gaps. After brim removal, record OD, bore and thickness. Check contact against the actual inner race and clearance to the shield. If the axle stack is available, compare thickness and wheel drag before and after assembly. Record any flare, crushing or rubbing in Notes. Stop on drag or deformation. Leave the assembled check pending if you only have coupons.
 4. Save raw logs under private/ at the repository root, which Git ignores. For public results, remove office identifiers, operator and machine details. Save only reviewed data under office/results/ with a unique run name.
 5. With write access, use the following example with your actual filename. Review the staged diff before committing.
 

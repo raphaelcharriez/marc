@@ -14,6 +14,10 @@
 
 The early engineering review raised buildability concerns. The V8 simplification proposal led to comparing actuator counts before picking a single rocker. Its earlier budget goals and geometry are historical. [V8 assessment](marc/v8/Marc-V8.html) · [mechanical studies](marc/v8/design/README.md) · [V8.4 caveats](marc/v8/V8.4/README.txt)
 
+## Pre-print review • V8.4 geometry unchanged
+
+Plate 00 remains the next test. [Office checks](office/README.md) cover the thin spacer and bearing. Keep plates 04, 05 and both 08 frames on hold until the actual servo horn pattern, spline, connector exit and power layout are verified. Confirm controller pin allocation and a USB plug path before committing to the shelf. See the [purchase checks](shopping/README.md). No substitute hardware has been qualified.
+
 ## Physical validation queue
 
 1. Verify the actual office machine, tool, plate and spool against [Settings.csv](marc/v8/V8.4/Office00/Settings.csv). H3C, 0.4 mm standard flow, textured PEI and PETG HF are starting assumptions. Preview the five objects at full scale.

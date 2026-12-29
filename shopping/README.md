@@ -7,3 +7,9 @@ Use the V8.4 CSV as the source of record. These are historical US price estimate
 1. Start with Plate 00, your PETG and calipers. Have a 623 bearing, M3 hardware and neck washer available for fit checks.
 2. Check the conditional rows against measured parts before ordering. Keep the STS3215 alternate on hold until the exact voltage, spline and geometry are confirmed.
 3. Recalculate against the $400 robot target excluding the phone and tools. The fit subtotal excludes battery, protection, regulation, bus hardware, LEDs and harness. A complete powered build has no verified total yet.
+
+## Before committing to full packs
+
+- Compare one neck servo and a single 0.50 mm shim with the listed kits. Check the actual case, mounting tabs, horn, current and washer dimensions first. The wheel shell still uses four trial M2.5 × 8 fasteners. Keep them until an alternative joint is tested.
+- Map both motor channels, fault signal, encoders, IMU, servo bus, neck PWM, ear LEDs and battery sensing to usable pins on the exact S3 board. Verify boot behavior, pad access and USB routing with the intended plug and lid in place. The bare-board gauge only checks the envelope.
+- Reprice the complete powered configuration after these checks. Keep the servo and power hardware on hold until the interfaces are confirmed.
