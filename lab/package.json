@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "playwright-core": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.65.1.tgz",
+    "three": "https://registry.npmjs.org/three/-/three-0.170.0.tgz"
+  }
+}

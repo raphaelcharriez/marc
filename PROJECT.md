@@ -1,0 +1,33 @@
+# Marc • shared project state
+
+**Next session — V8.4 Plate 00.** Start with the [office handoff](office/README.md). The first physical fit results are still unknown. The immediate goal is an easy first assembly with enough clearance for natural movement.
+
+## Design decisions
+
+| Decision | Why it matters |
+|---|---|
+| Keep the ivory shell, amber face, mood ears and four conventional wheels | Maintain the original silhouette. No omni wheels, exterior speaker grille or orange side button. The Galaxy S23 handles the face and audio. |
+| One driven wheel per side with a single shared rocker | Differential drive plus coordinated pitch for expressive motion. Giggles and bows take priority over balancing upright. Measure scrub on real floors. |
+| V8.4 printable spacers, standard neck washer and adjustable ESP32 mount | Reduce sourcing friction and allow fit changes. Use the current 623 interfaces. Keep older 624 and brass hardware out of this build. |
+| Prioritize physical iteration over software features | The phone, controller and event-driven server prototypes are separate from validated hardware. Heavy processing belongs off the robot where feasible. |
+| $400 robot target, excluding phone and workshop equipment | Check [shopping constraints](shopping/README.md). A priced fit build does not establish the final powered cost. The alternate rocker servo is on hold. |
+
+The early engineering review raised buildability concerns. The V8 simplification proposal led to comparing actuator counts before picking a single rocker. Its earlier budget goals and geometry are historical. [V8 assessment](marc/v8/Marc-V8.html) · [mechanical studies](marc/v8/design/README.md) · [V8.4 caveats](marc/v8/V8.4/README.txt)
+
+## Physical validation queue
+
+1. Verify the actual office machine, tool, plate and spool against [Settings.csv](marc/v8/V8.4/Office00/Settings.csv). H3C, 0.4 mm standard flow, textured PEI and PETG HF are starting assumptions. Preview the five objects at full scale.
+2. Follow [Bench.pdf](marc/v8/V8.4/Office00/Bench.pdf). Measure the 623 seat, M3 ring, shim pocket and ledge, ESP32 envelope and rocker dummy. Record measured dimensions and fit separately. Leave untested checks pending. Add a reviewed result link here.
+3. Correct failed interfaces and reprint affected coupons before plates 01–03. The actuator dummy cannot carry the chassis. Verify the servo spline, voltage and clearance, power protection and harness before powered tests.
+4. Collect wheel drag, turn current, loaded pitch, mass distribution and clearances on a guarded fixture. Update simulation inputs and compare against the saved V8.1A baseline before selecting moves for any physical trials.
+
+## Motion and personality
+
+[Experiment guide](experiments/README.md) covers the three-configuration reinforcement learning comparison, single-rocker discovery, selection and interactive generation. The 1.142 kg V8.1A simulated model predates the current CAD. Its 198 replays describe simulated behavior only. Personal preferences and generated descendants live in browser storage. Export before changing laptops.
+
+## Continuity
+
+- **Canonical checkout** — [raphaelcharriez/marc](https://github.com/raphaelcharriez/marc). Pull before a session, then review, commit and push intended changes. GitHub Pages serves main. Private browser state and uncommitted edits stay local.
+- **Validated baseline** — The offline handoff check matched 23 geometry archives, 78 STL files, the Plate 00 ZIP and 198 embedded studio policies. Studio rebuild matched the published HTML byte for byte. A clean browser test generated six descendants in two rounds and restored six from export.
+- **Coverage** — Current fabrication assets, research data, app source and design history are here. The original conversation, verbatim third-party reviews, signing files, installed environments, older CAD binaries, superseded plate sets and raw local logs are outside the public handoff. Legacy scripts may require their original environment.
+- **Update this page** after each milestone. Include the version, evidence link, what changed, open questions and next test. Keep prior detail in Git history.

@@ -2,7 +2,7 @@
 
 **A companion robot with four wheels, one rocker and a Galaxy S23 for a face.**
 
-[Visit the project](https://raphaelcharriez.github.io/marc/) · [Print at the office](office/) · [Shop parts](shopping/) · [Explore motion](experiments/)
+[**Current state and next test**](PROJECT.md) · [Visit the project](https://raphaelcharriez.github.io/marc/) · [Print at the office](office/) · [Shop parts](shopping/) · [Explore motion](experiments/)
 
 ![Marc exploded into modules](marc/v8/V8.4/Modules.png)
 

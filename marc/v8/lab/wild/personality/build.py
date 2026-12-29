@@ -18,5 +18,5 @@ worker=(mj/'mujoco.js').read_text().replace('import.meta.url','self.location.hre
 bank=np.load('../bank.npz')['p']
 policies={r['id']:bank[r['id']].tolist() for r in json.loads(P('../clips.json').read_text())}
 app=P('learning.js').read_text().replace('POLICIES',json.dumps(policies)).replace('FEATURES',code[code.index('function features'):code.index('const random')]).replace('WORKER64',enc(worker.encode()))
-L=next(P('../../../../../lab/.venv/lib').glob('python*/site-packages/mujoco_core-*.dist-info/licenses'))
+L=P('licenses')
 path.write_text(path.read_text().replace('LEARN_JS',app).replace('MJ_LICENSE',html.escape('\n'.join(f.read_text() for f in L.iterdir() if f.name.startswith('LICENSE')))))
