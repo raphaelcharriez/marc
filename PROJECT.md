@@ -1,5 +1,7 @@
 # Marc • shared project state
 
+[Expanded first order and GPIO plan](shopping/First-order.md) • One drive sample, SG92R neck and S3-Zero for fit checks. FEETECH C018 selected as rocker target. Amazon identity and physical fit remain pending. The office kit alone requires no motor purchase.
+
 **Next session — V8.4 Plate 00.** Extract the [combined office kit](office/Marc-V84-Office.zip) and open START.html. Follow the [packing and printing sequence](office/Visit-Bench.pdf). The optional M2 pilot strip is separate from the four required jobs. The first physical fit results are still unknown. The immediate goal is an easy first assembly with enough clearance for natural movement.
 
 After Plate 00, use the [S22 office kit](office/Marc-S22-Office.zip). Record the bare phone, cable and cooled gauge in the [worksheet](office/S22/Bench.pdf) before 13S and 14S. The five mesh envelopes and offline export were checked. Office profiles, slicing and all physical outcomes remain pending.

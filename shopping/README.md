@@ -1,5 +1,7 @@
 # Buying for the V8.4 fit build
 
+[Expanded first order and GPIO plan](First-order.md) • One drive sample, SG92R neck and S3-Zero for fit checks. FEETECH C018 selected as rocker target. Amazon identity and physical fit remain pending. The office kit alone requires no motor purchase.
+
 [Open the calculator](https://raphaelcharriez.github.io/marc/marc/v8/V8.4/Two-stores.html) · [Prices, quantities and store links](../marc/v8/V8.4/Prime-Pololu.csv) · [Fasteners by joint](../marc/v8/V8.4/Hardware.csv)
 
 Use the V8.4 CSV as the source of record. These are historical US price estimates. Check Prime availability, pack sizes, tax and shipping to New York at checkout.
