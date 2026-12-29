@@ -10,7 +10,7 @@
 <section class=hero><div><small>V8.4 &nbsp; / &nbsp; Fit prototype</small><h1>Marc<span>.</span></h1>
 <h2>Four wheels.<br>Big feelings.</h2><p>A little companion robot with a Galaxy S22 for a face. One rocker lets Marc lean into a bow, a giggle or a very dramatic retreat.</p>
 <div class=tabs><a class=pill href="#motion">▶ &nbsp; Watch Marc</a><a href="#build">Build guide ↓</a></div></div>
-<figure><img id=robot src="marc/v8/V8.4/Marc.png" alt="Ivory four-wheel robot with amber eyes"><div class=tabs id=views></div></figure></section>
+<figure><img id=robot src="marc/v8/S22/Marc.png" alt="Ivory four-wheel robot with amber eyes"><div class=tabs id=views></div></figure></section>
 <section class=band id=motion><small>01 &nbsp; / &nbsp; Motion lab &nbsp; • &nbsp; Simulation</small>
 <div class=row><h2 id=title>Free play</h2><a href="marc/v8/lab/wild/Marc-Wild.html">Explore 198 moves ↗</a></div>
 <video controls playsinline muted preload=metadata poster="poster.jpg" src="marc/v8/lab/wild/Marc-Wild.mp4" aria-label="Simulated movement reel"></video><div class=playlist></div>
@@ -22,10 +22,10 @@
 <a href="office/Plate00.zip"><img loading=lazy src="marc/v8/V8.4/Joint.png" alt="Wheel joint and rocker crossmember">Plate 00 ↓<span>Five test parts, Bambu settings, prompts and a measurement log. Download ZIP.</span></a>
 <a href="marc/v8/V8.4/Two-stores.html"><img loading=lazy src="marc/v8/V8.4/Shelf.png" alt="Electronics shelf">Shopping calculator ↗<span>Amazon and Pololu candidates. The $400 target excludes the phone. Servo selection is open.</span></a>
 <a href="marc/v8/V8.4/Start.html"><img loading=lazy src="marc/v8/V8.4/Modules.png" alt="Separated assemblies">Assembly guide ↗<span>Inspect the chassis, fasteners, wiring routes and removable panels.</span></a></div>
-<div class=row><a href="https://github.com/raphaelcharriez/marc/tree/main/office">Office sync instructions ↗</a><a href="marc/v8/V8.4/Assembly.pdf">Bench manual PDF ↗</a><a href="marc/v8/V8.4/Marc-V8.4.blend" download>Blender model ↓</a><a href="https://github.com/raphaelcharriez/marc/tree/main/marc/v8/V8.4/plates">All plates ↗</a></div></section>
+<div class=row><a href="https://github.com/raphaelcharriez/marc/tree/main/office">Office sync instructions ↗</a><a href="marc/v8/V8.4/Assembly.pdf">Bench manual PDF ↗</a><a href="marc/v8/S22/Marc-S22.blend" download>S22 Blender ↓</a><a href="https://github.com/raphaelcharriez/marc/tree/main/marc/v8/S22">S22 head guide ↗</a><a href="https://github.com/raphaelcharriez/marc/tree/main/marc/v8/V8.4/plates">All plates ↗</a></div></section>
 <footer class=band><a href="https://github.com/raphaelcharriez/marc/blob/main/PROJECT.md">Current build &amp; next test ↗</a><a class=brand href="#"><i class=eyes></i>marc</a><a href="https://github.com/raphaelcharriez/marc">Browse the design history ↗</a></footer>
 <script>
 function choices(selector,items,choose){const box=document.querySelector(selector);Object.entries(items).forEach(([name,file],i)=>{const b=document.createElement('button');b.textContent=name;b.setAttribute('aria-pressed',i===0);b.onclick=()=>{for(const el of box.children)el.setAttribute('aria-pressed',el===b);choose(name,file);b.scrollIntoView({block:'nearest',inline:'nearest'})};box.append(b)})}
-choices('#views',{Exterior:'Marc',Exploded:'Modules',Inside:'Power',Wiring:'Routes'},(n,f)=>{const r=document.querySelector('#robot');r.src='marc/v8/V8.4/'+f+'.png';r.alt='Marc • '+n})
+choices('#views',{Exterior:'Marc',Exploded:'Modules',Inside:'Power',Wiring:'Routes'},(n,f)=>{const r=document.querySelector('#robot');r.src=(f==='Marc'?'marc/v8/S22/':'marc/v8/V8.4/')+f+'.png';r.alt='Marc • '+n})
 choices('.playlist',{'Free play':'v8/lab/wild/Marc-Wild','Three builds':'v8/lab/Marc-Moves','Giggle':'v4/Giggle','Springs':'motion-lab/springs/Marc-springs','Evolution':'motion-lab/evolution/Marc-evolution','Novelty':'motion-lab/novelty/Marc-novelty','Suspension':'motion-lab/suspension/P2/motion','Stretch':'motion-lab/benchmark/demo/stretch/Preview','Early motion':'motion-lab/Marc-motion','Rise':'v3/rise/Marc-rise'},(n,f)=>{let v=document.querySelector('video');document.querySelector('#title').textContent=n;v.removeAttribute('poster');v.src='marc/'+f+'.mp4';v.play().catch(()=>{})})
 </script></html>

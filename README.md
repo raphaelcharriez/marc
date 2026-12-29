@@ -12,7 +12,7 @@
 
 | Workbench | Files |
 |---|---|
-| Current build | [V8.4](marc/v8/V8.4/) · [assembly PDF](marc/v8/V8.4/Assembly.pdf) · [Blender](marc/v8/V8.4/Marc-V8.4.blend) |
+| Current build | [V8.4](marc/v8/V8.4/) · [assembly PDF](marc/v8/V8.4/Assembly.pdf) · [S22 head guide](marc/v8/S22/) · [Blender](marc/v8/S22/Marc-S22.blend) |
 | Fabrication | [23 plates](marc/v8/V8.4/plates/) · [78 STL exports](marc/v8/V8.4/STL/) · [material and slice notes](marc/v8/V8.4/PlateManifest.csv) |
 | Electronics | [loom](marc/v8/V8.4/Loom.csv) · [routing](marc/v8/V8.4/Routes.png) · [hardware](marc/v8/V8.4/Hardware.csv) |
 | Engineering | [V8 calculations](marc/v8/) · [axle checks](marc/v8/V8.4/Axle-check.csv) · [crossmember study](marc/v8/V8.1A.3/Study.md) |

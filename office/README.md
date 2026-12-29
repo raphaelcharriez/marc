@@ -1,6 +1,6 @@
 # Office bench • Plate 00
 
-Phone target — base Galaxy S22. V8.4 CAD, Assembly.pdf and the Plate 03 phone blank still reference the S23. Before printing plates 13–16, check S22 camera clearance, screen alignment, retention, button and USB access against the actual phone. Plate 00 is unaffected.
+Phone target — base Galaxy S22. Use the [S22 head study](../marc/v8/S22/) and its 03S phone gauge, 13S bezel and bridges, and 14S mask. The original V8.4 PDF and phone blank show the S23. The S22 study passed 365 nominal checks and five mesh comparisons. Measure the real island, keys, front lens and plug before committing to head prints. Plate 00 stays first. Interchangeable cradles remain deferred.
 
 On the office laptop with GitHub CLI installed, run once
 

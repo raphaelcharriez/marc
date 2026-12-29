@@ -1,0 +1,366 @@
+test,part,intersection_mm3
+mask seating,20_bezel,0.0
+device,20_bezel,0.0
+device,21_mask,0.0
+device,22_frame,0.0
+device,23_back,0.0
+device,Bridge-1,0.0
+device,Bridge1,0.0
+device,"PortPlug(-1, -1)",0.0
+device,"PortPlug(-1, 1)",0.0
+device,"PortPlug(1, -1)",0.0
+device,"PortPlug(1, 1)",0.0
+device,"RGB(-1, -1)",0.0
+device,"RGB(-1, 1)",0.0
+device,"RGB(1, -1)",0.0
+device,"RGB(1, 1)",0.0
+device,Shoe-1,0.0
+device,Shoe1,0.0
+device,Wire Rocker,0.0
+device,Wire Motor L,0.0
+device,Wire Pack mock lead,0.0
+device,"face (-79, 109)",0.0
+device,Wire Ear R,0.0
+device,"rear (80, 84)",0.0
+device,Wire Yaw,0.0
+device,"bridge (-40, 131.6)",0.0
+device,"bridge (-40, 52.4)",0.0
+device,"rear (-80, 84)",0.0
+device,"rear (80, 100)",0.0
+device,Wire Ear L,0.0
+device,"bridge (40, 52.4)",0.0
+device,"face (79, 75)",0.0
+device,"rear (-80, 100)",0.0
+device,Wire Logic,0.0
+device,"bridge (40, 131.6)",0.0
+device,"face (-79, 75)",0.0
+device,Wire Motor R,0.0
+device,"face (79, 109)",0.0
+USB,20_bezel,0.0
+USB,21_mask,0.0
+USB,22_frame,0.0
+USB,23_back,0.0
+USB,Bridge-1,0.0
+USB,Bridge1,0.0
+USB,"PortPlug(-1, -1)",0.0
+USB,"PortPlug(-1, 1)",0.0
+USB,"PortPlug(1, -1)",0.0
+USB,"PortPlug(1, 1)",0.0
+USB,"RGB(-1, -1)",0.0
+USB,"RGB(-1, 1)",0.0
+USB,"RGB(1, -1)",0.0
+USB,"RGB(1, 1)",0.0
+USB,Shoe-1,0.0
+USB,Shoe1,0.0
+USB,Wire Rocker,0.0
+USB,Wire Motor L,0.0
+USB,Wire Pack mock lead,0.0
+USB,"face (-79, 109)",0.0
+USB,Wire Ear R,0.0
+USB,"rear (80, 84)",0.0
+USB,Wire Yaw,0.0
+USB,"bridge (-40, 131.6)",0.0
+USB,"bridge (-40, 52.4)",0.0
+USB,"rear (-80, 84)",0.0
+USB,"rear (80, 100)",0.0
+USB,Wire Ear L,0.0
+USB,"bridge (40, 52.4)",0.0
+USB,"face (79, 75)",0.0
+USB,"rear (-80, 100)",0.0
+USB,Wire Logic,0.0
+USB,"bridge (40, 131.6)",0.0
+USB,"face (-79, 75)",0.0
+USB,Wire Motor R,0.0
+USB,"face (79, 109)",0.0
+USB,S22,0.0
+front camera,20_bezel,0.0
+front camera,21_mask,0.0
+front camera,22_frame,0.0
+front camera,23_back,0.0
+front camera,Bridge-1,0.0
+front camera,Bridge1,0.0
+front camera,"PortPlug(-1, -1)",0.0
+front camera,"PortPlug(-1, 1)",0.0
+front camera,"PortPlug(1, -1)",0.0
+front camera,"PortPlug(1, 1)",0.0
+front camera,"RGB(-1, -1)",0.0
+front camera,"RGB(-1, 1)",0.0
+front camera,"RGB(1, -1)",0.0
+front camera,"RGB(1, 1)",0.0
+front camera,Shoe-1,0.0
+front camera,Shoe1,0.0
+front camera,Wire Rocker,0.0
+front camera,Wire Motor L,0.0
+front camera,Wire Pack mock lead,0.0
+front camera,"face (-79, 109)",0.0
+front camera,Wire Ear R,0.0
+front camera,"rear (80, 84)",0.0
+front camera,Wire Yaw,0.0
+front camera,"bridge (-40, 131.6)",0.0
+front camera,"bridge (-40, 52.4)",0.0
+front camera,"rear (-80, 84)",0.0
+front camera,"rear (80, 100)",0.0
+front camera,Wire Ear L,0.0
+front camera,"bridge (40, 52.4)",0.0
+front camera,"face (79, 75)",0.0
+front camera,"rear (-80, 100)",0.0
+front camera,Wire Logic,0.0
+front camera,"bridge (40, 131.6)",0.0
+front camera,"face (-79, 75)",0.0
+front camera,Wire Motor R,0.0
+front camera,"face (79, 109)",0.0
+visible 132 x 60,20_bezel,0.0
+visible 132 x 60,21_mask,0.0
+visible 132 x 60,22_frame,0.0
+visible 132 x 60,23_back,0.0
+visible 132 x 60,Bridge-1,0.0
+visible 132 x 60,Bridge1,0.0
+visible 132 x 60,"PortPlug(-1, -1)",0.0
+visible 132 x 60,"PortPlug(-1, 1)",0.0
+visible 132 x 60,"PortPlug(1, -1)",0.0
+visible 132 x 60,"PortPlug(1, 1)",0.0
+visible 132 x 60,"RGB(-1, -1)",0.0
+visible 132 x 60,"RGB(-1, 1)",0.0
+visible 132 x 60,"RGB(1, -1)",0.0
+visible 132 x 60,"RGB(1, 1)",0.0
+visible 132 x 60,Shoe-1,0.0
+visible 132 x 60,Shoe1,0.0
+visible 132 x 60,Wire Rocker,0.0
+visible 132 x 60,Wire Motor L,0.0
+visible 132 x 60,Wire Pack mock lead,0.0
+visible 132 x 60,"face (-79, 109)",0.0
+visible 132 x 60,Wire Ear R,0.0
+visible 132 x 60,"rear (80, 84)",0.0
+visible 132 x 60,Wire Yaw,0.0
+visible 132 x 60,"bridge (-40, 131.6)",0.0
+visible 132 x 60,"bridge (-40, 52.4)",0.0
+visible 132 x 60,"rear (-80, 84)",0.0
+visible 132 x 60,"rear (80, 100)",0.0
+visible 132 x 60,Wire Ear L,0.0
+visible 132 x 60,"bridge (40, 52.4)",0.0
+visible 132 x 60,"face (79, 75)",0.0
+visible 132 x 60,"rear (-80, 100)",0.0
+visible 132 x 60,Wire Logic,0.0
+visible 132 x 60,"bridge (40, 131.6)",0.0
+visible 132 x 60,"face (-79, 75)",0.0
+visible 132 x 60,Wire Motor R,0.0
+visible 132 x 60,"face (79, 109)",0.0
+arch,20_bezel,0.0
+arch,21_mask,0.0
+arch,22_frame,0.0
+arch,23_back,0.0
+arch,Bridge-1,0.0
+arch,"PortPlug(-1, -1)",0.0
+arch,"PortPlug(-1, 1)",0.0
+arch,"PortPlug(1, -1)",0.0
+arch,"PortPlug(1, 1)",0.0
+arch,"RGB(-1, -1)",0.0
+arch,"RGB(-1, 1)",0.0
+arch,"RGB(1, -1)",0.0
+arch,"RGB(1, 1)",0.0
+arch,Shoe-1,0.0
+arch,Shoe1,0.0
+arch,Wire Rocker,0.0
+arch,Wire Motor L,0.0
+arch,Wire Pack mock lead,0.0
+arch,"face (-79, 109)",0.0
+arch,Wire Ear R,0.0
+arch,"rear (80, 84)",0.0
+arch,Wire Yaw,0.0
+arch,"rear (-80, 84)",0.0
+arch,"rear (80, 100)",0.0
+arch,Wire Ear L,0.0
+arch,"face (79, 75)",0.0
+arch,"rear (-80, 100)",0.0
+arch,Wire Logic,0.0
+arch,"face (-79, 75)",0.0
+arch,Wire Motor R,0.0
+arch,"face (79, 109)",0.0
+Pad -40 68,20_bezel,0.0
+Pad -40 68,21_mask,0.0
+Pad -40 68,22_frame,0.0
+Pad -40 68,23_back,0.0
+Pad -40 68,Bridge-1,0.0
+Pad -40 68,Bridge1,0.0
+Pad -40 68,"PortPlug(-1, -1)",0.0
+Pad -40 68,"PortPlug(-1, 1)",0.0
+Pad -40 68,"PortPlug(1, -1)",0.0
+Pad -40 68,"PortPlug(1, 1)",0.0
+Pad -40 68,"RGB(-1, -1)",0.0
+Pad -40 68,"RGB(-1, 1)",0.0
+Pad -40 68,"RGB(1, -1)",0.0
+Pad -40 68,"RGB(1, 1)",0.0
+Pad -40 68,Shoe-1,0.0
+Pad -40 68,Shoe1,0.0
+Pad -40 68,Wire Rocker,0.0
+Pad -40 68,Wire Motor L,0.0
+Pad -40 68,Wire Pack mock lead,0.0
+Pad -40 68,"face (-79, 109)",0.0
+Pad -40 68,Wire Ear R,0.0
+Pad -40 68,"rear (80, 84)",0.0
+Pad -40 68,Wire Yaw,0.0
+Pad -40 68,"bridge (-40, 131.6)",0.0
+Pad -40 68,"bridge (-40, 52.4)",0.0
+Pad -40 68,"rear (-80, 84)",0.0
+Pad -40 68,"rear (80, 100)",0.0
+Pad -40 68,Wire Ear L,0.0
+Pad -40 68,"bridge (40, 52.4)",0.0
+Pad -40 68,"face (79, 75)",0.0
+Pad -40 68,"rear (-80, 100)",0.0
+Pad -40 68,Wire Logic,0.0
+Pad -40 68,"bridge (40, 131.6)",0.0
+Pad -40 68,"face (-79, 75)",0.0
+Pad -40 68,Wire Motor R,0.0
+Pad -40 68,"face (79, 109)",0.0
+Pad -40 68,S22,0.0
+Pad -40 115,20_bezel,0.0
+Pad -40 115,21_mask,0.0
+Pad -40 115,22_frame,0.0
+Pad -40 115,23_back,0.0
+Pad -40 115,Bridge-1,0.0
+Pad -40 115,Bridge1,0.0
+Pad -40 115,"PortPlug(-1, -1)",0.0
+Pad -40 115,"PortPlug(-1, 1)",0.0
+Pad -40 115,"PortPlug(1, -1)",0.0
+Pad -40 115,"PortPlug(1, 1)",0.0
+Pad -40 115,"RGB(-1, -1)",0.0
+Pad -40 115,"RGB(-1, 1)",0.0
+Pad -40 115,"RGB(1, -1)",0.0
+Pad -40 115,"RGB(1, 1)",0.0
+Pad -40 115,Shoe-1,0.0
+Pad -40 115,Shoe1,0.0
+Pad -40 115,Wire Rocker,0.0
+Pad -40 115,Wire Motor L,0.0
+Pad -40 115,Wire Pack mock lead,0.0
+Pad -40 115,"face (-79, 109)",0.0
+Pad -40 115,Wire Ear R,0.0
+Pad -40 115,"rear (80, 84)",0.0
+Pad -40 115,Wire Yaw,0.0
+Pad -40 115,"bridge (-40, 131.6)",0.0
+Pad -40 115,"bridge (-40, 52.4)",0.0
+Pad -40 115,"rear (-80, 84)",0.0
+Pad -40 115,"rear (80, 100)",0.0
+Pad -40 115,Wire Ear L,0.0
+Pad -40 115,"bridge (40, 52.4)",0.0
+Pad -40 115,"face (79, 75)",0.0
+Pad -40 115,"rear (-80, 100)",0.0
+Pad -40 115,Wire Logic,0.0
+Pad -40 115,"bridge (40, 131.6)",0.0
+Pad -40 115,"face (-79, 75)",0.0
+Pad -40 115,Wire Motor R,0.0
+Pad -40 115,"face (79, 109)",0.0
+Pad -40 115,S22,0.0
+Pad 40 68,20_bezel,0.0
+Pad 40 68,21_mask,0.0
+Pad 40 68,22_frame,0.0
+Pad 40 68,23_back,0.0
+Pad 40 68,Bridge-1,0.0
+Pad 40 68,Bridge1,0.0
+Pad 40 68,"PortPlug(-1, -1)",0.0
+Pad 40 68,"PortPlug(-1, 1)",0.0
+Pad 40 68,"PortPlug(1, -1)",0.0
+Pad 40 68,"PortPlug(1, 1)",0.0
+Pad 40 68,"RGB(-1, -1)",0.0
+Pad 40 68,"RGB(-1, 1)",0.0
+Pad 40 68,"RGB(1, -1)",0.0
+Pad 40 68,"RGB(1, 1)",0.0
+Pad 40 68,Shoe-1,0.0
+Pad 40 68,Shoe1,0.0
+Pad 40 68,Wire Rocker,0.0
+Pad 40 68,Wire Motor L,0.0
+Pad 40 68,Wire Pack mock lead,0.0
+Pad 40 68,"face (-79, 109)",0.0
+Pad 40 68,Wire Ear R,0.0
+Pad 40 68,"rear (80, 84)",0.0
+Pad 40 68,Wire Yaw,0.0
+Pad 40 68,"bridge (-40, 131.6)",0.0
+Pad 40 68,"bridge (-40, 52.4)",0.0
+Pad 40 68,"rear (-80, 84)",0.0
+Pad 40 68,"rear (80, 100)",0.0
+Pad 40 68,Wire Ear L,0.0
+Pad 40 68,"bridge (40, 52.4)",0.0
+Pad 40 68,"face (79, 75)",0.0
+Pad 40 68,"rear (-80, 100)",0.0
+Pad 40 68,Wire Logic,0.0
+Pad 40 68,"bridge (40, 131.6)",0.0
+Pad 40 68,"face (-79, 75)",0.0
+Pad 40 68,Wire Motor R,0.0
+Pad 40 68,"face (79, 109)",0.0
+Pad 40 68,S22,0.0
+Pad 40 89,20_bezel,0.0
+Pad 40 89,21_mask,0.0
+Pad 40 89,22_frame,0.0
+Pad 40 89,23_back,0.0
+Pad 40 89,Bridge-1,0.0
+Pad 40 89,Bridge1,0.0
+Pad 40 89,"PortPlug(-1, -1)",0.0
+Pad 40 89,"PortPlug(-1, 1)",0.0
+Pad 40 89,"PortPlug(1, -1)",0.0
+Pad 40 89,"PortPlug(1, 1)",0.0
+Pad 40 89,"RGB(-1, -1)",0.0
+Pad 40 89,"RGB(-1, 1)",0.0
+Pad 40 89,"RGB(1, -1)",0.0
+Pad 40 89,"RGB(1, 1)",0.0
+Pad 40 89,Shoe-1,0.0
+Pad 40 89,Shoe1,0.0
+Pad 40 89,Wire Rocker,0.0
+Pad 40 89,Wire Motor L,0.0
+Pad 40 89,Wire Pack mock lead,0.0
+Pad 40 89,"face (-79, 109)",0.0
+Pad 40 89,Wire Ear R,0.0
+Pad 40 89,"rear (80, 84)",0.0
+Pad 40 89,Wire Yaw,0.0
+Pad 40 89,"bridge (-40, 131.6)",0.0
+Pad 40 89,"bridge (-40, 52.4)",0.0
+Pad 40 89,"rear (-80, 84)",0.0
+Pad 40 89,"rear (80, 100)",0.0
+Pad 40 89,Wire Ear L,0.0
+Pad 40 89,"bridge (40, 52.4)",0.0
+Pad 40 89,"face (79, 75)",0.0
+Pad 40 89,"rear (-80, 100)",0.0
+Pad 40 89,Wire Logic,0.0
+Pad 40 89,"bridge (40, 131.6)",0.0
+Pad 40 89,"face (-79, 75)",0.0
+Pad 40 89,Wire Motor R,0.0
+Pad 40 89,"face (79, 109)",0.0
+Pad 40 89,S22,0.0
+insert 1,20_bezel,0.0
+insert 1,21_mask,0.0
+insert 2,20_bezel,0.0
+insert 2,21_mask,0.0
+insert 3,20_bezel,0.0
+insert 3,21_mask,0.0
+insert 4,20_bezel,0.0
+insert 4,21_mask,0.0
+insert 5,20_bezel,0.0
+insert 5,21_mask,0.0
+insert 6,20_bezel,0.0
+insert 6,21_mask,0.0
+insert 7,20_bezel,0.0
+insert 7,21_mask,0.0
+insert 8,20_bezel,0.0
+insert 8,21_mask,0.0
+insert 9,20_bezel,0.0
+insert 9,21_mask,0.0
+insert 10,20_bezel,0.0
+insert 10,21_mask,0.0
+insert 11,20_bezel,0.0
+insert 11,21_mask,0.0
+insert 12,20_bezel,0.0
+insert 12,21_mask,0.0
+insert 13,20_bezel,0.0
+insert 13,21_mask,0.0
+insert 14,20_bezel,0.0
+insert 14,21_mask,0.0
+insert 15,20_bezel,0.0
+insert 15,21_mask,0.0
+insert 16,20_bezel,0.0
+insert 16,21_mask,0.0
+insert 17,20_bezel,0.0
+insert 17,21_mask,0.0
+insert 18,20_bezel,0.0
+insert 18,21_mask,0.0
+insert 19,20_bezel,0.0
+insert 19,21_mask,0.0
+insert 20,20_bezel,0.0
+insert 20,21_mask,0.0
