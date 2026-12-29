@@ -1,6 +1,10 @@
 # Marc   /   V8.4
 
-[Download S22 office kit](office/Marc-S22-Office.zip) · [Five-page worksheet](office/S22/Bench.pdf) · [Work laptop prompts](office/S22/Prompts.md)
+[**Combined office ZIP**](office/Marc-V84-Office.zip) · [Packing checklist](office/Visit-Checklist.csv) · [12-page bench manual](office/Visit-Bench.pdf)
+
+Extract once and open START.html. Follow 00 → 03S → 13S → 14S. Record separate CSVs under the same run ID.
+
+Individual downloads • [Plate 00](office/Plate00.zip) · [S22](office/Marc-S22-Office.zip)
 
 **A companion robot with four wheels, one rocker and a Galaxy S22 for a face.**
 

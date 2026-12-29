@@ -1,6 +1,10 @@
-# Office bench • Plate 00
+# Office bench • Plate 00 and S22 head
 
-[Download S22 office kit](Marc-S22-Office.zip) · [Five-page worksheet](S22/Bench.pdf) · [Work laptop prompts](S22/Prompts.md)
+[**Combined office ZIP**](Marc-V84-Office.zip) · [Packing checklist](Visit-Checklist.csv) · [12-page bench manual](Visit-Bench.pdf)
+
+Extract once and open START.html. Follow 00 → 03S → 13S → 14S. Record separate CSVs under the same run ID.
+
+Individual downloads • [Plate 00](Plate00.zip) · [S22](Marc-S22-Office.zip)
 
 Phone target — base Galaxy S22. Use the [S22 head study](../marc/v8/S22/) and its 03S phone gauge, 13S bezel and bridges, and 14S mask. The original V8.4 PDF and phone blank show the S23. The S22 study passed 365 nominal checks and five mesh comparisons. Measure the real island, keys, front lens and plug before committing to head prints. Plate 00 stays first. Interchangeable cradles remain deferred.
 
@@ -29,3 +33,5 @@ git push
 ```
 
 Use this clone on both machines. Changes in other working folders do not sync automatically. Rebuild office/Plate00.zip from the Office00 folder whenever it changes. Keep machine-specific slicer projects private.
+
+Rebuild the individual kits first after source changes, then run python tools/office_kit.py from the repository root with pypdf, Chrome and the lab npm dependencies installed.

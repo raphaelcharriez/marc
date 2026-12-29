@@ -1,0 +1,13 @@
+Stage,Need if missing,Check,Listed pack,Saved pack USD,Candidate URL,On hand / buy / skip
+00,1 × 623ZZ shielded bearing,3 × 10 × 4 mm,15,6.99,https://www.amazon.com/dp/B0CJFSCRQD,
+00,1 × flat neck shim,25 ID × 35 OD × 0.50 mm,80,14.99,https://www.amazon.com/dp/B0H66XZZ73,
+00,1 × M3 × 40 socket screw,Rear axle sample. Borrow an actual intended M3 if available.,50,5.96,https://www.amazon.com/dp/B0FLKDZRSK,
+13S,4 × M2 × 6 low pan screws,Flat underside. Confirm kit contains four 6 mm lengths. No countersunk heads.,550 assorted,7.99,https://www.amazon.com/dp/B0DMF4XHCZ,
+00–13S,1 × light PETG spool,1.75 mm. Check spool profile and available grams.,1 kg,9.99,https://www.amazon.com/dp/B0GHDT2TPN,
+14S,1 × black PETG spool,1.75 mm. Black reduces camera reflections.,1 kg,9.99,https://www.amazon.com/dp/B0H2LSTF8N,
+Bring,Phone,"1 bare base Galaxy S22 (SM-S901), charged, plus the intended straight USB-C cable. Remove the case. Record any protector.",,,,
+Bring,Measure,"1 caliper with at least 150 mm range and soft jaw covers. Bring a 200 mm ruler or longer calipers for the 184 mm bezel. Add thin plastic shims of known thickness, a flashlight and a micrometer if available.",,,,
+Bring,Retain,"4 soft rear pads cut to 4 × 8 mm each, spare thin soft pads for perimeter lands, low-tack tape and microfiber mat. Bring a selection of thicknesses. Choose after measuring the gaps.",,,,
+Bring,Fasten,"Matching precision hand driver, M2 × 0.4 tap and holder for trial threads. Bring tweezers, flush cutters, deburring tool and small tray for the tiny ring.",,,,
+Bring,Office,"Laptop with Bambu Studio, the extracted folder and a browser. Check access to the machine, build plate and dry filament. Bring a pen for the paper guide.",,,,
+Optional,Existing headerless Waveshare ESP32-S3-Zero or actual servo,Only for comparisons. Do not order for this test.,,,,
