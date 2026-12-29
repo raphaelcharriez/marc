@@ -1,5 +1,7 @@
 # Office bench • Plate 00
 
+[Download S22 office kit](Marc-S22-Office.zip) · [Five-page worksheet](S22/Bench.pdf) · [Work laptop prompts](S22/Prompts.md)
+
 Phone target — base Galaxy S22. Use the [S22 head study](../marc/v8/S22/) and its 03S phone gauge, 13S bezel and bridges, and 14S mask. The original V8.4 PDF and phone blank show the S23. The S22 study passed 365 nominal checks and five mesh comparisons. Measure the real island, keys, front lens and plug before committing to head prints. Plate 00 stays first. Interchangeable cradles remain deferred.
 
 On the office laptop with GitHub CLI installed, run once

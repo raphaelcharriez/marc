@@ -1,0 +1,152 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Marc · S22 head fit | Bench record</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8eeeb;color:#133432;font:16px/1.42 Arial,sans-serif}section,nav{max-width:900px;margin:18px auto;background:white;padding:32px;border-radius:18px}nav{position:sticky;top:0;display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#113633;color:white;padding:13px;z-index:3}button{font-weight:bold;background:#ffbf61;color:#113633;border:0;padding:12px;border-radius:8px;cursor:pointer}small{font:bold 12px monospace;color:#246963;letter-spacing:1.6px}h1{font-size:2.1em;letter-spacing:-.04em;line-height:1.08;margin:.35em 0}h2{font-size:1.2em;margin:.8em 0 .25em}p,li{margin:.42em 0}ol{padding-left:1.5em}aside{padding:.8em;background:#fff1d6;border-left:4px solid #f0a233;margin:.8em 0}table{border-collapse:collapse;width:100%;font-size:.9em;margin:.6em 0}td,th{padding:.29em .4em;border-bottom:1px solid #cad8d5;text-align:left}th{background:#144945;color:white}input,select,textarea{font:inherit;color:inherit;background:#f2f6f4;border:1px solid #cad8d5;border-radius:3px;padding:.32em;max-width:100%;width:100%}td input{width:6.2em}td select{width:7em}label{display:block;font-weight:bold;font-size:.9em;margin:6px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}img,svg{width:100%;border-radius:9px}textarea{resize:vertical;height:3.2em;font-weight:normal}.wide{overflow:auto}.test td:first-child{width:44%}output{font-variant-numeric:tabular-nums}a{color:#12655e}nav span{font-size:.83em} @media(max-width:600px){section{padding:14px}.grid{grid-template-columns:1fr}.wide{font-size:13px}nav{position:static}}
+@page{size:letter;margin:.46in}
+@media print{body{font:10.5pt/1.28 Arial;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}nav{display:none}section{margin:0;padding:0;break-before:page}section:first-of-type{break-before:auto}td,th{padding:1px 5px}section:nth-of-type(4) td input,section:nth-of-type(4) select{padding:1px}section:nth-of-type(4) td{padding:1px 4px}input,textarea,select{background:white;padding:3px}select{appearance:none}img{max-height:178px;object-fit:contain}.wide{overflow:visible}svg{max-height:174px}h1{font-size:25pt}tr{break-inside:avoid}}
+</style>
+<nav><b>Marc / S22</b><button onclick="window.print()">Print worksheet</button><button id=download>Export CSV</button><span id=save>Export before switching devices.</span></nav>
+<section><small>01 / 05 &nbsp; • &nbsp; MARC V8.4 &nbsp; / &nbsp; BENCH SETUP</small>
+<h1>S22 head fit test</h1>
+<p>Use the bare <b>Galaxy S22 base model (SM-S901)</b>. Leave the chassis unpowered. This kit covers the removable face assembly only. Complete Plate 00 first. No S23 blank, Plus, Ultra or case.</p>
+<div class=grid><img src="Retention.png" alt="Rear view with raised bridge on right"><img src="Access.png" alt="Orange USB overmold gauge in side opening"></div>
+<p>From behind, keys up, USB to your left and rear cameras on your right. The orange block illustrates the cable body. It is not a printed part.</p>
+<h2>Bring to the bench</h2>
+<p>Phone, actual USB-C cable, 150 mm or longer calipers with soft jaws, ruler, known-thickness plastic shims, clean microfiber mat, low-tack tape, thin nonconductive soft pads, four M2 × 6 low pan screws, matching hand driver and a suitable M2 tap if the pilot trial requires it. Bring dry PETG and black PETG for the mask.</p>
+<div class=grid><label>Run ID / date<input></label><label>Phone variant / protector thickness<input></label><label>Printer / nozzle / plate<input></label><label>Spools / drying / profile changes<input></label><label>Caliper zero / repeatability<input></label><label>Plate 00 outcome / pilot trial<input></label></div>
+<h2>Run order</h2>
+<ol><li>Measure the phone and cable on page 2. Without a real S22 you can print a gauge, but leave all handset checks pending.</li>
+<li>Slice 03S on page 3 and compare its cooled dimensions on page 4. Resolve mismatches before 13S or 14S. Keep plates 15 and 16 on hold.</li>
+<li>Assemble and remove the dummy first. Check actual phone fit only after page 5’s dummy checks pass. No powered robot or charging test.</li></ol>
+<aside><b>Capture the run.</b> Use a fresh extracted copy per run. Record millimetres. Δ is measured minus CAD. Each status is your judgment. “Review” means stop at that step. Export CSV before closing. Keep raw files private. Browser storage may be unavailable.</aside>
+<p>In the repository, see marc/v8/S22/README.md for model sources, limitations and Blender frames. This worksheet supersedes the phone instructions in the original V8.4 PDF.</p>
+</section>
+<section><small>02 / 05 &nbsp; • &nbsp; HARDWARE &nbsp; / &nbsp; ALL DIMENSIONS IN MM</small>
+<h1>Measure the actual S22</h1>
+<p>Zero the calipers with soft covers fitted. Take three gentle readings. Use the largest outer size and smallest opening. For positions, record the mean and note the spread. Avoid lens and display contact. Use a ruler or straight-on photo with a scale for optical centers.</p>
+<svg viewBox="0 0 680 172" role=img aria-label="Rear phone facing up, measurements from right end and top edge">
+<rect width="680" height="172" fill="#edf4f1"/><g fill="#163e3c"><rect x="76" y="29" width="300" height="134" rx="17"/><rect x="213" y="24" width="114" height="7" rx="3"/><rect x="71" y="82" width="8" height="26"/></g>
+<rect x="280" y="29" width="96" height="51" rx="9" fill="#ffc160"/><g fill="#224543"><circle cx="296" cy="54" r="11"/><circle cx="326" cy="54" r="11"/><circle cx="356" cy="54" r="11"/></g>
+<g fill="#173e3b" font-size="14"><text x="118" y="17">B · keys along top</text><text x="17" y="99">USB</text><text x="388" y="29">A · earpiece end</text><text x="388" y="55">← measure along body from A</text><text x="388" y="79">↓ measure across from B</text><text x="388" y="116">C · front glass plane</text><text x="388" y="140">Depth starts at C. Diagram only.</text></g><text x="122" y="114" fill="white" font-size="16">REAR VIEW</text></svg>
+<div class=measure data-group="Handset">Body length A to USB end|146
+Width from B, excluding keys|70.6
+Thickness from C, excluding island|7.6
+Thickest point including lenses|11.6
+Island far edge from A, incl. lens rings|47
+Island far edge from B|25
+Island rise above back, max total − body|4
+Nearest key edge from A|22
+Farthest key edge from A|80
+Key projection beyond B, unpressed|1
+Selfie lens center from A|5
+Selfie lens center from B|35.3
+USB center from B|35.3
+USB center from C|3.8
+Plug width across phone, incl. boot|13
+Plug thickness through phone|8</div>
+<aside>Only the first three targets are published body sizes. Others are model assumptions. Measure the widest plug section within 19 mm of the phone when seated. Include any protector in the fit assessment. A thicker island, shifted keys or offset port can invalidate the gauge even if body size matches.</aside>
+<label>Hardware notes / differences to resolve<textarea></textarea></label>
+</section>
+<section><small>03 / 05 &nbsp; • &nbsp; BAMBU STUDIO &nbsp; / &nbsp; GEOMETRY ONLY</small>
+<h1>Slice one plate at a time</h1>
+<p>Extract the kit. Import the matching 3MF from <b>plates/</b> as separate objects in millimetres at 100%. Do not add STLs or auto-orient. Select the actual machine, installed tool, plate and spool. Keep the supplied orientations and center the group in the printable area.</p>
+<h2>Starting recipe • unverified on the office machine</h2>
+<p>Assumes H3C, 0.4 mm standard-flow nozzle, textured PEI and Bambu PETG HF. Start from 0.20 mm Standard and save a local copy. If hardware or spool differs, use its matched system temperatures, cooling, flow and volumetric limits. Record changes on page 1.</p>
+<table><tr><th>Setting</th><th>Trial value</th></tr>
+<tr><td>Nozzle / bed, first and later layers</td><td>245 °C / 70 °C for the stated combination only</td></tr>
+<tr><td>Layer / initial layer</td><td>0.16 / 0.20 mm, fixed layers</td></tr>
+<tr><td>Walls / generator / top and bottom</td><td>4 / Arachne / 5 layers each</td></tr>
+<tr><td>Infill / sequence / adaptive layers</td><td>15% gyroid / by layer / off</td></tr>
+<tr><td>XY contour / hole / elephant foot</td><td>0 / 0 / 0.10 mm. Keep seam off fit surfaces.</td></tr>
+<tr><td>First layer / outer / inner / bridge</td><td>20 / 35 / 55 / 25 mm/s. Keep overhang slowdown.</td></tr>
+<tr><td>Brim</td><td>Raised Bridge1 only, outer 4 mm, gap 0.10 mm</td></tr>
+<tr><td>Supports</td><td>Start off. Paint only where required below.</td></tr>
+<tr><td>Local supports if needed</td><td>Normal manual, 0.16 mm top gap, 0.35 mm XY, 2 interface layers. Verify removal path.</td></tr></table>
+<h2>03S · PETG / one piece</h2>
+<p>Print the gauge screen down with camera bump up. Check the side-key ledge for unsupported starts. The gauge has no USB socket. Let the part cool fully, remove support and measure on page 4 before continuing.</p>
+<h2>13S · ivory PETG / three pieces</h2>
+<p>Keep the bezel front down. Bridge-1 lies flat and Bridge1 stands on its narrow side. Inspect the first layer and add its brim. Keep clear of neighbors. Inspect the USB roof, bezel lip, raised bridge overhang and screw holes layer by layer. Keep support out of pilots. Separate objects on the bed if necessary.</p>
+<h2>14S · black PETG / one piece</h2>
+<p>Mask front down. Follow the flared selfie opening through the preview. Reject missing walls, trapped support or loose starts. Keep the optical path smooth. Use the matching black spool profile.</p>
+<aside>Do not print the old 03 phone blank, 13 or 14. The remaining 03 pack and board blanks are a separate task. Confirm no missing layers, unintended islands, bed exclusions or automatic resizing. Never send a job until you’ve checked Preview.</aside>
+<label>Slice time / grams / support changes per plate<textarea></textarea></label>
+</section>
+<section><small>04 / 05 &nbsp; • &nbsp; COOLED PRINTS &nbsp; / &nbsp; ALL DIMENSIONS IN MM</small>
+<h1>Check the dummy before the face</h1>
+<p>Remove loose strands and brim without sanding fit surfaces. Inspect for curl on a flat surface. Take three measurements clear of seams. Measure flat-to-flat without squeezing. Compare each feature with the device, including the positions from page 2.</p>
+<div class=measure data-group="03S gauge">Length|146
+Body width away from keys|70.6
+Width including keys|71.6
+Thickness clear of bump|7.6
+Overall thickness at camera|11.6
+Island far edge from A|47
+Island far edge from B|25
+Closest key edge from A|22
+Farthest key edge from A|80</div>
+<aside><b>Stop before 13S and 14S</b> if the phone projects beyond the gauge at a contact point, the gauge rocks, or a mismatch is larger than your measurement uncertainty. Check scale, warping and first-layer flare. Resolve the local mismatch instead of scaling the whole head. These are nominal dimensions, not production tolerances.</aside>
+<h2>After the gauge matches</h2>
+<p>Read X, Y and Z in the supplied print orientations. Check overall extrema including the mask flare. At the USB slot take the smallest opening. Compare the plug in the same directions. The rectangular CAD cut is a reference, not a guarantee of usable clearance.</p>
+<div class=measure data-group="13S and 14S">Bezel length X|184
+Bezel width Y|94
+Bezel depth Z|24
+Flat Bridge-1 length X|86
+Flat Bridge-1 width Y|10
+Flat Bridge-1 thickness Z|2.5
+Raised Bridge1 length X|86
+Raised Bridge1 depth Y|6.05
+Raised Bridge1 width Z|10
+Mask length X|155.18
+Mask width Y|76
+Mask depth Z|7
+USB slot across phone|15
+USB slot through thickness|9.5</div>
+<label>Warp, rough edges, repeat readings or hold reason<textarea></textarea></label>
+</section>
+<section><small>05 / 05 &nbsp; • &nbsp; DRY FIT &nbsp; / &nbsp; SERVICE CHECK</small>
+<h1>Fit, inspect and remove</h1>
+<ol><li>Set the bezel face down on microfiber. Seat the black mask with the camera flare at the earpiece end. Keep removable tape clear of the opening. Check for proud edges, debris and rocking.</li>
+<li>Use the dummy only. Support the perimeter lands with soft shims. Place it flat side toward the mask. From behind, keys up, island right. Slide straight in. Stop if the key ridge catches.</li>
+<li>Dry-position the flat bridge on the USB side and raised bridge over the camera. Check that each foot sits flush on its boss. Verify the four M2 × 6 screws and pilot engagement on the dummy fixture before fitting pads. Do not force a thread.</li>
+<li>Measure gaps using known plastic shim stacks with the dummy seated. Under each bridge check at two points. From the bottom of the body use 11.3 and 58.3 mm on the USB side, 11.3 and 32.3 mm on the camera side. These are the four 4 × 8 mm pad centers. Select soft pads by fitted gap. Avoid the camera, buttons and active glass.</li></ol>
+<div class=measure data-group="Dummy gaps">Front land gap, minimum before pads|0.45
+USB bridge lower / rear gap|1.05
+USB bridge upper / rear gap|1.05
+Camera bridge lower / rear gap|1.05
+Camera bridge upper / rear gap|1.05
+Island to arch, minimum clear gap|0.75</div>
+<ol start=5><li>Seat screws evenly by hand with the dummy. Never use them to draw a bridge down. Check for deformation or rattle over the mat. Remove and refit three times. Any bind, load on the island or movement under light handling means stop.</li>
+<li>Only after the dummy passes, try the powered-off handset in the supported, open assembly. Keep fingers on it. Check key travel and bridge position without screw pressure. Never tighten against glass. With the far end disconnected, check full USB plug seating and straight withdrawal. Do not lever the port.</li>
+<li>Remove cable. With the phone supported and the robot disconnected, compare the bare and masked selfie preview against a plain wall. Check corners and glare. Show a landscape grid and Marc’s eyes. Check centering and clipping within the central 132 × 60 mm sightline. The rear camera is enclosed. Lift out without prying.</li></ol>
+<div class=checks></div>
+<label>Evidence / next adjustment / first failed step<textarea></textarea></label>
+<aside>Leave untested rows pending. Export the CSV and photograph the fit without personal screen details. Keep plates 15 and 16 on hold until the results are reviewed.</aside>
+</section>
+<script>
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s))
+const statusMenu='<select aria-label="Result"><option>Pending</option><option>Pass</option><option>Review</option></select>'
+for(const el of all('.measure')){
+ const rows=el.textContent.trim().split('\n').map(line=>{const [label,val]=line.split('|');return '<tr><td>'+label+'</td><td>'+val+'</td><td><input aria-label="'+label+'" type=number min=0 step=any></td><td><output></output></td><td>'+statusMenu+'</td></tr>'})
+ el.classList.add('wide');el.innerHTML='<table class=test><thead><tr><th>'+el.dataset.group+'</th><th>CAD</th><th>Actual</th><th>Δ mm</th><th>Result</th></tr></thead><tbody>'+rows.join('')+'</tbody></table>'
+}
+const checks=['Mask seated','Keys clear','Dummy retained','Three removals','Phone fit','USB seats','Selfie view','Eyes / grid','Phone removes']
+$('.checks').innerHTML='<table>'+[0,3,6].map(i=>'<tr>'+checks.slice(i,i+3).map(v=>'<td>'+v+'</td><td>'+statusMenu+'</td>').join('')+'</tr>').join('')+'</table>'
+const inputs=all('input,select,textarea'),key='Marc.S22.bench.1.'+location.pathname
+function update(){
+ for(const tr of all('.test tbody tr')){
+ let v=tr.querySelector('input').value;tr.querySelector('output').value=v===''?'':(Number(v)-Number(tr.cells[1].innerText)).toFixed(2)
+ }
+}
+try{const a=JSON.parse(localStorage.getItem(key));if(a?.length===inputs.length)inputs.forEach((v,i)=>v.value=a[i])}catch{}
+update()
+document.addEventListener('input',()=>{update();try{localStorage.setItem(key,JSON.stringify(inputs.map(v=>v.value)));$('#save').textContent='Saved locally • export to transfer'}catch{$('#save').textContent='Local storage unavailable • export CSV'}})
+function records(){
+ const rows=[['Page','Item','CAD mm','Actual / text','Delta mm','Status']]
+ all('section').forEach((s,i)=>{
+ for(const label of s.querySelectorAll('label'))rows.push([i+1,label.firstChild.textContent,'',label.lastElementChild.value,'',''])
+ for(const tr of s.querySelectorAll('.test tbody tr'))rows.push([i+1,tr.cells[0].textContent,tr.cells[1].textContent,tr.querySelector('input').value,tr.querySelector('output').value,tr.querySelector('select').value])
+ })
+ all('.checks select').forEach((el,i)=>rows.push([5,checks[i],'','','',el.value]))
+ return rows.map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n'
+}
+$('#download').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([records()],{type:'text/csv;charset=utf-8'}));a.download='Marc-S22-fit-'+new Date().toISOString().replace(/[:.]/g,'-')+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+</script></html>

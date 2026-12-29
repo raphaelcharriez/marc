@@ -1,5 +1,7 @@
 # Marc   /   V8.4
 
+[Download S22 office kit](office/Marc-S22-Office.zip) · [Five-page worksheet](office/S22/Bench.pdf) · [Work laptop prompts](office/S22/Prompts.md)
+
 **A companion robot with four wheels, one rocker and a Galaxy S22 for a face.**
 
 [**Current state and next test**](PROJECT.md) · [Visit the project](https://raphaelcharriez.github.io/marc/) · [Print at the office](office/) · [Shop parts](shopping/) · [Explore motion](experiments/)

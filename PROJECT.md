@@ -2,6 +2,8 @@
 
 **Next session — V8.4 Plate 00.** Start with the [office handoff](office/README.md). The first physical fit results are still unknown. The immediate goal is an easy first assembly with enough clearance for natural movement.
 
+After Plate 00, use the [S22 office kit](office/Marc-S22-Office.zip). Record the bare phone, cable and cooled gauge in the [worksheet](office/S22/Bench.pdf) before 13S and 14S. The five mesh envelopes and offline export were checked. Office profiles, slicing and all physical outcomes remain pending.
+
 ## Design decisions
 
 Phone target — base Galaxy S22. Use the [S22 head study](marc/v8/S22/) and its 03S phone gauge, 13S bezel and bridges, and 14S mask. The original V8.4 PDF and phone blank show the S23. The S22 study passed 365 nominal checks and five mesh comparisons. Measure the real island, keys, front lens and plug before committing to head prints. Plate 00 stays first. Interchangeable cradles remain deferred.
