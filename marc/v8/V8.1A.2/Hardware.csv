@@ -1,0 +1,19 @@
+Stage,Item,Quantity,Fit or inspection
+Manual,6804-2RS bearing,2,20 x 32 x 7 mm. Inspect exposed inner race width
+Manual,Rectangular aluminum tube,1,137 mm long x 6 x 10 with 1.5 mm wall. Measure profile and corner radius first
+Manual,M3 x 25 socket head,4,Two cap screws per end. Nominal head diameter 5.5 mm
+Manual,M3 hex nut,4,5.5 across flats x 2.4 mm. Seat captive from below
+Manual,M2 x 25 socket head,2,One removable cross pin per end. Max head diameter 4 mm
+Manual,M2 hex nut,2,4 across flats x 1.6 mm
+Manual,M4 x 30 socket head,4,Two stops and two temporary passive axes. Standard head diameter 7 mm
+Manual,M4 nylon locknut,4,7 across flats and check thread through locking element
+Manual,M4 plain washer,2,9 OD x 4.3 ID x 0.8 mm. One under each passive locknut
+Manual,M2 x 8 countersunk 90 degree,8,Check diameter <=4.2 and flush fit. Test thread in 1.7 mm pilot
+Manual,M3 x 16 socket head,4,Deck to carrier. Check 2.56 mm pilot threading in scrap
+Workshop,Square and calipers,1 each,Measure fit before cutting tube or printing carrier
+Workshop,Clamps and flat mounting board,1 set,Support both side plates without squeezing them together
+Workshop,Tube drilling fixture and suitable bits,1 set,Two opposed 2.3 mm holes per station through tube walls
+Servo trial,ST3215 standard 12 V variant,1,Unpowered mechanical test only. Verify output and mounting geometry
+Servo trial,Matching horn and original center retainer,1 set,19.2 mm disk with 4 usable M2 threads on 14 mm PCD
+Servo trial,M2 x 14 pan head,4,Conditional on actual horn threads. Head <=4 x 1.6 mm
+Servo trial,M2 x 5 pan head,2,Conditional on usable tapped case depth. Head <=4 x 1.6 mm

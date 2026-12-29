@@ -1,0 +1,73 @@
+A,B,axis separation mm at rest
+3S pack max,Feather S3,1.5
+3S pack max,BNO085,1.6999999999999993
+3S pack max,DRV8833,1.5
+3S pack max,ST3215 L,4.0
+3S pack max,5142 L,23.0
+3S pack max,Encoder clearance L,15.0
+3S pack max,Shaft L,55.0
+3S pack max,ST3215 R,4.0
+3S pack max,5142 R,23.0
+3S pack max,Encoder clearance R,15.0
+3S pack max,Shaft R,55.0
+Feather S3,BNO085,8.3
+Feather S3,DRV8833,11.149999999999999
+Feather S3,ST3215 L,4.000000000000002
+Feather S3,5142 L,47.65
+Feather S3,Encoder clearance L,45.65
+Feather S3,Shaft L,52.15
+Feather S3,ST3215 R,4.000000000000002
+Feather S3,5142 R,47.65
+Feather S3,Encoder clearance R,45.65
+Feather S3,Shaft R,52.15
+BNO085,DRV8833,9.2
+BNO085,ST3215 L,4.199999999999999
+BNO085,5142 L,16.65
+BNO085,Encoder clearance L,14.649999999999999
+BNO085,Shaft L,42.2
+BNO085,ST3215 R,23.200000000000003
+BNO085,5142 R,42.2
+BNO085,Encoder clearance R,34.2
+BNO085,Shaft R,74.2
+DRV8833,ST3215 L,26.0
+DRV8833,5142 L,45.0
+DRV8833,Encoder clearance L,37.0
+DRV8833,Shaft L,77.0
+DRV8833,ST3215 R,4.0
+DRV8833,5142 R,19.5
+DRV8833,Encoder clearance R,17.5
+DRV8833,Shaft R,43.0
+SG92R inverted,QT Py C3,13.649999999999999
+SG92R inverted,Ear PCB L,47.5
+SG92R inverted,Ear PCB R,47.5
+QT Py C3,Ear PCB L,31.5
+QT Py C3,Ear PCB R,31.5
+ST3215 L,5142 L,30.0
+ST3215 L,Encoder clearance L,28.0
+ST3215 L,Shaft L,34.5
+ST3215 L,ST3215 R,40.0
+ST3215 L,5142 R,59.0
+ST3215 L,Encoder clearance R,51.0
+ST3215 L,Shaft R,91.0
+5142 L,Encoder clearance L,0.0
+5142 L,Shaft L,0.0
+5142 L,ST3215 R,59.0
+5142 L,5142 R,78.0
+5142 L,Encoder clearance R,70.0
+5142 L,Shaft R,110.0
+Encoder clearance L,Shaft L,32.0
+Encoder clearance L,ST3215 R,51.0
+Encoder clearance L,5142 R,70.0
+Encoder clearance L,Encoder clearance R,62.0
+Encoder clearance L,Shaft R,102.0
+Shaft L,ST3215 R,91.0
+Shaft L,5142 R,110.0
+Shaft L,Encoder clearance R,102.0
+Shaft L,Shaft R,142.0
+Ear PCB L,Ear PCB R,85.0
+ST3215 R,5142 R,30.0
+ST3215 R,Encoder clearance R,28.0
+ST3215 R,Shaft R,34.5
+5142 R,Encoder clearance R,0.0
+5142 R,Shaft R,0.0
+Encoder clearance R,Shaft R,32.0

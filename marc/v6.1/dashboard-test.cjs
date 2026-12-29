@@ -1,0 +1,26 @@
+const {chromium}=require('../../lab/node_modules/playwright-core'),assert=require('assert')
+;(async()=>{
+let b=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',args:['--enable-unsafe-swiftshader']})
+try{
+let ctx=await b.newContext({viewport:{width:1340,height:1080}})
+let d=await ctx.newPage(),errors=[],origin='http://127.0.0.1:17851'
+d.on('pageerror',e=>{console.log(e.message);errors.push(e)})
+let read=async()=>await (await ctx.request.get(origin+'/overview')).json()
+let before=await read()
+await d.goto(origin+'/dashboard');await d.waitForSelector('#state:not(.off)',{timeout:3500})
+await d.waitForTimeout(4200)
+let after=await read()
+assert.deepEqual(before.counts,after.counts)
+assert(!JSON.stringify(after).includes('Waffle'))
+let f=await ctx.newPage();await f.goto(origin);await f.waitForTimeout(380)
+await f.click('#menu');await f.fill('#line','Remember that my boat is called Mango');await f.press('#line','Enter');await f.waitForTimeout(250)
+await d.bringToFront();await d.waitForTimeout(400)
+assert.match(await d.innerText('#noteTitle'),/1/);assert.notEqual(await d.innerText('#mood'),'No signal')
+await d.locator('#energy').fill('43');await d.waitForTimeout(300)
+assert.equal(await f.inputValue('#energy'),'0.43')
+await d.locator('#energy').blur();await d.screenshot({path:'Dashboard.png',fullPage:true})
+let download=d.waitForEvent('download');await d.click('#download');let file=JSON.parse(require('fs').readFileSync(await (await download).path()));assert(!JSON.stringify(file).includes('Mango'))
+await d.setViewportSize({width:390,height:844});assert((await d.evaluate(()=>document.body.scrollWidth))<=390)
+assert(!errors.length);console.log('PASS passive reads, privacy, Mac expression and traits sync, export, mobile width')
+}finally{await b.close()}
+})()

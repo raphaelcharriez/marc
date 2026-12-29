@@ -1,0 +1,46 @@
+Area,Part,Count,Fit check
+Beam,M3x25 socket,4,5.5 AF M3 plain nuts in underside seats
+Beam and driven discs,M3 plain nut,12,4 beam and 8 rim
+Passive pivot,M3x22 socket,1,Check full nylon engagement and free running before covers
+Pivot and wheel axles,M3 nylon locknut,5,One passive and four wheel axles
+Front axle,M3x16 socket,2,Check front bearing preload
+Rear axle,M3x40 socket,2,Check rear bearing preload
+Core,M3x14 socket,8,Four per wheel
+Hub,#2-56 x 5/16 pan,8,1079 imperial tapped hubs
+Motor,M1.6x3 pan,4,5142 verify thread depth before tightening
+Side bridge,M3x6 button,4,Inside
+Side bridge,M3x8 button,4,Outside
+Side bridge,M3 insert,8,Measure first. Compare boss bore to actual insert specification
+Wheel shell,M2.5x8 pan trial,4,Check 4 mm support and head recess before use
+Bearing keepers,M2x6 countersunk 90 degrees,10,Five per 6804. Heads flush
+R servo,M2x5 pan,2,Confirm real thread type and non-bottoming engagement
+R horn,M2x14 pan,4,14 mm pitch circle plus supplier center screw
+Pack bridge,M3x10 socket,2,Hard stops on posts
+Bay bridge,M2x8 low pan,2,Height under lid
+Shelf,M3x8 socket,4,Thread before installing boards
+Lid,M3x14 socket,4,Fit before head
+Spindle,M2x8 low pan,2,From below before lid
+Stop,M2x6 low pan,2,Max 3.9 mm head OD and 1.5 high. Check cap recess
+Frame to collar,M2x8 low pan,4,Short bit inside frame
+Phone bridges,M2x6 low pan,4,Do not load phone glass
+Bezel to frame,M2x8 low pan,4,Inside rear opening
+Rear cover,M2x16 low pan,4,Check boss pilot and thread depth
+Ear diffusers,M2x10 pan and M2 nuts,4,Small head at flange. Rotate nut away from LED
+Rocker bearings,6804 20x32x7 mm,2,Check seals and hubs
+Yaw,6805 25x37x7 mm,1,Thrust shim 25.2 ID 28 OD 0.45 thick below bearing
+Axles,624ZZ 4x13x5 mm,6,One driven and two idler per side
+Front sleeve,4 OD x 3.1 minimum ID brass mm,2,10.8 mm CAD length
+Rear sleeve,4 OD x 3.1 minimum ID brass mm,2,30.8 mm CAD length
+Spacers,5 OD slip over 4 mm sleeve,8,Per side front 2 mm rear 2 / 9 / 2 mm. Measure before cutting
+Drive,Pololu 5142 + encoder leads,2,Check plug and motor face depth
+Hub,Pololu 1079 with supplied set screw,2,3 mm D shaft
+Rocker,ST3215 12 V layout,1,Matching 19.2 mm disc and 4 threaded holes
+Neck,SG92R and supplied horn,1,Real spline to tongue interface pending
+Board,ESP32-S3 Feather 5477,1,Bare board envelope only
+Board,DRV8833 2130,1,Use headerless mockup
+Board,IMU envelope,1,23 x 26 mm reserved
+Lower bay,Dummy regulator and bus adapter,1 each,Printed on plate 03
+Pack,Dummy pack only,1,58 x 31 x 16 mm
+Phone,Dummy S23 only,1,146.3 x 70.9 mm plus camera bumps
+Ears,5 mm RGB placeholder,4,Confirm module and lead style before fitting
+Workshop,Low profile ties + insulating pads + thin removable tape,1 set,Fit pads to measured gaps

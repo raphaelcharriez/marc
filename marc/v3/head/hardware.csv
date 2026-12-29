@@ -1,0 +1,18 @@
+Interface,Count,Nominal fit,Before ordering
+Cowl to V3.3 deck,6,M3 clearance 3.56 mm and head recess 6.6 mm,Select longer low-profile screws after checking deck countersinks and pilot depths
+Spindle to cowl,2,M2.5 flat head through 3.2 mm into 2.1 mm pilots,Check tap depth and flush underside
+Thrust face,1,Low-friction washer 28.7 ID 42 OD 0.45 mm thick,Measure friction and play
+Keeper to spindle,2,M2 recessed through retainer into 1.7 mm pilots,Check for horn clearance
+Servo drive tongue,1,8 x 13 x 3.75 envelope,Adapt supplied horn to actual spline and verify output height
+Frame to collar,4,M2.5 through 2.84 holes into 2.08 pilots,Access through open head before fitting electronics
+Power interface,2,3.3 mm holes for insulated contact sleeves,Select matching spring pins and gold pads with verified preload and current rating
+SG92R,1,Inverted 23 x 11 x 29 envelope,Check flange and output axis with actual unit
+Servo straps,2,Up to 3 mm wide,Mock-up only until positive mount tested
+Ear flanges,4,M2 clearance and 30 mm centres,Check thread and light leakage
+RGB pixels,4,5 mm LED packages two per shoe,Confirm PCB thickness and strain relief
+QT Py C3,1,22 x 17.8 x 5.7 board envelope,Check USB access solder pins and antenna
+Board strap,1,3 mm wide,Add insulation and connector service loop
+Phone bridges,4,M2 through 2.4 mm clearance into 1.76 mm pilots,Check pilot depth against lip
+Phone pads,1 set,0.45 front and 1.05 rear nominal gaps,Fit soft dielectric pads without pressure on screen or battery
+Bezel to frame,4,M2.5 clearance into 2.08 mm pilots,Access through rear with cover removed
+Rear cover to frame,4,M2.5 in 5.7 mm counterbores,Select length from actual grip and pilot depth

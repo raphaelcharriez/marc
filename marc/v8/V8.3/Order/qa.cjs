@@ -1,0 +1,2 @@
+const pw=require('../../../../lab/node_modules/playwright-core');
+(async()=>{let b=await pw.chromium.launch({channel:'chrome'});try{let p=await b.newPage();p.on('pageerror',console.error);await p.goto('file://'+process.cwd()+'/Order.html');console.log(await p.evaluate(()=>[0,1,2,3].map(i=>{preset(i);return balance.textContent})));await p.setViewportSize({width:390,height:844});console.log(await p.evaluate(()=>document.body.scrollWidth));await p.evaluate(()=>resetAll())}finally{await b.close()}})()

@@ -1,0 +1,73 @@
+from pathlib import Path
+import csv
+pages=[
+('Marc V8.3','Marc','00   •   Office build','Start with plates 01–03. The goal is an unpowered, serviceable mockup that accepts the phone blank and inert battery block. This is the first full set of robot plates. No printed or powered prototype has been verified.',[
+'Unzip everything. Open Start.html for a saved checklist, Assembly.pdf for the bench and Hardware.csv for counts. Plate numbers 08, 09 and 10 each have an L and R file.',
+'Use the V8.3 parts together. The left bearing stack, tub, shelf, lid and head mounts have changed. Keep V8.1A.3 bench rails separate.',
+'In Marc-V8.3.blend use camera view at frame 1 for neutral, 61 for the modules and 121 for phone service. Group 13 shows wire clearance at neutral. Orange marks new fasteners.',
+'Bring calipers, hand drivers, a short bit, a square, a padded mat, a marker and labelled trays. Use the printed dummies in place of all powered devices.'],
+'Build limit · A fit trial can proceed now. Power distribution, charging, battery protection, mechanical travel stops and the actual yaw horn coupling remain unresolved. Keep the phone and a live cell out of this build.'),
+('Check the printer first','Modules','01   •   01–03 / fit pieces','Open each 3MF as independent objects in Bambu Studio. Set the actual printer, nozzle, build surface and material. Keep millimetres and 100% scale. These are geometry plates without machine profiles, support settings or G-code.',[
+'01 PETG · From the notched end the strip bores are 1.64, 1.72, 1.80, 2.48, 2.56, 2.64, 3.40 and 2.44 mm. Try M2 and M3 in the respective middle pilots. Cut trial threads with a matching tap. Reject splitting or stripped threads.',
+'Check the 6804 seat with light hand pressure. Try the 02 solid PLA-CF key on the PETG seat with two M3 × 25 and nuts. Both shoulders must sit flat. Use the nozzle specified for your spool.',
+'03 · Measure the printed phone, pack and two bay blanks. Compare with hardware including leads and headers before committing to large shells. Record dimensions in Fit-log.csv.',
+'For PETG start with 0.16 mm layers, four walls, five top and bottom layers and 30% infill on a 0.4 mm nozzle. Use the material profile for temperature. Inspect every layer and support overhangs.'],
+'Stop on any mismatch · Never globally rescale the assembly to fix a single hole. PlateManifest.csv links the file names, materials and slicing notes. Individual STL files duplicate the plate geometry.'),
+('Make the two wheel sides','Frame','02   •   08–11 / left and right','Keep the cosmetic covers, trim and plugs off until the pivot and axle checks pass. The R side accepts the rocker servo. Look for the long through-bolt boss on L.',[
+'Seat four M3 inserts per side bridge only after checking the printed bore against your insert. Trial-fit the inner and outer plates with two M3 × 6 inboard and two M3 × 8 outboard. Remove the outer plate for access.',
+'Fit each motor with two M1.6 × 3 screws. Align the 1079 hub set screw with the shaft flat. Use four #2-56 × 5/16 screws per hub. Join the disc and front core with four M3 × 14 and nuts. Seat the flexible tread evenly.',
+'Place a 624 bearing in the outside front core. Trial-fit its sleeve, 2 mm spacer and M3 × 16 axle. Check tire clearance without back-driving the motor.',
+'For the rear idler, stack the printed collar inside the rail, then rail, 2 mm spacer, bearing, 9 mm spacer, bearing, 2 mm spacer and outer plate. Run the rear sleeve through the bearing stack. Trial-fit M3 × 40 from outside with a locknut inside.'],
+'Measure the actual stack before cutting sleeves. The bearing inner rings should be supported without the spacers rubbing seals. Check free rear rotation and no wheel-to-shell contact.'),
+('Join the rocker and beam','Joint','03   •   04–05 / 08','Install the two 6804 bearings from the sides of the tub. Secure each keeper with five flush M2 × 6 flat heads. The keeper must retain the outer race without rubbing. Support the tub at axle height.',[
+'L · Seat the stepped boss through the bearing from outside. Its small spigot enters the rail. Put the retainer against the inner race from inside. Insert M3 × 22 from outside and a locknut inside. Check nylon engagement, end play and free motion. No L backer.',
+'R · Offer the unplugged servo in the open tub. Verify the matching horn, center retainer and backer before fitting the outer boss and rail. Check two M2 × 5 case and four M2 × 14 horn screws against the real threads. Stop at a loose fit if neutral is unknown.',
+'04 · Beam broad face down, keys up. Try five walls and 12 top and bottom layers, 45% gyroid and solid end modifiers over the outer 13 mm each side. Inspect bolt paths before slicing.',
+'Capture two M3 nuts per rail. Drop in the beam. Start all four M3 × 25 before snugging diagonally. Confirm equal front and rear spacing. Leave loose guards and both side shells off until access checks pass.'],
+'The through bolt and covers require this order. Do not force the servo shaft or turn the powered drive by hand. Guard attachment and wheel shell screw engagement are trial fits.'),
+('Install the inert pack','Power','04   •   05 tub + 07 retainers','The cradle and power bay now print as part of the tub. In the picture the short teal bar captures the light blue block. The long bar covers both electronics blanks.',[
+'Remove support from the cradle floor, pillow posts, lead notch and bearing pockets. Clear and tap pilots by hand with the parts empty. Fit the two retainers without blocks first.',
+'Lower the 58 × 31 × 16 mm inert block into the cradle. Feed a mock lead through the rear notch before fitting the hold-down. Use two M3 × 10 on the short bar.',
+'The bar seats against hard stops with a nominal 2.5 mm gap above the dummy. Fit removable soft shims against the dummy only. Eliminate rattle without bending the beam.',
+'Place the 19 × 36 × 27 regulator and 19 × 39 × 27 adapter blanks in their matching pockets. Install the long strip with two M2 × 8. Nominal headroom is 4 mm. Check that both blocks can be removed after undoing the strip.'],
+'These dimensions are mockups. Do not clamp a pouch cell, use the dummy gap as a battery recommendation or compress electronic components. Confirm the real pack, insulation, connector and venting requirements before redesigning for power.'),
+('Mount the logic shelf','Stack','05   •   07 / shelf','The controller, driver and IMU sit above the pack and rocker. Fit the shelf before the lid. Check the actual underside of each board before choosing insulated mounting pads.',[
+'Place a 1 mm insulating pad under each bare-board mockup. Use removable adhesive pads on flat areas only. No exposed pins against the shelf. Use off-board slots for strain relief.',
+'With shelf center as origin, +X is toward the rear and +Y toward R. Feather center is (+2, −21), driver (−23, +24), IMU (+11, +24) mm. Align each long axis as shown. Keep connectors accessible.',
+'The Feather allocation uses a 52.3 × 22.7 × 7.2 mm envelope without headers. Check lid contact with a removable paper witness before using a real board. Do not assume pin headers will fit.',
+'Bring the leads through the edge openings. Lower the shelf onto the four side supports. Start four M3 × 8 screws. Confirm you can lift it clear without untying anything attached to the tub.'],
+'The lower shelf and battery area are now independently accessible after the lid is removed. Physical board hole patterns and actual plugs still need matching.'),
+('Route before closing','Routes','06   •   Cable mockup','Use soft cord first. At frame 1 hide the head and lid to inspect the color paths. Loom.csv reports centerline lengths with no allowance for bends or service slack. These are routing guides, not cut lengths or electrical connections.',[
+'Blue · Bring the motor leads in from the front side openings, clear of both keys. Route up around the front shelf edge to the driver. Keep a free loop between fixed motors and tilting tub.',
+'Orange · Route from the servo bus toward the rear shelf notch, up through the notch and over the bay wall. Red represents the dummy pack lead through its own opening. Keep the two paths separate.',
+'Green · Bring the head lead through the 8 × 13 mm lid opening behind the collar. Anchor loosely at the slots. Form a loop outside the rear of the neck and bring it through the low rear-cover opening. Split to yaw and each ear shoe.',
+'Mock unplugging all module leads before lifting the shelf. Mark connector positions. Replace cords with measured harnesses only after checking plug passage, bend radius, yaw and pitch slack.'],
+'Model diameters are 3.5 mm for main paths and 2.5 mm for ear branches. Only neutral centerline clearance was tested. Sharp corners are schematic. There is no wired USB connection to the phone.'),
+('Fasten the lid and neck','Service','07   •   06 and 12','Complete the spindle from below while the lid is separate. Once the head is attached its frame obstructs two lid screws.',[
+'Place the spindle on the reinforced center pad. Use two M2 × 8 from below. Confirm both heads are clear of the electronics. Thread the mock neck lead before lowering the lid.',
+'Lower the lid and nose as one piece. Confirm the seam closes without force. Use four M3 × 14 from above. Leave the head off until all four are seated.',
+'Place the 0.45 mm purchased thrust shim, 6805 bearing and collar around the spindle. Check the bearing enters the collar squarely. Install the stop cap with two M2 × 6 low heads before installing the frame or servo.',
+'Use a short hand bit through the open frame to install four M2 × 8 into the collar. Check that both ears face upward. Fit the yaw dummy without forcing the spline.'],
+'The printed stop is part of the yaw study. It does not provide rocker travel stops. SG92R horn geometry and retention still require the actual servo. Keep the head supported while checking it.'),
+('Capture the phone blank','Face','08   •   12–18 / head','Lay the bezel on a soft surface. Keep its front face protected. Start with the printed S23 dummy and verify removal before closing the rear.',[
+'Seat the black mask with thin removable tape outside the screen opening. Use removable edge pads at the front lands. The modeled gap near the long edges is about 0.45 mm. Keep the camera openings clear.',
+'Place the dummy screen toward the mask. Fit both bridges across the back at ±40 mm with four M2 × 6 total. The rear gap is about 1.05 mm. Shim to the dummy, support the perimeter and keep the three camera bumps free.',
+'Mock the LEDs on the shoes. Feed each lead through the enlarged slot. Fit the ear flanges with two M2 × 10 and nuts per ear. Verify the nut clears the light source and the shoe sits flat.',
+'Attach the bezel to the open frame from inside with four M2 × 8. Feed the green loop out the rear slot. Seat the back with four M2 × 16. Leave the four TPU plugs off until the screws can be accessed and removed easily.'],
+'Check that the dummy comes out without levering the mask, flexing the frame or pressing the display. Do not tighten bridges against real glass. The camera and button clearances still need a physical check.'),
+('Prove service access','Marc','09   •   Acceptance','Record any failure against the object name and plate in Fit-log.csv. Keep the robot supported and disconnected. A successful pass is a reversible assembly of the dummy components.',[
+'Mark all four beam screws. Check the rear idlers and axle nuts. Trial-fit the panels with two M2.5 × 8 per side only if the bosses engage. Apply removable tape to cosmetic discs after confirming service access.',
+'Remove rear plugs, rear cover and front unit. Remove the dummy and verify no pad has shifted. Repeat once. Check ear leads and the rear slot for abrasion.',
+'Support the head before removing the four collar screws. Disconnect the mock lead. Remove the lid, shelf and pack bridge. Verify the dummy comes out vertically and no support must be pried aside.',
+'Log the first inaccessible screw, connector that will not pass, loose boss and any rocking at the four wheels. Photograph the assembled and opened states before changing geometry.'],
+'Checks cover nominal CAD, not production tolerances. Pitch sampled −8° through +8° by 1°. Selected insertion paths sampled by 1 mm. No powered, endurance, tool torque or real printer tests have been performed.')]
+template=Path('../V8.2/guide.py').read_text().split('s="""<!doctype')[1]
+template='s="""<!doctype'+template.replace('range(7)','range(len(pages))').replace('marc82','marc83').replace('V8.2','V8.3').replace('Marc &nbsp; / &nbsp;','<a href="PlateManifest.csv">Plates</a> <a href="Hardware.csv">Hardware</a> <a href="Fit-log.csv">Log</a> ').replace('11pt/1.4','11.5pt/1.45').replace('nav{font-size:13px}','nav{font-size:12px}nav a{padding:3px}')
+exec(template)
+notes=['Pilot strip and joint gauges. No supports in bores','Solid key sample. Match beam profile','Camera bumps up. Measure before using','Five walls. Solid modifiers on ends. See guide','Open top up. Support bearing pockets and shelves. Clear lead notch','Roof down. Support curved roof and nose. Inspect center boss','Keep bars flat. Check slots and pilot positions','Support bosses. Protect bearing journals and captured nut pockets','Axles vertical. Inspect bearing bores and rim nut seats','Use cosmetic side protection and removable support','Flexible fronts only. Check stretch fit','Inspect bearing bore and stop recesses','Check lip supports and mask seat','Protect black front. Remove burrs from opening','Support internal tabs. Check short driver access','Inspect vents and rear cable exit','Open base down. Keep diffuser hollow','Small plugs. Add brim if needed']
+with open('PlateManifest.csv','w') as f,open('Fit-log.csv','w') as log:
+ w=csv.writer(f);q=csv.writer(log);w.writerow(['File','Count','Material','Slice review']);q.writerow(['Plate','Part','Measured mm','Fit','Access','Notes'])
+ for p in sorted(Path('plates').glob('*.3mf')):
+  matches=[row for row in csv.DictReader(open('Print.csv')) if row['plate']==p.stem]
+  w.writerow([str(p),len(matches),'PLA-CF' if 'PLA-CF' in p.name else p.stem.split('-')[-1],notes[int(p.stem[:2])-1]])
+  for r in matches:q.writerow([p.stem,r['part'],'','','',''])

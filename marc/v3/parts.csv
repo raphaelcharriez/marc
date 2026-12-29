@@ -1,0 +1,16 @@
+Stage,Part,Qty,Each_USD,Evidence,Link
+Drive,Pololu 5142 210 to 1 MP 6V rear connector,2,29.95,listed,https://www.pololu.com/product/5142/specs
+Drive,Pololu 2130 DRV8833,1,10.95,listed,https://www.pololu.com/product/2130
+Body,Adafruit 5477 Feather ESP32-S3,1,17.50,listed,https://www.adafruit.com/product/5477
+Body,Adafruit 4754 BNO085 SPI,1,29.50,listed,https://www.adafruit.com/product/4754
+Head,Adafruit 5405 QT Py ESP32-C3,1,9.95,listed,https://www.adafruit.com/product/5405
+Head,Adafruit 169 SG92R,1,5.95,listed,https://www.adafruit.com/product/169
+Lift,Waveshare 22414 ST3215 12V,2,21.99,listed,https://www.waveshare.com/st3215-servo.htm?sku=22414
+Power,Tattu 850mAh 3S XT60,1,14.99,regular price reference only,https://www.genstattu.com/tattu-850mah-11-1v-75c-3s1p-lipo-battery-pack-with-xt60-plug.html
+Power,Compatible balance charger with power supply,1,25,allowance,
+Power,Power conversion cutoff protection and bus interface,1,35,allowance,
+Head,Four pixels buffer and passives,1,8,allowance,
+Drive,Tyres hubs shafts and bearings,1,43,allowance,
+Body,Cables dock fasteners and harness,1,20,allowance,
+Print,Material,1,18,allowance,
+Reserve,Tax freight and iteration,1,55,allowance,

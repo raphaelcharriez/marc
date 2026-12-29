@@ -1,0 +1,11 @@
+Test,Evidence,Status,Measured,Notes
+Joint coupons,5 cycles without cracking or stripping,UNTESTED,,
+Tray retention,Dummy stays clear of screws and cannot shift,UNTESTED,,
+Rear mounts,"Ties and insulation clear pins, terminals and vents",UNTESTED,,
+Hood,No rub through full travel,UNTESTED,,
+Cables,No tension through asymmetric poses and service moves,UNTESTED,,
+Disconnect,Independent isolation and manual restart,UNTESTED,,
+Fuse,"Current, inrush, rating and interrupt review",UNTESTED,,
+Cell protection,Simulated low cell and sense failure,UNTESTED,,
+Servo supply,Scope max including braking transient,UNTESTED,,
+Thermal,Closed cover and combined loads,UNTESTED,,

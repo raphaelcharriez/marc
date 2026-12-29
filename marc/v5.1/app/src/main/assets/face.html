@@ -1,0 +1,398 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Marc OS · Face</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:black;color:#fff6e6;font:15px system-ui,sans-serif;user-select:none}canvas{position:absolute;inset:0;margin:auto;width:min(100vw,213.33vh);height:min(100vh,46.875vw);touch-action:none}
+button,input{color:inherit;font:inherit;padding:11px 15px;background:#25242d;border:1px solid #383741;border-radius:15px;cursor:pointer}button:active,.on,.gold{background:#ffb74c;color:#211200}button:disabled{opacity:.35}#bar{position:fixed;bottom:5%;left:0;right:0;display:flex;justify-content:center;gap:9px;transition:opacity .3s;pointer-events:none}#bar button{pointer-events:auto}.dim{opacity:.13}#bar.dim button{pointer-events:none}
+#msg{position:fixed;top:6%;width:100%;padding:0 9%;text-align:center;font-size:clamp(15px,2vw,23px);pointer-events:none;color:#ffe1b4}
+#settings{position:fixed;inset:0;background:#121119;overflow:auto;padding:18px max(6vw,18px)}
+.box{max-width:850px;margin:auto}h1{font-size:22px;letter-spacing:-.7px;margin:0}h2{font-size:14px;margin:18px 0 9px;color:#ffd691}.row,label,form{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.spread{justify-content:space-between}form input{min-width:100px;flex:1;background:#080810}small,p{color:#bab6ca;line-height:1.5;font-size:13px}input[type=range]{accent-color:#ffb74c;width:105px;padding:0}#traits{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px}label{justify-content:space-between}#moods{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}#moods button{padding:10px 4px;font-size:14px}#moods button:before{content:'';display:inline-block;width:7px;height:7px;background:var(--t);margin-right:6px;border-radius:8px}#feedback{color:#ffce7e}#sorry{position:fixed;bottom:5%;left:50%;transform:translateX(-50%)}#sorry:disabled,body:has(#sorry:enabled) #bar{display:none}
+@media(max-width:580px){#moods{grid-template-columns:repeat(3,1fr)}#traits{grid-template-columns:1fr}#bar button{padding:10px}}
+#notes{color:#c8c6d7;overflow-wrap:anywhere;padding:10px 0}#notes>div{padding:6px;border-bottom:1px solid #333}#busy{position:fixed;right:5%;top:5%}#msg{font-size:clamp(14px,2.1vh,19px);top:2%;line-height:1.25;overflow:auto;max-height:20vh}input{accent-color:#ffb74c}#transcript{white-space:pre-line;overflow-wrap:anywhere}
+</style>
+<canvas id="face" width="1024" height="480" aria-label="Touch Marc's face"></canvas>
+<div id="msg" role="status"></div><div id="bar"><button id="talk">Speak</button><button id="type">Type</button><button id="menu">Controls</button></div>
+<button id="sorry" disabled>I’m sorry</button>
+<button id="busy" hidden>Cancel</button><section id="settings" hidden><div class="box">
+<div class="row spread"><h1>Marc OS <small> / 5.1 · Companion</small></h1><button id="done" class="gold">Show face</button></div>
+<h2>Talk to Marc</h2><div class="row spread"><label><input id="ai" type="checkbox">Local AI</label><small id="link"></small></div>
+<p>With AI on, your message, the last four exchanges, name, notes and traits go to the local Mac helper. No cloud AI. Use “Remember that…” to save a note. Try “Be more playful” to adjust a trait.</p><form id="chat"><input id="line" maxlength="300" autocomplete="off" placeholder="Try “Call me Raphael” or “Make me laugh”"><button>Send</button></form>
+<p id="feedback"></p>
+<h2>Expression</h2><div id="moods"></div>
+<h2>Personality</h2><div id="traits"></div>
+<h2>Touch response</h2><div class="row"><div class="row" id="modes"></div><button id="sound">Purr off</button></div>
+<p>Tap the middle to boop. Stroke the forehead, tickle a cheek or hold an eye. Five quick pokes make him sulk. Tap the top edge to bring controls back.</p>
+<h2>Memory</h2><label>Occasional conversation starters<input type="checkbox" id="nudge"></label><div id="notes"></div>
+<details><summary>Recent conversation</summary><p id="transcript"></p></details><button id="fresh">Clear conversation</button><h2>Phone services</h2><div class="row"><button id="voice">Voice off</button><button id="photo">Check a color</button><button id="scan">Find ESP32</button><button id="clear">Forget me</button></div>
+<p id="privacy"></p><p>Your name, notes and sliders stay on this device. Recent chat lasts until closed or cleared. Bluetooth discovery only. No motor control.</p>
+</div></section><span hidden id="reaction"></span>
+<script>
+const $=id=>document.getElementById(id),face=$('face'),ctx=face.getContext('2d'),phone=!!window.Handset
+const defaults={energy:.75,play:.65,curiosity:.6,shy:.15,intensity:1,pitch:0,yaw:0,gaze:0,open:1,light:1,lock:0,color:'#ffbf53',speed:1}
+let p={...defaults},nickname='',speaking=false,clip='Idle',began=performance.now(),timer,hideTimer,frame
+// Marc 4.2. Pure, deterministic sampler. Time in seconds, angles in degrees.
+const moods={
+ Happy:['#ffb338',2.6],Giggle:['#ff953e',2],Curious:['#55dcca',3.2],Love:['#ff709e',3.4],
+ Sleepy:['#aba0ff',4.6],Surprise:['#ffe570',2.2],Sad:['#72bfff',3.6],Excited:['#ff825b',2.6],
+ Sneeze:['#90e5ef',2.4],Yawn:['#ab99ff',4.4],Dance:['#ed81ff',4],Idle:['#ffb948',6]}
+const clamp=(v,l,h)=>Math.max(l,Math.min(h,v))
+function pose(name,t,p){
+ let {energy:E,play:P,curiosity:C,shy:S,intensity:I}=p
+ let dur=moods[name][1],f=t/dur,b=(c,w)=>Math.exp(-(((t-c)/w)**2)),sin=Math.sin
+ let a=name==='Idle'?0:clamp(Math.min(f*6,(1-f)*5),0,1)
+ a=a*a*(3-2*a)*I
+ let pitch=0,yaw=0,gaze=0,up=0,h=1,curve=0,tilt=0,asym=0,heart=0,w=1,pulse=0
+ switch(name){
+ case 'Giggle':
+ pulse=b(.65,.10)+.79*b(.96,.095)+.48*b(1.25,.10)
+ pitch=3.7*pulse-1.4*b(.35,.14)-.65*b(1.56,.18);yaw=-5*b(.5,.29)+4*b(1.22,.41)
+ h=1-.92*Math.min(1,pulse*1.4);curve=.85;break
+ case 'Happy':curve=1;h=.32;yaw=6*sin(5*t);pitch=1.9*sin(6*t);break
+ case 'Love':heart=1;pitch=2*b(1.7,.9);yaw=-5+3*sin(3*t);pulse=(1+sin(7*t))/2;break
+ case 'Curious':yaw=(10+C*9)*(b(1.15,.8)-.55*b(2.4,.45));gaze=.8*sin(t*2);up=.4;asym=.55;pitch=-2+4*b(1.7,.55);break
+ case 'Sleepy':h=.14+.35*b(1.75,.21);pitch=4*b(1.4,.95)+3*b(3.5,.65);yaw=-6;break
+ case 'Surprise':pitch=-5*b(.46,.26)+1.8*b(.88,.3);h=1.39;w=1.42;up=.6;break
+ case 'Sad':pitch=4;tilt=.43;h=.65;up=-.9;yaw=9;break
+ case 'Excited':pitch=2.9*sin(13*t);yaw=7*sin(8*t);h=1.2;w=1.14;pulse=.5+.5*sin(13*t);break
+ case 'Sneeze':pitch=-3*b(.8,.38)+5.8*b(1.18,.11)-1.6*b(1.45,.18);h=1-.95*b(1.16,.35);yaw=6*b(1.2,.23);break
+ case 'Yawn':pitch=-4*b(1.9,.95)+2*b(3.4,.5);h=1-.94*b(2,1.2);curve=-.48;break
+ case 'Dance':pitch=3*sin(4*Math.PI*t);yaw=17*sin(2*Math.PI*t);gaze=sin(2*Math.PI*t);curve=.7;h=.55;pulse=.5+.5*sin(4*Math.PI*t);break
+ }
+ let idle=(1-a)*Math.sin(Math.PI*f)**2*I,scan=sin(.79*t)*sin(.44*t),blink=name==='Idle'?(b(2.5,.075)+b(5.6,.08))*I:0
+ let power=.65+.35*E+.18*P
+ return {pitch:clamp(p.pitch+pitch*a*power+idle*.43*sin(t*2.3)+S*a*.7,-6,6),
+ yaw:clamp(p.yaw+yaw*a*(.85+.3*P)+idle*scan*(2+6*C)+S*a*3,-25,25),
+ gaze:clamp(p.gaze+gaze*a+idle*scan*.45,-1,1),up:up*a-S*.6*a,
+ height:Math.max(.06,(1+(h-1)*a)*(1-.94*blink)*p.open),width:1+(w-1)*a,
+ curve:curve*a,tilt:tilt*a,asym:asym*a,heart:heart*a,heartScale:1+.07*sin(7*t),
+ rgb:[1,3,5].map((i,k)=>{let ch=x=>parseInt(x.slice(i,i+2),16)
+ return Math.round((ch(p.color)+(ch(moods[name][0])-ch(p.color))*a*(1-p.lock))*p.light*(.83+.17*pulse))})}
+}
+
+// Pointer coordinates are projected onto the phone, not the full viewport.
+let touch=null,count=0,previousTap=-Infinity
+const modes=['Auto','Lick','Grumpy','Off']
+function selectMode(mode){
+ clearMood();touch=null;count=0;previousTap=-Infinity
+ for(let b of $('modes').children)b.classList.toggle('on',b.textContent===mode)
+ $('modes').dataset.mode=mode
+ $('reaction').textContent=mode==='Off'?'Drag anywhere to orbit.':mode==='Auto'?'Boop the center or try five quick pokes.':'Touch his face and slide your finger.'
+}
+for(let m of modes){
+ let b=document.createElement('button');b.textContent=m;b.onclick=()=>selectMode(m);$('modes').append(b)
+}
+let grudge=0,sorry=0,ac,gain
+function clearMood(){grudge=sorry=0;$('sorry').disabled=true;quiet()}
+function quiet(){if(gain)gain.gain.setTargetAtTime(0,ac.currentTime,.08)}
+$('sound').onclick=()=>{
+ if(!ac){
+  ac=new AudioContext();gain=ac.createGain();gain.gain.value=0;gain.connect(ac.destination)
+  let tone=ac.createOscillator(),v=ac.createGain(),flutter=ac.createOscillator(),mod=ac.createGain()
+  tone.type='triangle';tone.frequency.value=109;flutter.frequency.value=24;mod.gain.value=.42;v.gain.value=.52
+  flutter.connect(mod).connect(v.gain);tone.connect(v).connect(gain);tone.start();flutter.start()
+ }
+ ac.resume();let on=$('sound').classList.toggle('on');$('sound').textContent=on?'Purr on':'Purr off';if(!on)quiet()
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)quiet()})
+$('sorry').onclick=()=>{grudge=0;sorry=performance.now();previousTap=-Infinity;count=0;touch=null;$('sorry').disabled=true}
+function special(q,ms){
+ let r=touch,kind='',age=0,a=1,x=0
+ if(grudge){
+  age=(ms-grudge)/1000
+  if(age>=30){clearMood();selectHint();return false}
+  kind='sulk';a=Math.min(1,age*5,(30-age)/4)
+ }else if(sorry){
+  age=(ms-sorry)/1000
+  if(age>=3.5){sorry=0;selectHint();return false}
+  kind='forgive';a=Math.min(1,(3.5-age)*1.5)
+ }else if(r&&r.auto){
+  age=Math.max(0,(ms-r.born)/1000);x=2*r.u-1
+  if(!r.released){
+   if(r.cover)r.action='peek'
+   else if(r.stroke>.17)r.action='pet'
+   else if(r.travel>.32)r.action='tickle'
+   else if(age>2.6)r.action='nap'
+   else if(age>.59&&r.eye)r.action='peek'
+  }
+  kind=r.action
+  a=Math.min(1,age*9,r.released?1-(ms-r.released)/500:1)
+  if(a<=0&&r.released){touch=null;selectHint();quiet();return true}
+ }
+ if(gain)gain.gain.setTargetAtTime(kind==='pet'&&$('sound').classList.contains('on')&&!document.hidden?.09*a:0,ac.currentTime,.06)
+ if(!kind)return false
+ let h=1,yaw=0,pitch=0,look=0,c=0,tilt=0,asym=0,color=[255,176,95],label=''
+ let wave=Math.sin(age*12),pulse=Math.sin(age*3)
+ switch(kind){
+ case 'boop':q.cross=a*Math.min(1,age*8);h=1.18;pitch=-3*Math.sin(age*7)*Math.exp(-age*2);label='Boop!';break
+ case 'pet':h=.13;c=.8;yaw=x*9;pitch=-2+.65*pulse;color=[255,148,184];label='Purrrrr…';break
+ case 'peek':h=.53;asym=.76*(x>0?-1:1);look=x>0?-1.8:1.8;yaw=look*7;pitch=-2;label='I can still see you.';break
+ case 'tickle':h=.24;c=1;yaw=wave*9;pitch=3.2*Math.sin(age*16);label='Hee hee!';break
+ case 'nap':h=.08;pitch=3.8+.55*Math.sin(age*2);yaw=12*x;color=[124,104,204];label='Zzz…';break
+ case 'sulk':{
+  let soften=Math.min(1,age/24)
+  yaw=-23+soften*13;look=age>17?1.55*Math.max(0,Math.sin(age*2)):-1.5;pitch=-2+3*soften
+  h=.34+.46*soften;tilt=-.57*(1-soften);color=[255,45+100*soften,35]
+  label=(age<17?'Ignoring you':'Sneaking a peek')+' · '+Math.ceil(30-age)+'s';break}
+ case 'forgive':yaw=-21*Math.exp(-age*1.6);look=1.6*Math.exp(-age*2);h=.42+.52*Math.min(1,age);pitch=2*Math.sin(age*6)*Math.exp(-age*.6);tilt=-.36*Math.exp(-age*2);label=age<1.4?'Really?':'Okay, friends again.';color=[255,151,149];break
+ }
+ let goal={height:h,width:1,curve:c,asym,tilt,yaw,pitch,gaze:look,up:0,heart:0}
+ for(let k in goal)q[k]+=(goal[k]-q[k])*a
+ if(!p.lock)q.rgb=q.rgb.map((v,i)=>Math.round(v+(color[i]*p.light-v)*a))
+ if($('reaction').textContent!==label)$('reaction').textContent=label
+ return true
+}
+
+selectMode('Auto')
+function beginTouch(uv,pointer){
+ let now=performance.now(),mode=$('modes').dataset.mode
+ if(grudge)return
+ sorry=0
+ count=now-previousTap<1600?count+1:1;previousTap=now
+ let kind=mode==='Auto'?(count>=3?'Grumpy':count===2||p.play>.45?'Lick':'Watch'):mode
+ if(mode==='Auto'&&count>=5){grudge=now;touch=null;$('sorry').disabled=false;return}
+ let dx=Math.abs(uv.x-.5),dy=Math.abs(uv.y-.5)
+ touch={auto:mode==='Auto',action:mode==='Auto'&&count<3&&dx<.063&&dy<.16?'boop':'',eye:dx>.063&&dx<.23&&dy<.25,travel:0,stroke:0,pointer,kind,born:now,x:uv.x,y:1-uv.y,u:uv.x,v:1-uv.y}
+}
+function react(q,ms,dt){
+ if(special(q,ms))return
+ let r=touch
+ if(!r)return
+ let t=(ms-r.born)/1000
+ let end=r.released===undefined?0:Math.max(0,(ms-r.released)/1000)
+ if(end>.45){selectHint();touch=null;return}
+ let a=Math.min(1,t*8)*(.5+.5*Math.cos(Math.PI*end/.45))
+ let chase=1-Math.exp(-dt*19)
+ r.x+=(r.u-r.x)*chase;r.y+=(r.v-r.y)*chase
+ let x=2*r.x-1,y=2*r.y-1
+ let mad=r.kind==='Grumpy',lick=r.kind==='Lick'
+ let reach=lick?Math.pow(Math.max(0,Math.sin((t-.18)*Math.PI*2.35)),.72):0
+ let recoil=mad?Math.exp(-(((t-.25)/.14)**2)):0
+ const mix=(u,v)=>u+(v-u)*a
+ q.yaw=clamp(mix(q.yaw,9*x+(mad?5*Math.sin(25*t)*Math.exp(-t*2):0)),-25,25)
+ q.pitch=clamp(mix(q.pitch,2*y+(mad?-4*recoil+1:2.3*reach)),-6,6)
+ q.height=mix(q.height,mad?.44:.9-.29*reach);q.width=mix(q.width,mad?1.29:.93)
+ q.tilt=mix(q.tilt,mad?-.52:0);q.curve*=1-a;q.heart*=1-a;q.asym*=1-a
+ q.gaze=mix(q.gaze,2.58*x);q.up=mix(q.up,-2*y)
+ if(!p.lock)q.rgb=q.rgb.map((v,i)=>Math.round(mix(v,(mad?[255,49,20]:[255,134,151])[i]*p.light)))
+ q.poke={x:r.x*1024,y:r.y*480,a,reach,mad}
+ $('reaction').textContent=mad?'Okay, that’s enough.':lick?'Mlem!':'What’s that?'
+}
+function selectHint(){
+ $('reaction').textContent=$('modes').dataset.mode==='Auto'?'Boop the center or try five quick pokes.':'Touch his face and slide your finger.'
+}
+function tongue(q){
+ if(!q.poke)return
+ let {x,y,a,reach}=q.poke
+ ctx.save();ctx.globalAlpha=a
+ ctx.strokeStyle='#fff9';ctx.lineWidth=4;ctx.beginPath();ctx.arc(x,y,25,0,2*Math.PI);ctx.stroke()
+ if(reach>0){
+  let sx=512+q.gaze*60,sy=345-q.up*21,tx=sx+(x-sx)*reach,ty=sy+(y-sy)*reach
+  ctx.lineCap='round'
+  for(let [color,size] of [['#731b4b',75],['#ff7599',61],['#ffa8bb',9]]){
+   ctx.strokeStyle=color;ctx.lineWidth=size*reach;ctx.beginPath();ctx.moveTo(sx,sy)
+   ctx.quadraticCurveTo((sx+tx)*.5+35*reach,Math.min(440,sy+65*reach),tx,ty);ctx.stroke()
+  }
+ }
+ ctx.restore()
+}
+
+function eyes(q){
+ ctx.fillStyle='#000000';ctx.fillRect(0,0,1024,480)
+ for(let k of [-1,1]){
+ ctx.save();ctx.translate(512+(110-48*(q.cross||0))*k+q.gaze*112,240-q.up*48);ctx.rotate(k*q.tilt)
+ ctx.shadowBlur=30;ctx.shadowColor='#ff901c';ctx.fillStyle=ctx.strokeStyle='#ffb642'
+ let w=53*q.width,h=98*q.height*(1+k*q.asym*.52)
+ ctx.beginPath()
+ if(q.heart>.45){
+ let z=q.heartScale;ctx.scale(z,z);ctx.moveTo(0,64);ctx.bezierCurveTo(-142,-32,-40,-107,0,-50);ctx.bezierCurveTo(40,-107,142,-32,0,64);ctx.fillStyle='#ff819e';ctx.fill()
+ }else if(Math.abs(q.curve)>.38&&h<53){
+ ctx.lineWidth=32;ctx.lineCap='round';ctx.moveTo(-51,15*q.curve);ctx.quadraticCurveTo(0,-92*q.curve,51,15*q.curve);ctx.stroke()
+ }else{
+ ctx.roundRect(-w,-h,2*w,2*h,Math.min(w,h));ctx.fill()
+ if(h>45){ctx.fillStyle='#fff6c4';ctx.beginPath();ctx.ellipse(-17,-.51*h,12,17,0,0,7);ctx.fill()}
+ }
+ ctx.restore()}
+ tongue(q);
+}
+
+const desktop=location.origin==='http://127.0.0.1:17851'
+let notes=[],historyTurns=[],waiting=0,serial=0,watchdog,lastInteraction=performance.now(),nextNudge=65000
+function recall(){
+ try{let data=JSON.parse(localStorage.getItem('marc.notes')||'[]')
+ if(Array.isArray(data))notes=data.filter(n=>typeof n==='string').slice(0,10)}catch{}
+ renderNotes()
+}
+function renderNotes(){
+ $('notes').replaceChildren()
+ for(let [index,note] of notes.entries()){
+  let row=document.createElement('div');row.className='row spread'
+  let label=document.createElement('span');label.textContent=note
+  let b=document.createElement('button');b.textContent='Remove';b.onclick=()=>{notes.splice(index,1);clearContext();persistNotes()}
+  row.append(label,b);$('notes').append(row)
+ }
+ if(!notes.length)$('notes').textContent='No saved notes yet.'
+}
+function persistNotes(){
+ renderNotes()
+ try{localStorage.setItem('marc.notes',JSON.stringify(notes));return true}
+ catch{statusText('Storage unavailable. Changes are temporary.');return false}
+}
+function clearContext(){pendingText='';$('transcript').textContent='';waiting=0;historyTurns=[];clearTimeout(watchdog);$('busy').hidden=true}
+function forgetAll(){clearContext();notes=[];persistNotes();$('line').value='';$('feedback').textContent='';$('msg').textContent=''}
+function learn(s){
+ const pref=s.match(/^(?:please )?(?:be|act)(?: a little)? (more|less) (playful|curious|shy|energetic)$/i)
+ if(pref){
+  const key={playful:"play",curious:"curiosity",shy:"shy",energetic:"energy"}[pref[2].toLowerCase()]
+  p[key]=Math.round(clamp(p[key]+(pref[1].toLowerCase()==="more"?.1:-.1),0,1)*100)/100
+  $(key).value=p[key];save();reply("Happy","Okay, I’ll be "+pref[1]+" "+pref[2]+".");return true
+ }
+ const m=s.match(/^remember(?: that)?\s+(.+)/i)
+ if(m){
+  if(m[1].length>120){reply('Curious','Can you shorten that to 120 characters?');return true}
+  if(notes.length>=10){reply('Curious','My ten slots are full. Remove a note in Controls first.');return true}
+  if(!notes.includes(m[1]))notes.push(m[1])
+  reply('Happy',persistNotes()?'I saved that on this device.':'I can only remember that for this session.');return true
+ }
+ const recallQuery=s.match(/^(?:what do you remember about|what did i (?:name|call)|what is the name of) (?:my |the )?(.+)/i)
+ if(recallQuery){
+  let found=notes.slice().reverse().find(n=>n.toLowerCase().includes(recallQuery[1].toLowerCase()))
+  if(found){reply('Happy','You told me, “'+found+'”');return true}
+ }
+ if(/^(what do you remember|show (my )?(notes|memories))$/i.test(s)){
+  settings(true);$('notes').scrollIntoView();statusText('Here are my saved notes.');return true
+ }
+ return false
+}
+function finish(id,value){
+ if(!waiting||waiting!==id)return
+ waiting=0;clearTimeout(watchdog);$('busy').hidden=true
+ if(!value||typeof value.text!=='string'||!value.text.trim()||!Object.hasOwn(moods,value.mood)){
+  playClip('Curious');statusText('I couldn’t reach my local brain. Check the Mac link or switch AI off.');return
+ }
+ let text=value.text.trim().split(/(?<=[.!?]) +/).slice(0,2).join(" ").slice(0,400)
+ // Drop full earlier answers when a small local model echoes them verbatim.
+ for(const h of historyTurns){
+  if(h.marc.length>=32&&text.includes(h.marc)&&text!==h.marc)text=text.replace(h.marc,'').trim()||text
+ }
+ historyTurns.push({you:pendingText,marc:text});historyTurns=historyTurns.slice(-4)
+ reply(value.mood,text)
+}
+let pendingText=''
+async function think(s){
+ if(waiting){statusText('One moment, I’m still thinking.');return}
+ pendingText=s;waiting=++serial
+ let id=waiting
+ let data=JSON.stringify({name:nickname,explicitNotes:notes,traits:{energy:p.energy,playfulness:p.play,curiosity:p.curiosity,shyness:p.shy},recent:historyTurns.map(x=>({you:x.you.slice(0,160),marc:x.marc.slice(0,210)})),latest:s.slice(0,300)})
+ playClip('Curious');$('busy').hidden=false;statusText('Thinking…')
+ watchdog=setTimeout(()=>finish(id,null),34000)
+ if(phone){Handset.request('brain',JSON.stringify({id,data}));return}
+ try{
+ let r=await fetch('/reply',{method:'POST',headers:{'Content-Type':'application/json','X-Marc-Local':'1'},body:data})
+ finish(id,r.ok?await r.json():null)
+ }catch{finish(id,null)}
+}
+$('ai').checked=desktop
+$('ai').disabled=!desktop&&!phone
+$('ai').onchange=()=>{clearContext();statusText($('ai').checked?'Local AI on.':'Scripted mode.')}
+$('fresh').onclick=()=>{clearContext();statusText('Conversation cleared. Saved notes kept.')}
+$('busy').onclick=()=>{clearContext();statusText('Reply dismissed. Conversation cleared.')}
+$('link').textContent=desktop?'Mac AI · local model':phone?'Optional Mac AI · requires the local bridge':'Scripted preview · launch Start Marc.command on the Mac to use AI.'
+function resetAttention(){lastInteraction=performance.now();nextNudge=50000+Math.random()*60000}
+for(let name of ['pointerdown','keydown','visibilitychange'])document.addEventListener(name,resetAttention)
+function consider(ms){
+ if(!$('nudge').checked||document.hidden||waiting||touch||grudge||sorry||ms-lastInteraction<nextNudge)return
+ resetAttention()
+ let prompts=[['Curious','What made you smile today?'],['Happy','Want to see my tiny dance?'],['Giggle','I’ve been practicing my serious face. How did I do?']]
+ if(nickname)prompts.push(['Happy','How’s it going, '+nickname+'?'])
+ reply(...prompts[Math.floor(Math.random()*prompts.length)])
+}
+recall()
+
+function save(){
+ try{localStorage.setItem('marc5',JSON.stringify({nickname,traits:{energy:p.energy,play:p.play,curiosity:p.curiosity,shy:p.shy}}))}catch{statusText('Memory unavailable in this browser.')}
+}
+try{let data=JSON.parse(localStorage.getItem('marc5')||'{}');nickname=String(data.nickname||'').slice(0,28)
+for(let k of ['energy','play','curiosity','shy'])if(Number.isFinite(data.traits?.[k]))p[k]=clamp(data.traits[k],0,1)}catch{}
+function statusText(text){
+ clearTimeout(timer);$('feedback').textContent=$('msg').textContent=text
+ timer=setTimeout(()=>$('msg').textContent='',Math.max(3500,text.length*65))
+}
+function reveal(){
+ clearTimeout(hideTimer);$('bar').classList.remove('dim')
+ hideTimer=setTimeout(()=>$('bar').classList.add('dim'),5500)
+}
+function settings(open){$('settings').hidden=!open;if(open){$('transcript').textContent=historyTurns.map(h=>'You · '+h.you+'\nMarc · '+h.marc).join('\n\n')||'No recent AI conversation.';touch=null;quiet()}else{reveal();$('line').blur()}}
+$('menu').onclick=()=>settings(true)
+$('type').onclick=()=>{settings(true);$('line').focus()}
+$('done').onclick=()=>settings(false)
+$('clear').onclick=()=>{nickname='';forgetAll();Object.assign(p,defaults);save();for(let k of ['energy','play','curiosity','shy'])$(k).value=p[k];statusText('Name, notes and chat cleared. Personality reset.')}
+for(let [key,title] of Object.entries({energy:'Energy',play:'Playfulness',curiosity:'Curiosity',shy:'Shyness'})){
+ let el=document.createElement('label');el.textContent=title;let r=document.createElement('input');r.id=key;r.type='range';r.min=0;r.max=1;r.step=.01;r.value=p[key];r.oninput=()=>{p[key]=+r.value;save()};el.append(r);$('traits').append(el)
+}
+function playClip(key){
+ clip=key;began=performance.now();settings(false)
+}
+for(let key in moods){
+ let b=document.createElement('button');b.textContent=key;b.style.setProperty('--t',moods[key][0]);b.onclick=()=>{clearMood();playClip(key)};$('moods').append(b)
+}
+function reply(key,text){
+ playClip(key);statusText(text)
+ if(speaking&&phone)Handset.request('speak',text)
+}
+function answer(raw){
+ let s=raw.trim().replace(/[.!?]+$/,''),who=s.match(/^(?:call me|my name is)\s+(.{1,28})$/i)
+ if(!s)return
+ resetAttention();if(learn(s))return
+ if(/^(?:i’m |i'm |i am )?sorry(?: marc)?$/i.test(s)){if(grudge)$('sorry').click();return reply('Happy','Friends again.')}
+ if(grudge)return reply('Sad','I’m still a little grumpy.')
+ if(who){nickname=who[1];save();return reply('Happy','Nice to meet you, '+nickname+'!')}
+ if(/^(?:what is my name|what.s my name|who am i)$/i.test(s))return reply('Curious',nickname?'You’re '+nickname+'.':'What should I call you? Try “Call me Sam”.')
+ if($('ai').checked&&!Object.keys(moods).some(k=>k.toLowerCase()===s.toLowerCase()))return think(s)
+ if(/laugh|joke|giggle/i.test(s))return reply('Giggle','I tried to tell a wheel joke. It went downhill.')
+ if(/sleep|good night|bedtime/i.test(s))return reply('Yawn','Just five more minutes…')
+ if(/love|hug/i.test(s))return reply('Love','Sending you a very small robot hug.')
+ if(/who are you/i.test(s))return reply('Happy','I’m Marc. My eyebrows are still on back order.')
+ if(/\b(hello|hi|hey)\b/i.test(s))return reply('Excited','Hey'+(nickname?', '+nickname:'')+'! I was hoping you’d show up.')
+ for(let k in moods)if(s.toLowerCase().includes(k.toLowerCase()))return reply(k,k+'!')
+ reply('Curious','I’m learning. Try “dance”, “tell me a joke” or “good night”.')
+}
+$('chat').onsubmit=e=>{e.preventDefault();let v=$('line').value;$('line').value='';answer(v)}
+window.receive=(type,value)=>{
+ if(type==='model'){let r=JSON.parse(value);finish(r.id,r.reply);return}
+ if(type==='text')answer(value)
+ else if(type==='color')reply('Curious','I see mostly '+value+'.')
+ else statusText(value)
+}
+$('voice').onclick=()=>{speaking=!speaking;$('voice').textContent=speaking?'Voice on':'Voice off'}
+for(let k of ['talk','photo','scan','voice'])$(k).disabled=!phone
+for(let k of ['talk','photo','scan'])$(k).onclick=()=>Handset.request(k,'')
+$('privacy').textContent=phone?'Speak opens your phone’s speech service. It may process audio online. Voice uses your configured speech engine. Color check opens the camera and samples a thumbnail locally. Find ESP32 requests Nearby devices for one eight-second scan.':'Browser preview · Use Type. Speech, camera color sampling and Bluetooth are available in the Android build.'
+face.onpointerdown=e=>{
+ if(e.clientY<innerHeight*.14){reveal();return}
+ reveal()
+ if(!e.isPrimary){if(touch)touch.cover=true;return}
+ if($('modes').dataset.mode==='Off')return
+ let b=face.getBoundingClientRect();face.setPointerCapture(e.pointerId)
+ beginTouch({x:(e.clientX-b.left)/b.width,y:1-(e.clientY-b.top)/b.height},e.pointerId)
+}
+face.onpointermove=e=>{
+ if(touch?.pointer!==e.pointerId||touch.released)return
+ let b=face.getBoundingClientRect(),u=clamp((e.clientX-b.left)/b.width,0,1),v=clamp((e.clientY-b.top)/b.height,0,1)
+ if(v<.32)touch.stroke+=Math.abs(u-touch.u)
+ touch.travel+=Math.hypot(u-touch.u,v-touch.v);touch.u=u;touch.v=v
+}
+face.onlostpointercapture=e=>{if(touch?.pointer===e.pointerId){touch.released=Math.max(performance.now(),touch.born+720);if(touch.action&&touch.action!=='boop')count=0}}
+document.addEventListener('pointerdown',e=>{if(e.clientY<innerHeight*.14)reveal()})
+let last=performance.now()
+function draw(ms){
+ frame=requestAnimationFrame(draw)
+ if(!$('settings').hidden||ms-last<24)return
+ let dt=Math.min(.1,(ms-last)/1000);last=ms
+ let t=(ms-began)*(.7+.4*p.energy)/1000
+ if(t>=moods[clip][1]){clip=clip==='Idle'&&Math.random()<p.curiosity*.55?(Math.random()<p.play?'Happy':'Curious'):'Idle';began=ms;t=0}
+ consider(ms);let q=pose(clip,t,p);react(q,ms,dt);eyes(q)
+ if(grudge||sorry)$('msg').textContent=$('reaction').textContent
+ else if($('msg').textContent.includes('·')||$('msg').textContent==='Okay, friends again.')$('msg').textContent=''
+}
+statusText(nickname?'Hi, '+nickname+'!':'Hi, I’m Marc. Try a boop!');reveal();requestAnimationFrame(draw)
+</script></html>

@@ -1,0 +1,13 @@
+.DS_Store
+*.blend1
+*.log
+*.apk
+*.keystore
+*.jks
+*.pem
+*.key
+.env*
+.venv/
+node_modules/
+__pycache__/
+private/

@@ -1,0 +1,24 @@
+File,Count,Material,Slice review
+plates/00-Fit84-PETG.3mf,5,PETG,"Check 623 fit, M3 ring, shim seat and board blank. Rocker dummy is a loose gauge only."
+plates/01-Pilots-PETG.3mf,3,PETG,Pilot strip and joint gauges. No supports in bores
+plates/02-Key-PLA-CF.3mf,1,PLA-CF,Solid key sample. Match beam profile
+plates/03-Dummies-PETG.3mf,4,PETG,Camera bumps up. Measure before using
+plates/04-Beam-PLA-CF.3mf,1,PLA-CF,Five walls. Solid modifiers on ends. See guide
+plates/05-Tub-PETG.3mf,1,PETG,Open top up. Support bearing pockets and shelves. Clear lead notch
+plates/06-Lid-PETG.3mf,1,PETG,Roof down. Support curved roof and nose. Inspect center boss
+plates/07-Deck-PETG.3mf,3,PETG,Keep bars flat. Check slots and pilot positions
+plates/08-L-Frame-PETG.3mf,7,PETG,Support bosses. Protect bearing journals and captured nut pockets
+plates/08-R-Frame-PETG.3mf,7,PETG,Support bosses. Protect bearing journals and captured nut pockets
+plates/09-L-Wheel-PETG.3mf,5,PETG,Axles vertical. Inspect bearing bores and rim nut seats
+plates/09-R-Wheel-PETG.3mf,5,PETG,Axles vertical. Inspect bearing bores and rim nut seats
+plates/10-L-Shell-PETG.3mf,3,PETG,Use cosmetic side protection and removable support
+plates/10-R-Shell-PETG.3mf,3,PETG,Use cosmetic side protection and removable support
+plates/11-Tires-TPU.3mf,2,TPU,Flexible fronts only. Check stretch fit
+plates/12-Neck-PETG.3mf,5,PETG,Inspect bearing bore and stop recesses
+plates/13-Bezel-PETG.3mf,3,PETG,Check lip supports and mask seat
+plates/14-Mask-Black-PETG.3mf,1,PETG,Protect black front. Remove burrs from opening
+plates/15-Head-PETG.3mf,1,PETG,Support internal tabs. Check short driver access
+plates/16-Back-PETG.3mf,1,PETG,Inspect vents and rear cable exit
+plates/17-Ears-Translucent-PETG.3mf,2,PETG,Open base down. Keep diffuser hollow
+plates/18-Plugs-TPU.3mf,4,TPU,Small plugs. Add brim if needed
+plates/19-Spacers-PETG.3mf,10,PETG,Solid PETG at 0.10 mm. Sort by height.

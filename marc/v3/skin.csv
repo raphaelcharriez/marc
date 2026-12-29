@@ -1,0 +1,37 @@
+part,exterior surface crossing
+3S pack max,False
+Strap,False
+Strap.001,False
+Feather S3,False
+IC,False
+BNO085,False
+IC.001,False
+DRV8833,False
+IC.002,False
+SG92R inverted,False
+QT Py C3,False
+IC.003,False
+ST3215 L,False
+servo flange,False
+servo flange.001,False
+Spline,False
+5142 L,False
+motor can,False
+Encoder clearance L,False
+Shaft L,False
+Ear PCB L,False
+IC.004,False
+Pixel,False
+Pixel.001,False
+ST3215 R,False
+servo flange.002,False
+servo flange.003,False
+Spline.001,False
+5142 R,False
+motor can.001,False
+Encoder clearance R,False
+Shaft R,False
+Ear PCB R,False
+IC.005,False
+Pixel.002,False
+Pixel.003,False

@@ -1,0 +1,72 @@
+plate,mesh,assembly,volume_delta_mm3
+10-Belly.3mf,Rails74,15_rails,-0.0
+10-Belly.3mf,Tray74,17_cassette,0.0
+10-Belly.3mf,Shelf,Power_Shelf,0.0
+11-Cowl.3mf,Cowl74,26_cowl,-0.0
+12-Rear.3mf,Carrier,Power_Carrier,0.0
+12-Rear.3mf,Hood74,Power_Hood,0.01
+13-Deck.3mf,14_deck,14_deck,-0.0
+13-Deck.3mf,16_post1,16_post-1,0.0
+13-Deck.3mf,16_post1,16_post1,0.0
+14-TPU.3mf,Grommet,Power_Grommet,-0.0
+17-Drive-single.3mf,01_inner,R inner,-0.0
+17-Drive-single.3mf,04_core,R core,0.0
+17-Drive-single.3mf,11_boss,R 11_boss,-0.0
+17-Drive-single.3mf,12_backer,R 12_backer,-0.0
+17-Drive-single.3mf,P2_bridge,R bridge,-0.0
+17-Drive-single.3mf,disc,R disc,0.0
+17-Drive-single.3mf,rear_collar,R collar93_0,-0.0
+18-Suspension-single.3mf,carrier_R,R 10_carrier,0.0
+18-Suspension-single.3mf,keeper_R,R 13_keeper,-0.0
+18-Suspension-single.3mf,nut_spacer,Rspacer5,0.0
+18-Suspension-single.3mf,nut_spacer,Rspacer50,0.0
+18-Suspension-single.3mf,lower,Rlower5,0.0
+18-Suspension-single.3mf,lower,Rlower50,0.0
+18-Suspension-single.3mf,stop,Rstop5,0.0
+18-Suspension-single.3mf,stop,Rstop50,0.0
+19-Left-drive.3mf,Left_01_inner,L inner,-0.0
+19-Left-drive.3mf,Left_04_core,L core,0.0
+19-Left-drive.3mf,Left_11_boss,L 11_boss,-0.0
+19-Left-drive.3mf,Left_12_backer,L 12_backer,-0.0
+19-Left-drive.3mf,Left_P2_bridge,L bridge,-0.0
+19-Left-drive.3mf,Left_disc,L disc,0.0
+19-Left-drive.3mf,Left_rear_collar,L collar93_0,-0.0
+20-Left-suspension.3mf,Left_carrier,L 10_carrier,0.0
+20-Left-suspension.3mf,Left_keeper,L 13_keeper,-0.0
+20-Left-suspension.3mf,Left_nut_spacer,Lspacer5,0.0
+20-Left-suspension.3mf,Left_nut_spacer,Lspacer50,0.0
+20-Left-suspension.3mf,Left_lower,Llower5,0.0
+20-Left-suspension.3mf,Left_lower,Llower50,0.0
+20-Left-suspension.3mf,Left_stop,Lstop5,0.0
+20-Left-suspension.3mf,Left_stop,Lstop50,0.0
+21-R-side.3mf,ROuter,R outer,-0.0
+21-R-side.3mf,RPanel,R 08_cover,0.0
+21-R-side.3mf,Hub,R Medallion0,0.0
+21-R-side.3mf,Hub,R Medallion1,0.0
+22-L-side.3mf,LOuter,L outer,-0.0
+22-L-side.3mf,LPanel,L 08_cover,0.0
+22-L-side.3mf,Hub,L Medallion0,0.0
+22-L-side.3mf,Hub,L Medallion1,0.0
+23-Treads-TPU.3mf,Tread,R tire,0.0
+23-Treads-TPU.3mf,Tread,L tire,0.0
+24-Idlers.3mf,Rear,R rear,-0.0
+24-Idlers.3mf,Rear,L rear,-0.0
+25-Trim.3mf,Trim,R trim,0.0
+25-Trim.3mf,Trim,L trim,0.0
+30-Face.3mf,20_bezel,20_bezel,-0.01
+30-Face.3mf,Bridge1,Bridge1,-0.0
+30-Face.3mf,Bridge-1,Bridge-1,-0.0
+31-Black.3mf,21_mask,21_mask,0.0
+32-Frame.3mf,22_frame,22_frame,-0.01
+32-Frame.3mf,Shoe1,Shoe-1,-0.0
+32-Frame.3mf,Shoe1,Shoe1,-0.0
+33-Back.3mf,23_back,23_back,0.0
+34-Plugs-TPU.3mf,Plug,"PortPlug(-1, -1)",0.0
+34-Plugs-TPU.3mf,Plug,"PortPlug(-1, 1)",0.0
+34-Plugs-TPU.3mf,Plug,"PortPlug(1, -1)",0.0
+34-Plugs-TPU.3mf,Plug,"PortPlug(1, 1)",0.0
+35-Neck.3mf,27_collar,27_collar,0.0
+35-Neck.3mf,28_stop,28_stop,0.0
+35-Neck.3mf,29_spindle,29_spindle,0.0
+36-Ears.3mf,Ear1,Ear-1,0.0
+36-Ears.3mf,Ear1,Ear1,0.0

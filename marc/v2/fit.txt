@@ -1,0 +1,4 @@
+S23 | open fit tray shell triangle crossings 0
+Nearest vertex to exterior 3.14 mm
+S23 | 146.3 x 70.9 x 7.6 shell triangle crossings 0
+Nearest vertex to exterior 2.60 mm

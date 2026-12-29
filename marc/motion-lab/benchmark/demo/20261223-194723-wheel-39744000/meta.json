@@ -1,0 +1,7 @@
+{
+  "move": "wheel",
+  "center": null,
+  "origin": "synthetic",
+  "sha256": "c3693258ec413af1f46c4958f003e3417d17f1f170b85f57bff6ffa47bb15f72",
+  "fixture": "P2-lockout"
+}

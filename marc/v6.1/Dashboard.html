@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>Robot Core · Marc</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#222336;background:#f4f4f9;font:15px -apple-system,BlinkMacSystemFont,Arial,sans-serif}main,header>div{width:min(1150px,93%);margin:auto}header{background:#fff;border-bottom:1px solid #e7e6ef;padding:18px 0}
+.row,button,a,.line{display:flex;align-items:center;gap:10px}.row,.line{justify-content:space-between}.logo{font-size:21px;letter-spacing:-.8px;font-weight:750;display:flex;gap:11px;align-items:center}.eyes{width:39px;height:32px;background:#202032;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:12px}.eyes:before,.eyes:after{content:'';height:15px;width:6px;border-radius:9px;background:#ffc163}
+small,.muted,p{color:#696a80;font-size:13px;line-height:1.55}h1,h2,h3,p{margin:0}h1{font-size:34px;letter-spacing:-1.3px}h2{font-size:18px;letter-spacing:-.55px}h3{font-size:14px}
+button,a{cursor:pointer;text-decoration:none;color:inherit;background:white;border:1px solid #dddde9;border-radius:12px;font:600 14px system-ui;padding:10px 15px}button:hover,a:hover{border-color:#7551d4}.main{background:#6548c5;color:white;border-color:transparent}
+.title{margin:29px 0 21px}.badge{padding:7px 11px;border-radius:30px;color:#167457;background:#e5f7ee;font-weight:600;font-size:13px}.badge.off{color:#755326;background:#fff0de}
+.grid{display:grid;grid-template-columns:1fr 1.32fr;gap:18px}.stack{display:grid;align-content:start;gap:18px;min-width:0}article{background:white;border-radius:21px;padding:22px;border:1px solid #e7e6ef;min-width:0}article>.row:first-child{margin-bottom:15px}
+.hero{overflow:hidden;position:relative;padding:0;background:#242130}.hero img{display:block;width:100%;height:auto;object-fit:contain;object-position:center 48%}.hero .row{padding:18px 21px;color:white}.hero small{color:#cbc7dd}.hero strong{color:#ffcd78;font-size:19px}.hero h2{font-size:22px}
+.line{padding:11px 0;border-bottom:1px solid #efeff5;font-size:14px}.line:last-child{border-bottom:0;padding-bottom:0}.line b{font-weight:550;text-align:right}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:20px 0}.metrics b{display:block;font-size:27px;letter-spacing:-.9px;margin:3px 0}.chart{height:119px;background:repeating-linear-gradient(to bottom,#eeeef6 0px,#eeeef6 1px,transparent 1px,transparent 38px);display:flex;align-items:flex-end;gap:5px;padding:0 3px 4px}.chart i{flex:1;max-width:38px;background:#8f76df;border-radius:5px 5px 0 0}.chart i:last-child{background:#6043be}.empty{margin:auto;padding:10px;text-align:center;color:#707185;font-size:14px;background:white;border-radius:10px}#events{max-height:248px;overflow:auto}.log{display:grid;grid-template-columns:72px 1.25fr 1fr auto;gap:6px;align-items:center;padding:13px 0;border-top:1px solid #eeeef4;font-size:13px}
+details{margin-top:18px}summary{cursor:pointer;color:#6145bd;font-weight:600;font-size:14px}.trait{display:grid;grid-template-columns:104px 1fr 46px;align-items:center;gap:10px;margin-top:14px;font-size:14px}.trait input{width:100%;accent-color:#6951c9}.trait output{text-align:right}#notes{overflow-wrap:anywhere}#notes button{font-size:12px;padding:6px 10px}footer{padding:21px 2px 42px}#phone{font-size:12px}#status{font-weight:600;color:#6548c5}.actions{display:flex;gap:9px;align-items:center}#failure{padding:13px;background:#fff0d7;border-radius:11px;margin-bottom:14px}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.title{flex-wrap:wrap}article{padding:17px}.hero img{height:auto}h1{font-size:29px}.metrics b{font-size:23px}.log{grid-template-columns:62px 1fr auto}.log small:nth-child(3){display:none}.logo{font-size:18px}.badge{font-size:12px}.actions{flex-wrap:wrap}.line{flex-wrap:wrap}}
+</style>
+<header><div class="row"><div class="logo"><i class="eyes"></i>Robot Core</div><span class="badge off" id="state">Connecting…</span></div></header>
+<main><div class="row title"><div><h1>Marc</h1><p>Companion dashboard &nbsp;·&nbsp; V6.1</p></div><div class="actions"><button id="download" disabled>Export session ↓</button><a class="main" href="/" target="_blank" rel="noopener">Open face ↗</a></div></div>
+<div id="failure" hidden>Core is unreachable. Readings are frozen. Restart the launcher to reconnect.</div>
+<div class="grid"><div class="stack">
+<article class="hero"><img src="/Marc.png" alt="Marc’s ivory four-wheel CAD model"><div class="row"><div><h2>Marc OS</h2><small>Mac preview · last expression</small></div><strong id="mood">No signal</strong></div></article>
+<article><div class="row"><h2>Galaxy S23</h2><small id="phone">No snapshot</small></div>
+<div class="line">Battery <b id="level">—</b></div><div class="line">Battery temperature <b id="temp">—</b></div><div class="line">Expression <b id="expression">—</b></div><div class="line">Notes on phone <b id="count">—</b></div><div class="line">Nearby devices scan <b id="ble">—</b></div>
+<p id="help" style="margin-top:16px">On Marc’s phone, open Controls and tap Send snapshot. No background polling.</p></article>
+<article><div class="row"><h2>Hardware</h2><small>Read only</small></div><div class="line">ESP32 motion & sensors <b>No telemetry</b></div><div class="line">Camera <b>System capture only</b></div><div class="line">Microphone <b>Tap to speak</b></div><p style="margin-top:14px">The phone controls access. Core receives no audio or video stream.</p></article>
+</div><div class="stack">
+<article><div class="row"><h2>AI activity</h2><span id="status">Waiting</span></div><div class="metrics"><div><small>Model calls</small><b id="calls">—</b></div><div><small>Replies</small><b id="replies">—</b></div><div><small>Mean latency</small><b id="avg">—</b></div></div>
+<div id="chart" class="chart"></div><div class="row"><small>Last 20 replies · model time</small><small id="peak"></small></div>
+<div class="line">Incoming event data <b id="bytes">—</b></div><div class="line">Failed / busy / duplicate <b id="err">—</b></div></article>
+<article><div class="row"><h2>Recent events</h2><small>Session only</small></div><div id="events"><p>Waiting for Core…</p></div></article>
+<article><div class="row"><h2>Personality & memory</h2><small>This browser</small></div><p>Changes apply to Marc’s Mac preview in this browser. Phone settings stay on the phone.</p>
+<div id="traits"></div><details id="memory"><summary id="noteTitle">Saved notes</summary><div id="notes"></div></details></article>
+</div></div><footer><p id="sync">Local dashboard · No phone commands</p></footer></main>
+<script>
+const $=k=>document.getElementById(k),text=(k,v)=>$(k).textContent=v
+let latest=null
+function add(el,tag,value){let x=document.createElement(tag);x.textContent=value;el.append(x);return x}
+const fmt=n=>n>=1000?(n/1000).toFixed(2)+' s':Math.round(n)+' ms'
+function render(d){
+ latest=d;$('download').disabled=false
+ let c=d.counts,ph=d.phone
+ text('state','●  Core online');$('state').classList.remove('off');$('failure').hidden=true
+ text('calls',c.inferences||0);text('replies',c.replies||0);text('avg',c.replies?fmt(c.model_ms/c.replies):'—')
+ text('status',d.busy?'Generating…':'Idle');text('bytes',((c.request_bytes||0)/1024).toFixed(1)+' KB')
+ text('err',[c.errors||0,c.busy||0,c.duplicates||0].join(' / '))
+ let samples=d.history.filter(e=>e.ms!=null).slice(0,20).reverse()
+ let max=Math.max(...samples.map(e=>e.ms),1)
+ $('chart').replaceChildren()
+ for(let e of samples){let i=add($('chart'),'i','');i.style.height=Math.max(4,e.ms/max*100)+'%';i.title=fmt(e.ms)+' · '+e.mood}
+ if(!samples.length)add($('chart'),'div','Ask Marc a question to see response times.').className='empty'
+ text('peak',samples.length?'Peak '+fmt(max):'')
+ $('events').replaceChildren()
+ if(!d.history.length)add($('events'),'p','No events yet. Idle animation and touch stay local.')
+ for(let e of d.history){
+  let line=add($('events'),'div','');line.className='log'
+  for(let [tag,v] of [['small',new Date(e.at*1000).toLocaleTimeString([],{hour12:false})],['b',e.kind],['small',e.source],['span',[e.mood,e.ms!=null?fmt(e.ms):null].filter(Boolean).join(' · ')]])add(line,tag,v)
+ }
+ let age=ph?Math.max(0,Math.floor(d.now-ph.at)):0
+ text('phone',ph?(age>120?'Stale · ':'')+(age<60?age+'s':Math.floor(age/60)+'m')+' ago':'No snapshot')
+ text('level',ph?.battery==null?'—':ph.battery+'%'+(ph.charging?' · Plugged in':''))
+ text('temp',ph?.temp==null?'—':ph.temp.toFixed(1)+' °C')
+ text('expression',ph?.mood||'—');text('count',ph?.notes??'—')
+ text('ble',ph?(ph.ble?'Granted':'Not granted'):'—')
+ text('help',ph?'Last snapshot via '+ph.source+' · '+new Date(ph.at*1000).toLocaleString():'On Marc’s phone, open Controls and tap Send snapshot. No background polling.')
+ text('sync','Core started '+new Date(d.start*1000).toLocaleString()+' · Updated '+new Date(d.now*1000).toLocaleTimeString()+' · No conversation text in export')
+}
+async function refresh(){
+ if(document.hidden)return
+ try{let r=await fetch('/overview',{cache:'no-store',signal:AbortSignal.timeout(3500)});if(!r.ok)throw Error();render(await r.json())}
+ catch{ $('failure').hidden=false;text('state','Core offline');$('state').classList.add('off');text('status','Disconnected') }
+}
+function get(k,fallback){try{return JSON.parse(localStorage.getItem(k))??fallback}catch{return fallback}}
+function personality(){
+ $('traits').replaceChildren()
+ let data=get('marc5',{})
+ for(let [name,label,def] of [['energy','Energy',.75],['play','Playfulness',.65],['curiosity','Curiosity',.6],['shy','Shyness',.15]]){
+  let line=add($('traits'),'label',label);line.className='trait'
+  let input=add(line,'input','');input.type='range';input.id=name;input.min=0;input.max=100;input.value=Math.round(100*(data.traits?.[name]??def))
+  let value=add(line,'output',input.value+'%')
+  input.oninput=()=>value.textContent=input.value+'%'
+  input.onchange=()=>{let profile=get('marc5',{});profile.traits={...profile.traits,[name]:+input.value/100};localStorage.setItem('marc5',JSON.stringify(profile))}
+ }
+ let notes=get('marc.notes',[])
+ text('noteTitle','Saved notes · '+notes.length);$('notes').replaceChildren()
+ if(!notes.length)add($('notes'),'p','Tell Marc “Remember that…” in the Mac preview.')
+ for(let [i,n] of notes.entries()){
+  let row=add($('notes'),'div','');row.className='line';add(row,'span',n)
+  let b=add(row,'button','Remove')
+  b.onclick=()=>{if(!confirm('Remove this note from the Mac preview?'))return
+   let current=get('marc.notes',[]);if(current[i]===n){current.splice(i,1);localStorage.setItem('marc.notes',JSON.stringify(current))}personality()}
+ }
+}
+$('download').onclick=()=>{
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(latest,null,2)],{type:'application/json'}));a.download='Marc-session.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+let ch=new BroadcastChannel('marc-monitor')
+ch.onmessage=e=>{if(typeof e.data?.mood==='string')text('mood',e.data.mood)}
+ch.postMessage('check');window.onstorage=personality;personality();refresh();setInterval(refresh,4000)
+document.onvisibilitychange=()=>{refresh();ch.postMessage('check')}
+</script></html>

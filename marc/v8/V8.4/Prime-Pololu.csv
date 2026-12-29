@@ -1,0 +1,32 @@
+﻿Status,Item,Buy packs,Observed USD,Line USD,V8.4 fit checks,Listing or hold search
+Pololu,210:1 MP 6V back encoder,2,29.95,59.9,One per side. Check availability before submitting.,https://www.pololu.com/product/5142
+Pololu,6-pin single-ended lead,2,3,6,30 cm each. Route before cutting.,https://www.pololu.com/product/4763
+Pololu,3 mm hubs • pair,1,9.95,9.95,Two hubs and set screws. Imperial wheel holes.,https://www.pololu.com/product/1079
+Pololu,M1.6 × 3 • six,1,3.71,3.71,Four motor screws needed.,https://www.pololu.com/product/1954
+Pololu,#2-56 × 5/16 • 25,1,1.85,1.85,Eight imperial hub screws. Do not substitute metric.,https://www.pololu.com/product/1956
+Pololu,DRV8833 carrier,1,10.95,10.95,Headerless 12.7 × 20.32 board. Orient long axis along 22 mm allocation.,https://www.pololu.com/product/2130
+Prime offer,uxcell 6804-2RS • pair,1,6.79,6.79,"20 × 32 × 7 mm, two required for pitch.",https://www.amazon.com/dp/B0CRVJ7N8B
+Prime offer,uxcell 6805-2RS • four,1,8.59,8.59,25 × 37 × 7 mm. One neck bearing. Shim remains separate.,https://www.amazon.com/dp/B0B5XQZSZT
+Prime offer,uxcell 623ZZ • 15,1,6.99,6.99,Six 3 × 10 × 4 mm. Test M3 shank and inner race contact. Only for revised wheels.,https://www.amazon.com/dp/B0CJFSCRQD
+Prime offer,25 × 35 shim kit • 80,1,14.99,14.99,Use ONE 0.50 mm ring only. Confirm actual thickness and flatness.,https://www.amazon.com/dp/B0H66XZZ73
+Prime offer,Waveshare ESP32-S3-Zero,1,11.51,11.51,Headerless. Check board height and USB clearance. Different firmware target from Feather.,https://www.amazon.com/dp/B0CS6VS1DJ
+Prime offer,M3 × 14 socket • 120,1,5.49,5.49,"Twelve needed, eight core and four lid.",https://www.amazon.com/dp/B0F31SWDP3
+Prime offer,M3 × 22 socket • 100,1,6.99,6.99,One for left pivot. Verify nylon engagement.,https://www.amazon.com/dp/B07CMWNT95
+Prime offer,M3 × 40 socket • 50,1,5.96,5.96,Two rear axles. Confirm sleeve lengths.,https://www.amazon.com/dp/B0FLKDZRSK
+Prime offer,M3 nylon locknuts • 150,1,4.99,4.99,Five required for axles and pivot.,https://www.amazon.com/dp/B0F1MSSVQP
+Prime offer,M2.5 × 8 pan • ten,1,5.69,5.69,Four for covers. Trial boss depth first.,https://www.amazon.com/dp/B0F1NK4QV5
+Prime offer,4 inch miniature ties • 200,1,3.99,3.99,Keep loose on mock loom. Check width against slots.,https://www.amazon.com/dp/B0BC1VH4XB
+Prime offer,5 mm × 1 mm foam tape • two,1,5.69,5.69,For dummy spacing only. Verify material before PCB use. Too thick for 0.45 mm phone edge gap.,https://www.amazon.com/dp/B07L6JKJD1
+Check before buying,M3 socket kit • 1015,1,7.99,7.99,"Confirm at least 4 × 8, 2 × 10, 2 × 16, 4 × 25 mm plus 12 plain nuts, 5.5 mm across flats.",https://www.amazon.com/dp/B0GDG2WGRV
+Check before buying,M3 button kit • 630,1,8.99,8.99,Four each of 6 and 8 mm. Check under-head lengths.,https://www.amazon.com/dp/B0DRYBNWWQ
+Check before buying,M2 Phillips pan kit • 550,1,7.99,7.99,"Need 5 mm ×2, 6 ×6, 8 ×12, 10 ×4, 16 ×4 and four nuts. Measure two stop heads ≤3.9 mm wide and ≤1.5 mm high.",https://www.amazon.com/dp/B0DMF4XHCZ
+Check before buying,M2 × 6 flat • ten,1,4.27,4.27,All ten keepers. Verify 90° seats and flush fit.,https://www.amazon.com/dp/B07D5TLKHF
+Check before buying,M3 heat inserts • 150,1,9.99,9.99,"Confirm 4 mm length and 4.6 mm outside diameter, eight needed. Measure before melting.",https://www.amazon.com/dp/B0HC72YYD3
+Check before buying,M2 × 14 Phillips • 50,1,5.99,5.99,"Flat-round listing. Only accept if flat underside, pan-equivalent clearance and actual horn thread match. Four required.",https://www.amazon.com/dp/B0H3GXSLYS
+Check before buying,SG92R positional 180° • ten,1,25.99,25.99,"Only one required. Verify 11 × 23 × 29 mm proxy, tabs and spline. Skip continuous-rotation versions.",https://www.amazon.com/dp/B0DXQ74VV6
+Check before buying,Pololu LSM6DSO carrier,1,19.95,19.95,"Optional replacement for 4503. 12.7 × 22.86 × 2.54 mm fits 23 × 26 footprint. Confirm pads, axis mapping and firmware. Do not buy both.",https://www.pololu.com/product/2798
+Filament if missing,White PETG 1 kg,1,9.99,9.99,Skip if in stock. Check 1.75 mm profile and slicer usage.,https://www.amazon.com/dp/B0GHDT2TPN
+Filament if missing,Black PETG 1 kg,1,9.99,9.99,Skip if in stock. Check 1.75 mm profile and slicer usage.,https://www.amazon.com/dp/B0H2LSTF8N
+Filament if missing,Transparent PETG 1 kg,1,9.99,9.99,Skip if in stock. Check 1.75 mm profile and slicer usage.,https://www.amazon.com/dp/B0H2VZKDNX
+Filament if missing,Black TPU 95A 500 g,1,14.99,14.99,Skip if in stock. Check 1.75 mm profile and slicer usage.,https://www.amazon.com/dp/B0BNQGCXML
+Hold • priced for comparison,STS3215 alternate • HOLD,1,28.98,28.98,"Reserve only. No verified fit to ST3215 housing, 14 mm bolt circle, spline or connector. Use plate 00 rocker dummy instead.",https://www.amazon.com/dp/B0GT8JHLLR

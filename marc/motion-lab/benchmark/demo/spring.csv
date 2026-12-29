@@ -1,0 +1,9 @@
+direction,total_supported_g,front_gap_mm,rear_gap_mm
+load,270,18.4,18.5
+load,320,18,18
+load,370,17.5,17.5
+load,420,17,17.1
+unload,420,17,17
+unload,370,17.45,17.45
+unload,320,17.9,17.95
+unload,270,18.4,18.4

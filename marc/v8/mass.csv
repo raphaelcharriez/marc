@@ -1,0 +1,25 @@
+allowance,grams,x_mm,z_mm,rotates,stage_0_shared
+Galaxy S23,168,-15.35,126,1,0
+Head shell optics and ears,145,13,125,1,0
+6805 bearing,22,16,65,1,0
+Neck servo,14,16,61,1,0
+Neck spindle and pads,17,16,79,1,0
+Tub deck and hood,151,43,44,1,0
+Side bars and panels pair,81,55,34,0,0
+Front cores and TPU pair,68,0,34,0,0
+Rear wheels pair,44,111,34,0,0
+Drive motors pair,22,0,34,0,0
+Hubs bearings axles,36,57,34,0,0
+Pack,59,58,26,1,0
+Drive BEC,21,90,44,1,0
+Feather driver IMU,11,48,52,1,0
+Logic and neck converters,20,82,50,1,0
+Protection switch and fuses,37,68,40,1,0
+Harness LEDs and plugs,35,40,59,1,0
+Body hardware,25,32,57,1,0
+Fixed blanks,16,46,34,0,1
+ST3215 pair,112,58.5,34,0,2
+6804 pair,34,46,34,0,2
+Pivot mounts horns screws,28,46,34,0,2
+Bus adapter,13,93,42,1,2
+Servo supply reserve,35,83,51,1,2

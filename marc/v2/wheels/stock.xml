@@ -1,0 +1,20 @@
+<mujoco model="Marc grounded">
+<option timestep="0.002" cone="elliptic" />
+<default><geom friction=".65 .002 .0001" condim="4" solref=".006 1" contype="2" conaffinity="1" /></default>
+<worldbody><geom type="plane" size="2 2 .1" contype="1" conaffinity="2" />
+<body name="body" pos="0 0 .034"><freejoint />
+<geom type="box" size=".05 .061 .021" mass=".60" />
+<geom name="phoneShell" pos=".014 0 .082" type="box" size=".038 .088 .046" mass=".35" />
+<geom type="box" pos="-.0095 0.103 0" size=".072 .006 .018" mass=".07" /><body name="Lfront" pos="0.046 0.084 0">
+  <joint name="Ldrive" axis="0 1 0" damping=".0003" />
+  <geom type="cylinder" size=".034 .0095" euler="90 0 0" mass=".045" />
+  </body><body name="Lrear" pos="-0.065 0.084 0">
+  <joint name="Lidler" axis="0 1 0" damping=".0003" />
+  <geom type="cylinder" size=".034 .0095" euler="90 0 0" mass=".045" />
+  </body><geom type="box" pos="-.0095 -0.103 0" size=".072 .006 .018" mass=".07" /><body name="Rfront" pos="0.046 -0.084 0">
+  <joint name="Rdrive" axis="0 1 0" damping=".0003" />
+  <geom type="cylinder" size=".034 .0095" euler="90 0 0" mass=".045" />
+  </body><body name="Rrear" pos="-0.065 -0.084 0">
+  <joint name="Ridler" axis="0 1 0" damping=".0003" />
+  <geom type="cylinder" size=".034 .0095" euler="90 0 0" mass=".045" />
+  </body></body></worldbody><actuator><motor joint="Ldrive" ctrlrange="-.06 .06" /><motor joint="Rdrive" ctrlrange="-.06 .06" /></actuator></mujoco>

@@ -1,0 +1,20 @@
+﻿Group,Item,Required,Order,Unit_USD,Line_USD,URL,Notes
+Manual,6804-2RS • 20 × 32 × 7 mm,2,2,3.5,7.0,https://jsbgreatbearings.com/product/6804-2rs-c3-emq-premium-rubber-seal-ball-bearing-abec-3-20x32x7-6804-2rs-6804rs/,JSB • 2–9 tier. Inspect seals and race width.
+Manual,M3 × 25 socket cap,4,6,0.08,0.48,https://boltdepot.com/Product-Details?product=6384,Crossmember • 2.5 mm key
+Manual,M3 hex nut,4,6,0.05,0.3,https://boltdepot.com/Product-Details?product=4783,5.5 mm flats • captive underneath
+Manual,M4 × 30 socket cap,4,6,0.15,0.9,https://boltdepot.com/Product-Details?product=6400,Two pivots + two stops • 3 mm key
+Manual,M4 nylon locknut,4,6,0.08,0.48,https://boltdepot.com/Product-Details?product=4793,7 mm flats • keep spares for reassembly
+Manual,M4 flat washer,2,4,0.05,0.2,https://boltdepot.com/Product-Details?product=4514,9 mm OD • passive pivots only
+Manual,M2 × 8 Phillips flat head,8,12,0.06,0.72,https://boltdepot.com/Product-Details?product=6846,90° countersunk • outer race keepers
+Manual,M3 × 16 socket cap,4,6,0.12,0.72,https://boltdepot.com/Product-Details?product=22472,Deck • 2.5 mm key
+Servo,ST3215 • SKU 22414 • 12 V,1,1,21.99,21.99,https://www.waveshare.com/st3215-servo.htm?sku=22414,"Confirm Ø19.2 horn, four M2 threads and center retainer included before paying."
+Servo,M2 × 14 Phillips pan,4,6,0.06,0.36,https://boltdepot.com/Product-Details?product=6817,Horn • verify usable depth first
+Servo,M2 × 5 Phillips pan,2,4,0.08,0.32,https://boltdepot.com/Product-Details?product=17847,Case • verify usable depth first
+Supplies,Inland PETG • 1 kg,1,1,11.99,11.99,https://www.microcenter.com/product/503745/inland-175mm-petg-3d-printer-filament-1kg-plastic-spool-%2822-lbs%29-black,"Micro Center • optional backup, check local price"
+Tools,Metric hex key set,1,1,6.99,6.99,https://www.harborfreight.com/hand-tools/screwdrivers-nutdrivers/hex-wrenches/metric-ball-end-hex-key-set-13-piece-61966.html,2.5 and 3 mm • use straight ends
+Tools,Precision Phillips set,1,1,5.99,5.99,https://www.harborfreight.com/6-piece-precision-screwdriver-set-47823.html,Check #0 / #1 tip fit
+Tools,7 mm nut driver,1,1,7.99,7.99,https://www.homedepot.com/p/203310564,M4 nylon nuts
+Tools,Digital caliper,1,1,24.99,24.99,https://www.harborfreight.com/6-digital-caliper-with-metric-and-sae-fractional-readings-68304.html,6 inch • use metric mode
+Tools,4 in clamp,2,2,2.49,4.98,https://www.harborfreight.com/hand-tools/clamps-vises/bar-clamps/4-in-to-6-in-bar.html,Two independent rail restraints
+Tools,TAMB-2-.4 bottoming tap,1,1,8.6,8.6,https://www.victornet.com/subdepartments/Metric-Taps/1310.html,Only if needed • borrow tap handle and starter taps
+Tools,TAMB-3-.5 bottoming tap,1,1,5.3,5.3,https://www.victornet.com/subdepartments/Metric-Taps/1310.html,Only if needed • borrow tap handle and starter taps

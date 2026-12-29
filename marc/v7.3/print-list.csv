@@ -1,0 +1,12 @@
+file,part,length_mm,width_mm,height_mm
+A-Dead-pack.3mf,PackDummy,58.0,31.0,16.0
+A-Dead-pack.3mf,Cassette73,83.0,46.0,24.5
+A-Dead-pack.3mf,Shelf,45.0,38.5,1.2
+B-Rear-hood.3mf,Hood,46.0,108.0,29.0
+C-Board-gauges.3mf,Adapter,33.0,42.0,18.0
+C-Board-gauges.3mf,UBEC,17.0,50.0,10.0
+C-Board-gauges.3mf,Fuse,14.0,22.0,11.0
+C-Board-gauges.3mf,Latch,20.32,25.4,8.0
+C-Board-gauges.3mf,Alarm,40.0,29.0,11.0
+C-Board-gauges.3mf,Button,12.0,10.0,10.0
+C-Board-gauges.3mf,XT30,10.0,29.0,10.0

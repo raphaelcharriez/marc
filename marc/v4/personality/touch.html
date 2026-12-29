@@ -1,0 +1,218 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Marc · Motion studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4fa;color:#252338;font:15px -apple-system,BlinkMacSystemFont,Arial,sans-serif}button,input{font:inherit;cursor:pointer;accent-color:#6750c9}button{border:1px solid #e7e4ef;border-radius:13px;background:white;padding:11px 16px;color:inherit;font-weight:550}button:hover{background:#f5f2ff}button.on,.primary{color:#fff;background:#6349c6;border-color:#6349c6}header,footer,.row,label,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}header{padding:21px 0 24px}main{width:min(1340px,94%);margin:auto}.brand{font-size:27px;font-weight:750;letter-spacing:-1px;display:flex;align-items:center;gap:12px}.logo{background:#242237;border-radius:13px;width:44px;height:35px;display:flex;align-items:center;justify-content:center;gap:6px}.logo:before,.logo:after{content:'';height:16px;width:6px;background:#ffc565;border-radius:8px}small,.sub{font-size:13px;color:#726e87;font-weight:450;letter-spacing:0}.sub{border-left:1px solid #ccc7da;padding-left:15px}.grid{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:20px}.stage,aside{border-radius:26px;overflow:hidden;position:relative}.stage{background:radial-gradient(ellipse at 50% 45%,#fffaf1,#e8e2f6 72%,#ddd8ee);min-height:665px}aside{background:white;padding:24px}#view{position:absolute;inset:0 0 75px;touch-action:none;cursor:grab}canvas{display:block}.top{position:absolute;top:23px;left:25px;right:24px;pointer-events:none}.top button{pointer-events:auto}.tag{background:#ffffffa8;padding:9px 13px;border-radius:30px;font-size:13px;font-weight:600}.tag:before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:#2bb689;margin-right:8px}footer{position:absolute;bottom:16px;left:16px;right:16px;background:#ffffffed;padding:13px 15px;border-radius:18px}footer div{flex:1}#seek{width:100%;display:block;margin:6px 0 0}nav{background:#f4f3f8;padding:4px;border-radius:13px;gap:0}nav button{border:0;font-size:13px;flex:1;background:transparent;padding:10px 5px;color:#726e87}nav button.active{background:white;box-shadow:0 2px 6px #23134315;color:#46349a}h2{letter-spacing:-.7px;margin:23px 0 6px;font-size:23px}#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:19px 0}#cards button{display:grid;justify-items:center;gap:7px;padding:12px 1px;font-size:13px}#cards .on{color:#6349c6;background:#f3efff;box-shadow:inset 0 0 0 1px #6349c6}svg{width:51px;height:33px}label{font-size:14px;font-weight:550;margin:18px 0 9px}output{color:#674acd;font-variant-numeric:tabular-nums}input[type=range]{width:100%;height:5px;margin:6px 0}#meters{margin:17px 4px 24px;color:#67637e;font-size:13px;flex-wrap:wrap}#meters span{font-variant-numeric:tabular-nums}.sw{width:14px;height:14px;border-radius:5px;display:inline-block;vertical-align:middle}.hint{font-size:13px;line-height:1.55;color:#706c86}.foot{display:flex;gap:10px;flex-wrap:wrap}#err{position:absolute;top:42%;left:12%;right:12%;text-align:center}button:disabled{opacity:.45}#now{font-weight:650}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.stage{min-height:440px;height:56vh}aside{padding:18px}.sub{display:none}header button{font-size:13px;padding:10px}header{padding:14px 0}.top{top:10px;left:10px;right:10px}footer{left:8px;right:8px;bottom:8px;padding:10px}footer button{padding:10px}.brand{font-size:23px}}
+#touchbar{background:white;padding:10px 16px;border-radius:18px;margin-bottom:16px;flex-wrap:wrap}#modes{gap:5px}#modes button{font-size:13px;padding:9px 13px}#reaction{font-size:14px;color:#6750c9}@media(max-width:650px){#touchbar{justify-content:center}#touchbar strong{display:none}}</style>
+<main><header><div class="brand"><i class="logo"></i>Marc <span class="sub">Touch studio &nbsp; / &nbsp; V4.3</span></div><div class="row"><button id="reset">Reset</button><button class="primary" id="export">Export base cue ↓</button></div></header>
+<div id="touchbar" class="row"><strong>Touch response</strong><div id="modes" class="row"></div><span id="reaction" aria-live="polite"></span></div><div class="grid"><section class="stage"><div id="view"></div><div id="err">Loading Marc…</div><div class="top row"><span class="tag" id="status">Preview</span><button id="camera">Front view</button></div>
+<footer><button id="play">Pause</button><div><div class="row"><span id="now"></span><small id="time"></small></div><input aria-label="Motion timeline" id="seek" type="range" min="0" max="1000"></div><button id="loop" class="on">Loop</button></footer></section>
+<aside><nav><button class="active">Expressions</button><button>Personality</button><button>Controls</button></nav>
+<section id="emotes"><h2>How does Marc feel?</h2><small>Select an expression to play it.</small><div id="cards"></div></section>
+<section id="traits" hidden><h2>Personality</h2><p class="hint">Tune his movement, then switch on autonomous mode to see which gestures he chooses.</p></section>
+<section id="manual" hidden><h2>Pose & lighting</h2><p class="hint">Adjust the base pose under any expression. Set intensity to zero for manual poses.</p></section>
+<div id="mix"></div><label>Autonomous mode<input type="checkbox" id="auto"></label></aside></div>
+<div class="row" id="meters"><div class="foot"><span id="yaw"></span>·<span id="pitch"></span>·<span id="led"></span></div><span>Drag to orbit &nbsp; / &nbsp; Scroll to zoom &nbsp; / &nbsp; Space to pause</span></div></main>
+<script type="text/plain" id="lib">/*LIB*/</script>
+<script type="module">
+const $=x=>document.getElementById(x)
+/*MOTION*/
+const defaults={energy:.75,play:.65,curiosity:.6,shy:.15,intensity:1,pitch:0,yaw:0,gaze:0,open:1,light:1,lock:0,color:'#ffbf53',speed:1}
+let p={...defaults},name='Giggle',t=0,run=true,loop=true,auto=false
+let ctx,scene,renderer,cam,pivot,neck,ear,screen,tex,angle=.48,elev=.21,zoom=1
+const duration=()=>moods[name][1],rate=()=>p.speed*(.7+.4*p.energy)
+let lastPose,fadeFrom,fadeTime=0;function start(n){fadeFrom=lastPose;fadeTime=performance.now();name=n;t=0;run=true;buttons()}
+function buttons(){
+ $('now').textContent=name;$('play').textContent=run?'Pause':'Play';$('loop').classList.toggle('on',loop)
+ $('status').textContent=!run?'Paused':auto?'Autonomous':'Live preview'
+ document.querySelectorAll('#cards button').forEach(v=>v.classList.toggle('on',v.textContent===name))
+}
+const glyphs=['M15 20Q20 9 25 20M35 20Q40 9 45 20','M15 12L24 17L15 21M45 12L36 17L45 21','M20 15V21M40 9V21','M20 23L13 15Q13 8 20 13Q27 8 27 15ZM40 23L33 15Q33 8 40 13Q47 8 47 15Z','M14 18Q20 23 25 18M35 18Q40 23 46 18','M19 10V23M41 10V23','M15 19L23 15M37 15L45 19','M14 18L20 11L26 18M34 18L40 11L46 18','M14 12L24 18M36 18L46 12','M14 17H24M36 17H46','M16 20L22 13M38 20L44 13','M20 12V21M40 12V21']
+Object.keys(moods).forEach((n,i)=>{
+ let el=document.createElement('button');el.innerHTML='<svg viewBox="0 0 60 34"><rect x="1" y="1" width="58" height="32" rx="12" fill="#252338"/><path d="'+glyphs[i]+'" fill="none" stroke="'+moods[n][0]+'" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'+n
+ el.onclick=()=>{setAuto(false);start(n)};$('cards').append(el)
+})
+let inputs=[]
+function slider(id,k,title,min=0,max=1,step=.01,unit='%'){
+ let el=document.createElement('div');el.innerHTML='<label for="s'+k+'">'+title+'<output></output></label><input id="s'+k+'" type="range" min="'+min+'" max="'+max+'" step="'+step+'">'
+ let r=el.lastChild;function update(){r.value=p[k];el.querySelector('output').textContent=(unit==='%'?Math.round(p[k]*100):+p[k].toFixed(2))+unit}
+ r.oninput=()=>{p[k]=+r.value;update()};inputs.push(update);update();$(id).append(el)
+}
+slider('mix','intensity','Intensity');slider('mix','speed','Tempo',.4,1.6,.05,'×')
+for(let [key,title] of Object.entries({play:'Playfulness',curiosity:'Curiosity',shy:'Shyness',energy:'Energy'}))slider('traits',key,title)
+slider('manual','yaw','Head turn',-25,25,1,'°');slider('manual','pitch','Body nod',-6,6,.1,'°');slider('manual','gaze','Look left / right',-1,1);slider('manual','open','Eye opening');slider('manual','light','Ear brightness')
+$('manual').insertAdjacentHTML('beforeend','<label>Ear color<input type="color" id="color" value="'+p.color+'"></label><label>Hold color across moods<input id="lock" type="checkbox"></label>')
+$('color').oninput=e=>{p.color=e.target.value;p.lock=1;$('lock').checked=true}
+$('lock').onchange=e=>p.lock=+e.target.checked
+document.querySelectorAll('nav button').forEach((el,i)=>el.onclick=()=>{['emotes','traits','manual'].forEach((k,j)=>{$(k).hidden=j!==i;document.querySelectorAll('nav button')[j].classList.toggle('active',i===j)})})
+function setAuto(v){auto=v;$('auto').checked=v;$('loop').disabled=v;buttons()}
+$('auto').onchange=e=>{setAuto(e.target.checked);if(auto)start('Idle')}
+function choose(){
+ if(name!=='Idle')return 'Idle'
+ let a={Curious:p.curiosity*3,Giggle:p.play*2,Happy:1,Love:p.shy,Excited:p.energy,Dance:p.play*p.energy,Yawn:1-p.energy,Sleepy:1-p.energy,Idle:p.shy}
+ let r=Math.random()*Object.values(a).reduce((x,y)=>x+y)
+ for(let k in a)if((r-=a[k])<=0)return k
+ return 'Idle'
+}
+$('play').onclick=()=>{if(t>=duration())t=0;run=!run;buttons()}
+$('loop').onclick=()=>{loop=!loop;buttons()}
+$('seek').oninput=e=>{run=false;t=duration()*e.target.value/1000;buttons()}
+onkeydown=e=>{if(e.code==='Space'&&!['INPUT','BUTTON'].includes(e.target.tagName)){e.preventDefault();$('play').click()}}
+$('reset').onclick=()=>{selectMode('Auto');p={...defaults};inputs.forEach(f=>f());$('color').value=p.color;$('lock').checked=false;angle=.48;elev=.21;zoom=1;loop=true;setAuto(false);start('Giggle')}
+$('camera').onclick=()=>{angle=0;elev=.05;zoom=1}
+$('export').onclick=()=>{
+ let frames=[],d=duration()/rate()
+ for(let i=0;i<=Math.ceil(d*50);i++){let sec=Math.min(d,i/50);frames.push({ms:Math.round(sec*1000),...pose(name,sec*rate(),p)})}
+ let a=document.createElement('a');a.download='Marc-'+name+'.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({schema:'marc.pose.1',name,parameters:p,frames},(k,v)=>typeof v==='number'?+v.toFixed(4):v,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+buttons()
+// Pointer coordinates are projected onto the phone, not the full viewport.
+let touch=null,count=0,previousTap=-Infinity
+const modes=['Auto','Lick','Grumpy','Off']
+function selectMode(mode){
+ touch=null;count=0;previousTap=-Infinity
+ for(let b of $('modes').children)b.classList.toggle('on',b.textContent===mode)
+ $('modes').dataset.mode=mode
+ $('reaction').textContent=mode==='Off'?'Drag anywhere to orbit.':mode==='Auto'?'Hold his face or poke him three times.':'Touch his face and slide your finger.'
+}
+for(let m of modes){
+ let b=document.createElement('button');b.textContent=m;b.onclick=()=>selectMode(m);$('modes').append(b)
+}
+selectMode('Auto')
+function beginTouch(uv,pointer){
+ let now=performance.now(),mode=$('modes').dataset.mode
+ count=now-previousTap<1600?count+1:1;previousTap=now
+ let kind=mode==='Auto'?(count>=3?'Grumpy':count===2||p.play>.45?'Lick':'Watch'):mode
+ touch={pointer,kind,born:now,x:uv.x,y:1-uv.y,u:uv.x,v:1-uv.y}
+}
+function react(q,ms,dt){
+ let r=touch
+ if(!r)return
+ let t=(ms-r.born)/1000
+ let end=r.released===undefined?0:Math.max(0,(ms-r.released)/1000)
+ if(end>.45){selectHint();touch=null;return}
+ let a=Math.min(1,t*8)*(.5+.5*Math.cos(Math.PI*end/.45))
+ let chase=1-Math.exp(-dt*19)
+ r.x+=(r.u-r.x)*chase;r.y+=(r.v-r.y)*chase
+ let x=2*r.x-1,y=2*r.y-1
+ let mad=r.kind==='Grumpy',lick=r.kind==='Lick'
+ let reach=lick?Math.pow(Math.max(0,Math.sin((t-.18)*Math.PI*2.35)),.72):0
+ let recoil=mad?Math.exp(-(((t-.25)/.14)**2)):0
+ const mix=(u,v)=>u+(v-u)*a
+ q.yaw=clamp(mix(q.yaw,9*x+(mad?5*Math.sin(25*t)*Math.exp(-t*2):0)),-25,25)
+ q.pitch=clamp(mix(q.pitch,2*y+(mad?-4*recoil+1:2.3*reach)),-6,6)
+ q.height=mix(q.height,mad?.44:.9-.29*reach);q.width=mix(q.width,mad?1.29:.93)
+ q.tilt=mix(q.tilt,mad?-.52:0);q.curve*=1-a;q.heart*=1-a;q.asym*=1-a
+ q.gaze=mix(q.gaze,2.58*x);q.up=mix(q.up,-2*y)
+ if(!p.lock)q.rgb=q.rgb.map((v,i)=>Math.round(mix(v,(mad?[255,49,20]:[255,134,151])[i]*p.light)))
+ q.poke={x:r.x*1024,y:r.y*480,a,reach,mad}
+ $('reaction').textContent=mad?'Okay, that’s enough.':lick?'Mlem!':'What’s that?'
+}
+function selectHint(){
+ $('reaction').textContent=$('modes').dataset.mode==='Auto'?'Hold his face or poke him three times.':'Touch his face and slide your finger.'
+}
+function tongue(q){
+ if(!q.poke)return
+ let {x,y,a,reach}=q.poke
+ ctx.save();ctx.globalAlpha=a
+ ctx.strokeStyle='#fff9';ctx.lineWidth=4;ctx.beginPath();ctx.arc(x,y,25,0,2*Math.PI);ctx.stroke()
+ if(reach>0){
+  let sx=512+q.gaze*60,sy=345-q.up*21,tx=sx+(x-sx)*reach,ty=sy+(y-sy)*reach
+  ctx.lineCap='round'
+  for(let [color,size] of [['#731b4b',75],['#ff7599',61],['#ffa8bb',9]]){
+   ctx.strokeStyle=color;ctx.lineWidth=size*reach;ctx.beginPath();ctx.moveTo(sx,sy)
+   ctx.quadraticCurveTo((sx+tx)*.5+35*reach,Math.min(440,sy+65*reach),tx,ty);ctx.stroke()
+  }
+ }
+ ctx.restore()
+}
+function bindTouch(T,view){
+ let ray=new T.Raycaster(),drag=null
+ function hit(e){
+  let b=view.getBoundingClientRect()
+  ray.setFromCamera({x:2*(e.clientX-b.left)/b.width-1,y:1-2*(e.clientY-b.top)/b.height},cam)
+  let first=ray.intersectObjects(scene.children,true).find(h=>!h.object.material.transparent)
+  return first?.object===screen?first.uv:null
+ }
+ view.onpointerdown=e=>{
+  if(!e.isPrimary)return
+  view.setPointerCapture(e.pointerId)
+  let uv=$('modes').dataset.mode!=='Off'&&hit(e)
+  if(uv)beginTouch(uv,e.pointerId)
+  else drag=[e.clientX,e.clientY]
+ }
+ view.onpointermove=e=>{
+  if(!e.isPrimary)return
+  if(drag){angle-=(e.clientX-drag[0])*.009;elev=clamp(elev+(e.clientY-drag[1])*.008,-.16,1.25);drag=[e.clientX,e.clientY];return}
+  if(touch?.pointer===e.pointerId&&!touch.released){
+   let uv=hit(e);if(uv){touch.u=uv.x;touch.v=1-uv.y}
+  }
+ }
+ view.onlostpointercapture=e=>{
+  if(!e.isPrimary)return
+  drag=null
+  if(touch?.pointer===e.pointerId)touch.released=Math.max(performance.now(),touch.born+720)
+ }
+}
+
+function eyes(q){
+ ctx.fillStyle='#100f19';ctx.fillRect(0,0,1024,480)
+ for(let k of [-1,1]){
+ ctx.save();ctx.translate(512+110*k+q.gaze*112,240-q.up*48);ctx.rotate(k*q.tilt)
+ ctx.shadowBlur=30;ctx.shadowColor='#ff901c';ctx.fillStyle=ctx.strokeStyle='#ffb642'
+ let w=53*q.width,h=98*q.height*(1+k*q.asym*.52)
+ ctx.beginPath()
+ if(q.heart>.45){
+ let z=q.heartScale;ctx.scale(z,z);ctx.moveTo(0,64);ctx.bezierCurveTo(-142,-32,-40,-107,0,-50);ctx.bezierCurveTo(40,-107,142,-32,0,64);ctx.fillStyle='#ff819e';ctx.fill()
+ }else if(Math.abs(q.curve)>.38&&h<53){
+ ctx.lineWidth=32;ctx.lineCap='round';ctx.moveTo(-51,15*q.curve);ctx.quadraticCurveTo(0,-92*q.curve,51,15*q.curve);ctx.stroke()
+ }else{
+ ctx.roundRect(-w,-h,2*w,2*h,Math.min(w,h));ctx.fill()
+ if(h>45){ctx.fillStyle='#fff6c4';ctx.beginPath();ctx.ellipse(-17,-.51*h,12,17,0,0,7);ctx.fill()}
+ }
+ ctx.restore()}
+ tongue(q);tex.needsUpdate=true
+}
+async function init(){
+ const T=await import(URL.createObjectURL(new Blob([$('lib').textContent],{type:'text/javascript'})))
+ let view=$('view');renderer=new T.WebGLRenderer({antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));view.append(renderer.domElement)
+ scene=new T.Scene();scene.up.set(0,0,1);cam=new T.OrthographicCamera(-150,150,150,-150,1,2000);cam.up.set(0,0,1)
+ pivot=new T.Group();pivot.position.x=28;scene.add(pivot);neck=new T.Group();neck.position.x=-30;pivot.add(neck)
+ ear=new T.MeshStandardMaterial({color:0xffc570,emissive:0xffaa44,emissiveIntensity:.66})
+ const palette={ivory:0xfff3d9,sage:0x8da39d,black:0x2b2931,oled:0x100f19}
+ for(let [n,data] of /*MODEL*/){
+ let raw=Uint8Array.from(atob(data),c=>c.charCodeAt(0)),bin=await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer()
+ let g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(Float32Array.from(new Int16Array(bin),v=>v/100),3));g.computeVertexNormals()
+ let color=n==='S23'?'oled':/^(05|06)/.test(n)?'black':/^(01|03|10|15|16|17)/.test(n)?'sage':'ivory'
+ let o=new T.Mesh(g,n.startsWith('Ear')?ear:new T.MeshStandardMaterial({color:palette[color],roughness:.63}))
+ if(/^(20|22|23|27|Ear|S23)/.test(n)){o.position.x=2;neck.add(o)}
+ else if(/^0[1-8]/.test(n))scene.add(o)
+ else{o.position.x=-28;pivot.add(o)}
+ }
+ let c=document.createElement('canvas');c.width=1024;c.height=480;ctx=c.getContext('2d');tex=new T.CanvasTexture(c);tex.colorSpace=T.SRGBColorSpace
+ screen=new T.Mesh(new T.PlaneGeometry(142,67),new T.MeshBasicMaterial({map:tex}));screen.rotation.order='ZXY';screen.rotation.z=-Math.PI/2;screen.rotation.x=Math.PI/2;screen.position.set(-35.38,0,92);neck.add(screen)
+ scene.add(new T.HemisphereLight(0xfffbff,0xc4b9d6,1.48));scene.children.at(-1).position.set(0,0,1)
+ for(let [x,y,z,pow,col] of [[-5,-2,8,2.04,0xfff5e8],[1,4,3,1.85,0xffffff],[-2,4,1,.46,0xdbeaff]]){
+ let l=new T.DirectionalLight(col,pow);l.position.set(x,y,z);scene.add(l)}
+ let sc=document.createElement('canvas');sc.width=sc.height=256;let scx=sc.getContext('2d'),gradient=scx.createRadialGradient(128,128,0,128,128,128);gradient.addColorStop(0,'#342745');gradient.addColorStop(1,'#34274500');scx.fillStyle=gradient;scx.fillRect(0,0,256,256)
+ for(let [x,y,w,h,o] of [[34,0,310,315,.26],...[-18,93].flatMap(x=>[-84,84].map(y=>[x,y,100,76,.38]))]){
+ let shadow=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:new T.CanvasTexture(sc),transparent:true,opacity:o,depthWrite:false}));shadow.position.set(x,y,-34);scene.add(shadow)}
+ function resize(){let w=view.clientWidth,h=view.clientHeight;renderer.setSize(w,h);let s=Math.max(139,158*h/w);cam.top=s;cam.bottom=-s;cam.left=-s*w/h;cam.right=-cam.left;cam.updateProjectionMatrix()}
+ new ResizeObserver(resize).observe(view);resize()
+ bindTouch(T,view)
+ view.onwheel=e=>{e.preventDefault();zoom=clamp(zoom*Math.exp(-e.deltaY*.001),.65,1.65)}
+ $('err').hidden=true
+ let previous=performance.now()
+ function draw(ms){
+ let dt=Math.min(.1,(ms-previous)/1000);previous=ms
+ if(run){t+=dt*rate();if(t>=duration()){if(auto)start(choose());else if(loop)t=0;else{t=duration();run=false;buttons()}}}
+ let q=pose(name,t,p);if(fadeFrom){let weight=clamp((ms-fadeTime)/165,0,1);if(weight>=1||!run)fadeFrom=null;else for(let k in q)q[k]=k==="rgb"?q.rgb.map((v,i)=>Math.round(v*weight+fadeFrom.rgb[i]*(1-weight))):q[k]*weight+fadeFrom[k]*(1-weight)}lastPose={...q}
+ react(q,ms,dt);pivot.rotation.y=-q.pitch*Math.PI/180;neck.rotation.z=q.yaw*Math.PI/180
+ let rgb='rgb('+q.rgb.join(',')+')';ear.color.setStyle(rgb);ear.emissive.setStyle(rgb);eyes(q)
+ let r=630*Math.cos(elev);cam.position.set(12-r*Math.cos(angle),-r*Math.sin(angle),62+630*Math.sin(elev));cam.lookAt(12,0,62);cam.zoom=zoom;cam.updateProjectionMatrix()
+ $('time').textContent=(t/rate()).toFixed(2)+' / '+(duration()/rate()).toFixed(2)+' s';$('seek').value=t/duration()*1000
+ $('yaw').textContent='Head '+q.yaw.toFixed(1)+'°';$('pitch').textContent='Pitch '+q.pitch.toFixed(1)+'°';$('led').innerHTML='<i class="sw" style="background:'+rgb+'"></i> Ears'
+ renderer.render(scene,cam);requestAnimationFrame(draw)}
+ requestAnimationFrame(draw)
+}
+init().catch(e=>{$('err').textContent='Could not load 3D preview. Open in a current WebGL 2 browser. '+e.message;console.error(e)})
+</script></html>

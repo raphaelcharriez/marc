@@ -1,0 +1,8 @@
+const {chromium}=require('../../../lab/node_modules/playwright-core'),fs=require('fs');
+(async()=>{let b=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',args:['--enable-unsafe-swiftshader']});try{let p=await b.newPage({viewport:{width:1100,height:865}});p.setDefaultTimeout(6000);p.on('pageerror',e=>console.log(e.message.slice(0,150)));await p.goto('file://'+process.cwd()+'/Marc-Moves.html');await p.waitForSelector('dd');await p.click('#play');await p.screenshot({path:'preview.png'});
+for(let i=0;i<3;i++){await p.locator('nav button').nth(i).click();for(let j=0;j<75;j++){
+let uri=await p.evaluate(([i,j])=>{
+let slider=document.querySelector('input');slider.value=j*2;slider.dispatchEvent(new Event('input'))
+let c=document.createElement('canvas');c.width=1440;c.height=626;let g=c.getContext('2d');g.fillStyle='#162428';g.fillRect(0,0,1440,626);g.fillStyle='#ffbe65';g.font='bold 29px Arial';g.fillText('MARC    /    V8     +     '+['GIGGLE','FAKE-OUT','TWIST'][i],24,50);g.font='22px Arial';g.fillStyle='#f8f5ec';g.fillText('MuJoCo    /    0.25 rear friction',1114,48);document.querySelectorAll('canvas').forEach((o,k)=>{g.drawImage(o,20+k*474,80,452,400);g.fillStyle=k==1?'#ffbe65':'#fff';g.font='bold 27px Arial';g.fillText(['Rigid','Single rocker','Dual rocker'][k],21+k*474,530);g.font='21px Arial';let a=o.parentElement.querySelectorAll('dd');g.fillText(a[0].textContent+' pitch span     /     '+a[2].textContent+' travel',21+k*474,568)});g.fillStyle='#ffbe65';g.fillRect(0,618,1440*(j+1)/75,8);return c.toDataURL('image/jpeg',.92).split(',')[1]},[i,j]);fs.writeFileSync('frames/'+(1000+75*i+j)+'.jpg',Buffer.from(uri,'base64'))}
+console.log(i)}
+}finally{await b.close()}})()

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="610" viewBox="0 0 1080 610">
+<rect width="1080" height="610" fill="#fbf8f1"/>
+<style>text{font:17px Helvetica,Arial,sans-serif;fill:#193139}.h{font-size:24px;font-weight:bold}.s{font-size:15px}.b{font-weight:bold}path{stroke:#45616a;stroke-width:3;fill:none}</style>
+<text x="36" y="47" class="h">MARC   /   V3.5     •     Power and signal map</text>
+<text x="36" y="78">J01   12 V current-limited bench supply   →   F1   →   S1 manual disconnect   →   fused branches</text>
+<path d="M58 96V475H102 M58 175H102 M58 326H102"/>
+<rect x="102" y="112" width="940" height="128" rx="16" fill="#d8ece5"/>
+<rect x="102" y="262" width="940" height="128" rx="16" fill="#f9e4be"/>
+<rect x="102" y="412" width="940" height="128" rx="16" fill="#e3e5ea"/>
+<g class="b">
+<text x="126" y="148" class="b">J02   /   5 V</text><text x="126" y="298" class="b">J03   /   6 V</text><text x="126" y="448" class="b">J04   /   9 V</text>
+</g>
+<text x="126" y="182">#2851</text><text x="126" y="332">#2859</text><text x="126" y="482">#4094</text><text x="126" y="511" class="s">ON HOLD</text>
+<path d="M245 176H269V145H292 M269 176V205H292 M245 326H292 M245 476H292"/>
+<text x="308" y="151">J05   Feather S3    →    J10   BNO085 SPI   +   both encoder supplies at 3.3 V</text>
+<text x="308" y="211">J06   Head pair     →    J14   C3    •    J15   yaw    •    J16   RGB × 4</text>
+<text x="308" y="307">J07   DRV8833     →    J08   left front motor    /    J09   right front motor</text>
+<text x="308" y="352">S3 PWM   5, 6   /   9, 10        Encoder A, B   18, 17   /   16, 15        Fault   8</text>
+<text x="308" y="457">J11   UART adapter    →    shared DATA    →    J12   left ID 1   /   J13   right ID 2</text>
+<text x="308" y="502">Separate fused 9 V feeds to both servos. Verify bus levels and peak current.</text>
+<text x="36" y="581" class="s">All returns share a star ground. S23 uses its own battery and two BLE links. See harness.csv for circuit numbers.</text>
+</svg>

@@ -1,0 +1,127 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Marc OS · Face</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:black;color:#fff6e6;font:15px system-ui,sans-serif;user-select:none}canvas{position:absolute;inset:0;margin:auto;width:min(100vw,213.33vh);height:min(100vh,46.875vw);touch-action:none}
+button,input{color:inherit;font:inherit;padding:11px 15px;background:#25242d;border:1px solid #383741;border-radius:15px;cursor:pointer}button:active,.on,.gold{background:#ffb74c;color:#211200}button:disabled{opacity:.35}#bar{position:fixed;bottom:5%;left:0;right:0;display:flex;justify-content:center;gap:9px;transition:opacity .3s;pointer-events:none}#bar button{pointer-events:auto}.dim{opacity:.13}#bar.dim button{pointer-events:none}
+#msg{position:fixed;top:6%;width:100%;padding:0 9%;text-align:center;font-size:clamp(15px,2vw,23px);pointer-events:none;color:#ffe1b4}
+#settings{position:fixed;inset:0;background:#121119;overflow:auto;padding:18px max(6vw,18px)}
+.box{max-width:850px;margin:auto}h1{font-size:22px;letter-spacing:-.7px;margin:0}h2{font-size:14px;margin:18px 0 9px;color:#ffd691}.row,label,form{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.spread{justify-content:space-between}form input{min-width:100px;flex:1;background:#080810}small,p{color:#bab6ca;line-height:1.5;font-size:13px}input[type=range]{accent-color:#ffb74c;width:105px;padding:0}#traits{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px}label{justify-content:space-between}#moods{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}#moods button{padding:10px 4px;font-size:14px}#moods button:before{content:'';display:inline-block;width:7px;height:7px;background:var(--t);margin-right:6px;border-radius:8px}#feedback{color:#ffce7e}#sorry{position:fixed;bottom:5%;left:50%;transform:translateX(-50%)}#sorry:disabled,body:has(#sorry:enabled) #bar{display:none}
+@media(max-width:580px){#moods{grid-template-columns:repeat(3,1fr)}#traits{grid-template-columns:1fr}#bar button{padding:10px}}
+#notes{color:#c8c6d7;overflow-wrap:anywhere;padding:10px 0}#notes>div{padding:6px;border-bottom:1px solid #333}#busy{position:fixed;right:5%;top:5%}#msg{font-size:clamp(14px,2.1vh,19px);top:2%;line-height:1.25;overflow:auto;max-height:20vh}input{accent-color:#ffb74c}#transcript{white-space:pre-line;overflow-wrap:anywhere}
+</style>
+<canvas id="face" width="1024" height="480" aria-label="Touch Marc's face"></canvas>
+<div id="msg" role="status"></div><div id="bar"><button id="talk">Speak</button><button id="type">Type</button><button id="menu">Controls</button></div>
+<button id="sorry" disabled>I’m sorry</button>
+<button id="busy" hidden>Cancel</button><section id="settings" hidden><div class="box">
+<div class="row spread"><h1>Marc OS <small> / 6.0 · Robot Core</small></h1><button id="done" class="gold">Show face</button></div>
+<h2>Talk to Marc</h2><div class="row spread"><label><input id="ai" type="checkbox">Robot Core</label><small id="link"></small></div>
+<p>With AI on, your message, the last four exchanges, name, notes and traits go to the local Mac helper. No cloud AI. Use “Remember that…” to save a note. Try “Be more playful” to adjust a trait.</p><form id="chat"><input id="line" maxlength="300" autocomplete="off" placeholder="Try “Call me Raphael” or “Make me laugh”"><button>Send</button></form>
+<p id="feedback"></p>
+<h2>Expression</h2><div id="moods"></div>
+<h2>Personality</h2><div id="traits"></div>
+<h2>Touch response</h2><div class="row"><div class="row" id="modes"></div><button id="sound">Purr off</button></div>
+<p>Tap the middle to boop. Stroke the forehead, tickle a cheek or hold an eye. Five quick pokes make him sulk. Tap the top edge to bring controls back.</p>
+<h2>Memory</h2><label>Occasional conversation starters<input type="checkbox" id="nudge"></label><div id="notes"></div>
+<details><summary>Recent conversation</summary><p id="transcript"></p></details><button id="fresh">Clear conversation</button><h2>Robot Core activity</h2><p id="activity">No AI requests this session.</p>
+<div class="row" id="pairing" hidden style="display:none"><button id="pair">Import Wi-Fi profile</button><button id="unpair">Disconnect Wi-Fi</button></div>
+<p>Import only a private profile created on your Mac. Importing switches AI off until you enable it again. Forget me clears personal memory separately.</p>
+<h2>Phone services</h2><div class="row"><button id="voice">Voice off</button><button id="photo">Check a color</button><button id="scan">Find ESP32</button><button id="clear">Forget me</button></div>
+<p id="privacy"></p><p>Your name, notes and sliders stay on this device. Recent chat lasts until closed or cleared. Bluetooth discovery only. No motor control.</p>
+</div></section><span hidden id="reaction"></span>
+<script>
+const $=id=>document.getElementById(id),face=$('face'),ctx=face.getContext('2d'),phone=!!window.Handset
+const defaults={energy:.75,play:.65,curiosity:.6,shy:.15,intensity:1,pitch:0,yaw:0,gaze:0,open:1,light:1,lock:0,color:'#ffbf53',speed:1}
+let p={...defaults},nickname='',speaking=false,clip='Idle',began=performance.now(),timer,hideTimer,frame
+/*MOTION*/
+/*SOCIAL*/
+/*EYES*/
+/*MIND*/
+function save(){
+ try{localStorage.setItem('marc5',JSON.stringify({nickname,traits:{energy:p.energy,play:p.play,curiosity:p.curiosity,shy:p.shy}}))}catch{statusText('Memory unavailable in this browser.')}
+}
+try{let data=JSON.parse(localStorage.getItem('marc5')||'{}');nickname=String(data.nickname||'').slice(0,28)
+for(let k of ['energy','play','curiosity','shy'])if(Number.isFinite(data.traits?.[k]))p[k]=clamp(data.traits[k],0,1)}catch{}
+function statusText(text){
+ clearTimeout(timer);$('feedback').textContent=$('msg').textContent=text
+ timer=setTimeout(()=>$('msg').textContent='',Math.max(3500,text.length*65))
+}
+function reveal(){
+ clearTimeout(hideTimer);$('bar').classList.remove('dim')
+ hideTimer=setTimeout(()=>$('bar').classList.add('dim'),5500)
+}
+function settings(open){$('settings').hidden=!open;if(open){$('transcript').textContent=historyTurns.map(h=>'You · '+h.you+'\nMarc · '+h.marc).join('\n\n')||'No recent AI conversation.';touch=null;quiet()}else{reveal();$('line').blur()}}
+$('menu').onclick=()=>settings(true)
+$('type').onclick=()=>{settings(true);$('line').focus()}
+$('done').onclick=()=>settings(false)
+$('clear').onclick=()=>{nickname='';forgetAll();Object.assign(p,defaults);save();for(let k of ['energy','play','curiosity','shy'])$(k).value=p[k];statusText('Name, notes and chat cleared. Personality reset.')}
+for(let [key,title] of Object.entries({energy:'Energy',play:'Playfulness',curiosity:'Curiosity',shy:'Shyness'})){
+ let el=document.createElement('label');el.textContent=title;let r=document.createElement('input');r.id=key;r.type='range';r.min=0;r.max=1;r.step=.01;r.value=p[key];r.oninput=()=>{p[key]=+r.value;save()};el.append(r);$('traits').append(el)
+}
+function playClip(key){
+ clip=key;began=performance.now();settings(false)
+}
+for(let key in moods){
+ let b=document.createElement('button');b.textContent=key;b.style.setProperty('--t',moods[key][0]);b.onclick=()=>{clearMood();playClip(key)};$('moods').append(b)
+}
+function reply(key,text){
+ playClip(key);statusText(text)
+ if(speaking&&phone)Handset.request('speak',text)
+}
+function answer(raw,localOnly=false){
+ let s=raw.trim().replace(/[.!?]+$/,''),who=s.match(/^(?:call me|my name is)\s+(.{1,28})$/i)
+ if(!s)return
+ resetAttention();if(learn(s))return
+ if(/^(?:i’m |i'm |i am )?sorry(?: marc)?$/i.test(s)){if(grudge)$('sorry').click();return reply('Happy','Friends again.')}
+ if(grudge)return reply('Sad','I’m still a little grumpy.')
+ if(who){nickname=who[1];save();return reply('Happy','Nice to meet you, '+nickname+'!')}
+ if(/^(?:what is my name|what.s my name|who am i)$/i.test(s))return reply('Curious',nickname?'You’re '+nickname+'.':'What should I call you? Try “Call me Sam”.')
+ if(!localOnly&&$('ai').checked&&!Object.keys(moods).some(k=>k.toLowerCase()===s.toLowerCase()))return think(s)
+ if(/laugh|joke|giggle/i.test(s))return reply('Giggle','I tried to tell a wheel joke. It went downhill.')
+ if(/sleep|good night|bedtime/i.test(s))return reply('Yawn','Just five more minutes…')
+ if(/love|hug/i.test(s))return reply('Love','Sending you a very small robot hug.')
+ if(/who are you/i.test(s))return reply('Happy','I’m Marc. My eyebrows are still on back order.')
+ if(/\b(hello|hi|hey)\b/i.test(s))return reply('Excited','Hey'+(nickname?', '+nickname:'')+'! I was hoping you’d show up.')
+ for(let k in moods)if(s.toLowerCase().includes(k.toLowerCase()))return reply(k,k+'!')
+ reply('Curious','I’m learning. Try “dance”, “tell me a joke” or “good night”.')
+}
+$('chat').onsubmit=e=>{e.preventDefault();let v=$('line').value;$('line').value='';answer(v)}
+window.receive=(type,value)=>{
+ if(type==='model'){let r=JSON.parse(value);completeEvent(r.id,r.reply);return}
+ if(type==='text')answer(value)
+ else if(type==='color')reply('Curious','I see mostly '+value+'.')
+ else statusText(value)
+}
+$('voice').onclick=()=>{speaking=!speaking;$('voice').textContent=speaking?'Voice on':'Voice off'}
+for(let k of ['talk','photo','scan','voice'])$(k).disabled=!phone
+for(let k of ['talk','photo','scan'])$(k).onclick=()=>Handset.request(k,'')
+$('privacy').textContent=phone?'Speak opens your phone’s speech service. It may process audio online. Voice uses your configured speech engine. Color check opens the camera and samples a thumbnail locally. Find ESP32 requests Nearby devices for one eight-second scan.':'Browser preview · Use Type. Speech, camera color sampling and Bluetooth are available in the Android build.'
+face.onpointerdown=e=>{
+ if(e.clientY<innerHeight*.14){reveal();return}
+ reveal()
+ if(!e.isPrimary){if(touch)touch.cover=true;return}
+ if($('modes').dataset.mode==='Off')return
+ let b=face.getBoundingClientRect();face.setPointerCapture(e.pointerId)
+ beginTouch({x:(e.clientX-b.left)/b.width,y:1-(e.clientY-b.top)/b.height},e.pointerId)
+}
+face.onpointermove=e=>{
+ if(touch?.pointer!==e.pointerId||touch.released)return
+ let b=face.getBoundingClientRect(),u=clamp((e.clientX-b.left)/b.width,0,1),v=clamp((e.clientY-b.top)/b.height,0,1)
+ if(v<.32)touch.stroke+=Math.abs(u-touch.u)
+ touch.travel+=Math.hypot(u-touch.u,v-touch.v);touch.u=u;touch.v=v
+}
+face.onlostpointercapture=e=>{if(touch?.pointer===e.pointerId){touch.released=Math.max(performance.now(),touch.born+720);if(touch.action&&touch.action!=='boop')count=0}}
+document.addEventListener('pointerdown',e=>{if(e.clientY<innerHeight*.14)reveal()})
+let last=performance.now()
+function draw(ms){
+ frame=requestAnimationFrame(draw)
+ if(document.hidden||!$('settings').hidden||ms-last<(clip==='Idle'&&!touch&&!grudge&&!sorry?65:32))return
+ let dt=Math.min(.1,(ms-last)/1000);last=ms
+ let t=(ms-began)*(.7+.4*p.energy)/1000
+ if(t>=moods[clip][1]){clip=clip==='Idle'&&Math.random()<p.curiosity*.55?(Math.random()<p.play?'Happy':'Curious'):'Idle';began=ms;t=0}
+ consider(ms);let q=pose(clip,t,p);react(q,ms,dt);eyes(q)
+ if(grudge||sorry)$('msg').textContent=$('reaction').textContent
+ else if($('msg').textContent.includes('·')||$('msg').textContent==='Okay, friends again.')$('msg').textContent=''
+}
+statusText(nickname?'Hi, '+nickname+'!':'Hi, I’m Marc. Try a boop!');reveal();requestAnimationFrame(draw)
+</script></html>

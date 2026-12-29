@@ -1,0 +1,6 @@
+angle,part,other,overlap_mm3
+0,Eye -1,S23,28.798
+0,Eye -1,Glint-1,0.011
+0,Eye 1,S23,28.798
+0,Eye 1,Glint1,0.011
+0,Camera,S23,0.02

@@ -1,0 +1,21 @@
+Route,Obstacle,mm3
+J09 R,encoder_envelope_R,0.052
+J13 R,servo_tail_R,0.284
+Pad R,Pad1,0.052
+J08 L,encoder_envelope_L,0.052
+J08 L,DRV,0.054
+J12 L,servo_tail_L,0.284
+Pad L,Pad-1,0.052
+J15 yaw,SG92R,0.052
+J10 SPI,IMU,0.344
+J10 SPI,S3,0.001
+J07 PWM,S3,0.001
+J07 PWM,DRV,0.052
+J01 input,Cell,0.052
+UBEC input,UBEC,0.052
+J03 drive,UBEC,0.052
+J04 lift,Fuses,0.079
+J06 loop -1,UBEC,0.052
+J06 loop -1,Pogo-1,0.008
+J06 loop 1,UBEC,0.052
+J06 loop 1,Pogo1,0.008

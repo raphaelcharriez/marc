@@ -1,0 +1,122 @@
+pitch_deg,floor_mm,lowest_part,overlaps
+-20.0,3.45,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-19.75,3.555,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-19.5,3.66,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-19.25,3.766,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-19.0,3.873,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-18.75,3.98,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-18.5,4.088,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-18.25,4.197,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-18.0,4.306,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-17.75,4.415,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-17.5,4.526,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-17.25,4.636,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-17.0,4.747,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-16.75,4.859,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-16.5,4.972,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-16.25,5.085,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-16.0,5.198,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-15.75,5.312,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-15.5,5.427,15_rails,SH_proxy-1/15_rails SH_proxy1/15_rails
+-15.25,5.542,15_rails,
+-15.0,5.657,15_rails,
+-14.75,5.774,15_rails,
+-14.5,5.89,15_rails,
+-14.25,6.008,15_rails,
+-14.0,6.126,15_rails,
+-13.75,6.244,15_rails,
+-13.5,6.363,15_rails,
+-13.25,6.482,15_rails,
+-13.0,6.602,15_rails,
+-12.75,6.722,15_rails,
+-12.5,6.843,15_rails,
+-12.25,6.965,15_rails,
+-12.0,7.087,15_rails,
+-11.75,7.209,15_rails,
+-11.5,7.332,15_rails,
+-11.25,7.456,15_rails,
+-11.0,7.58,15_rails,
+-10.75,7.704,15_rails,
+-10.5,7.83,15_rails,
+-10.25,7.955,15_rails,
+-10.0,8.081,15_rails,
+-9.75,8.208,15_rails,
+-9.5,8.335,15_rails,
+-9.25,8.462,15_rails,
+-9.0,8.59,15_rails,
+-8.75,8.719,15_rails,
+-8.5,8.847,15_rails,
+-8.25,8.977,15_rails,
+-8.0,9.107,15_rails,
+-7.75,9.237,15_rails,
+-7.5,9.368,15_rails,
+-7.25,9.48,17_cassette,
+-7.0,9.526,17_cassette,
+-6.75,9.573,17_cassette,
+-6.5,9.62,17_cassette,
+-6.25,9.667,17_cassette,
+-6.0,9.715,17_cassette,
+-5.75,9.763,17_cassette,
+-5.5,9.812,17_cassette,
+-5.25,9.861,17_cassette,
+-5.0,9.911,17_cassette,
+-4.75,9.961,17_cassette,
+-4.5,10.012,17_cassette,
+-4.25,10.063,17_cassette,
+-4.0,10.114,17_cassette,
+-3.75,10.166,17_cassette,
+-3.5,10.219,17_cassette,
+-3.25,10.272,17_cassette,
+-3.0,10.325,17_cassette,
+-2.75,10.379,17_cassette,
+-2.5,10.433,17_cassette,
+-2.25,10.488,17_cassette,
+-2.0,10.543,17_cassette,
+-1.75,10.598,17_cassette,
+-1.5,10.654,17_cassette,
+-1.25,10.711,17_cassette,
+-1.0,10.768,17_cassette,
+-0.75,10.825,17_cassette,
+-0.5,10.883,17_cassette,
+-0.25,10.941,17_cassette,
+0.0,11.0,17_cassette,
+0.25,10.697,17_cassette,
+0.5,10.394,17_cassette,
+0.75,10.092,17_cassette,
+1.0,9.791,17_cassette,
+1.25,9.489,17_cassette,
+1.5,9.189,17_cassette,
+1.75,8.888,17_cassette,
+2.0,8.588,17_cassette,
+2.25,8.289,17_cassette,
+2.5,7.99,17_cassette,
+2.75,7.692,17_cassette,
+3.0,7.394,17_cassette,
+3.25,7.097,17_cassette,
+3.5,6.8,17_cassette,
+3.75,6.504,17_cassette,
+4.0,6.208,17_cassette,
+4.25,5.913,17_cassette,
+4.5,5.618,17_cassette,
+4.75,5.324,17_cassette,
+5.0,5.03,17_cassette,
+5.25,4.737,17_cassette,
+5.5,4.445,17_cassette,
+5.75,4.153,17_cassette,
+6.0,3.861,17_cassette,
+6.25,3.57,17_cassette,
+6.5,3.28,17_cassette,
+6.75,2.991,17_cassette,
+7.0,2.702,17_cassette,
+7.25,2.413,17_cassette,
+7.5,2.125,17_cassette,
+7.75,1.838,17_cassette,
+8.0,1.551,17_cassette,encoder_envelope_L/DRV
+8.25,1.265,17_cassette,encoder_envelope_L/DRV
+8.5,0.98,17_cassette,encoder_envelope_L/DRV
+8.75,0.695,17_cassette,encoder_envelope_L/DRV
+9.0,0.411,17_cassette,encoder_envelope_L/DRV
+9.25,0.127,17_cassette,encoder_envelope_L/DRV motor_L/DRV
+9.5,-0.155,17_cassette,encoder_envelope_L/DRV motor_L/DRV
+9.75,-0.438,17_cassette,encoder_envelope_L/DRV motor_L/DRV encoder_envelope_R/IMU
+10.0,-0.719,17_cassette,encoder_envelope_L/DRV motor_L/DRV encoder_envelope_R/IMU

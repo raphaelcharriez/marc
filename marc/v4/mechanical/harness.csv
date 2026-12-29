@@ -1,0 +1,57 @@
+ID,Circuit,From,To
+J01,1,Input +,F1 then protection then S1 then distribution +
+J01,2,Input -,return star
+J02,1,5V,J05 J06 positive via branch protection
+J02,2,GND,star return
+J03,1,Separate regulated 5V drive,J07 positive via branch protection
+J03,2,GND,star return
+J04,1,Protected 2S bus / 7.4 V fixture,J11 J12 J13 positive via branch protection
+J04,2,GND,star return
+J05,1,5V,Feather USB power VBUS
+J05,2,GND,Feather USB return
+J06,1,Protected 5V head branch,head star 5V
+J06,2,GND,head star return
+J06,3,S3 GPIO14,U4 2A yaw
+J06,4,S3 GPIO4,U4 1A pixels
+J07,1,Separate regulated 5V drive,DRV VIN
+J07,2,GND,DRV GND
+J07,3,S3 5,AIN1
+J07,4,S3 6,AIN2
+J07,5,S3 9,BIN1
+J07,6,S3 10,BIN2
+J07,7,S3 8,FLT with 10k to 3V3
+J08,1,Green GND,encoder return
+J08,2,White B,S3 17
+J08,3,Yellow A,S3 18
+J08,4,Blue Vcc,Feather 3V3
+J08,5,Black M2,DRV AOUT2
+J08,6,Red M1,DRV AOUT1
+J09,1,Green GND,encoder return
+J09,2,White B,S3 15
+J09,3,Yellow A,S3 16
+J09,4,Blue Vcc,Feather 3V3
+J09,5,Black M2,DRV BOUT2
+J09,6,Red M1,DRV BOUT1
+J10,1,Feather 3V3,VIN
+J10,2,GND,IMU GND
+J10,3,S3 36,SCL
+J10,4,S3 35,SDA
+J10,5,S3 37,DO
+J10,6,S3 11,CS
+J10,7,S3 12,INT1
+J11,1,Protected 2S bus / 7.4 V fixture,adapter power +
+J11,2,GND,adapter power - and UART reference
+J11,3,S3 39 TX,adapter UART RX via level interface
+J11,4,S3 38 RX,adapter UART TX via level interface
+J12,1,Protected 2S bus / 7.4 V fixture,servo V+
+J12,2,GND,servo GND
+J12,3,Adapter TTL signal,servo DATA ID 1
+J13,1,Protected 2S bus / 7.4 V fixture,servo V+
+J13,2,GND,servo GND
+J13,3,Adapter TTL signal,servo DATA ID 2
+J15,1,Head 5V,SG92R +
+J15,2,Head GND,SG92R return
+J15,3,J06.3,U4 2A to 2Y to servo pulse
+J16,1,Head 5V,all four pixel VDD
+J16,2,Head GND,all four pixel GND
+J16,3,J06.4,U4 1A to 1Y via 330 ohm to L0 DIN

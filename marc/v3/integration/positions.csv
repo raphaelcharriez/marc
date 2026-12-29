@@ -1,0 +1,6 @@
+Part,X,Y,Z,Length,Width,Height
+Cell,0,0,-7.8,63,18,15
+UBEC,0,0,6.25,50,17,10
+UART,50,0,1.5,18,42,33
+Protection,-24,35,0,26,24,15
+Fuses,-24,-35,0,26,24,15

@@ -1,0 +1,219 @@
+Tray,Blender part,Revision
+05 Battery and power,A8 Cradle,V8.2 interface
+01 Wheel L,A8 Guard -1,V8.2 interface
+02 Wheel R,A8 Guard 1,V8.2 interface
+07 Lid and nose,A8 Lid,V8.2 interface
+05 Battery and power,A8 Pack,V8.2 interface
+03 Beam and clamps,A8 Tie,V8.2 interface
+04 Rocker tub,A8 Tub,V8.2 interface
+01 Wheel L,L inner,V8.2 interface
+03 Beam and clamps,L_clamp-21.3,V8.2 interface
+03 Beam and clamps,L_clamp-37.3,V8.2 interface
+02 Wheel R,R inner,V8.2 interface
+03 Beam and clamps,R_clamp-21.3,V8.2 interface
+03 Beam and clamps,R_clamp-37.3,V8.2 interface
+11 Face,20_bezel,carried over
+11 Face,21_mask,carried over
+09 Head,22_frame,carried over
+12 Rear cover,23_back,carried over
+12 Rear cover,"BackScrew(-1, -1)",carried over
+12 Rear cover,"BackScrew(-1, 1)",carried over
+12 Rear cover,"BackScrew(1, -1)",carried over
+12 Rear cover,"BackScrew(1, 1)",carried over
+09 Head,Bridge-1,carried over
+09 Head,Bridge1,carried over
+09 Head,Ear-1,carried over
+09 Head,Ear1,carried over
+09 Head,"PortPlug(-1, -1)",carried over
+09 Head,"PortPlug(-1, 1)",carried over
+09 Head,"PortPlug(1, -1)",carried over
+09 Head,"PortPlug(1, 1)",carried over
+09 Head,"RGB(-1, -1)",carried over
+09 Head,"RGB(-1, 1)",carried over
+09 Head,"RGB(1, -1)",carried over
+09 Head,"RGB(1, 1)",carried over
+09 Head,Shoe-1,carried over
+09 Head,Shoe1,carried over
+08 Neck,29_spindle,carried over
+08 Neck,SG92R,carried over
+10 Phone,S23,carried over
+10 Phone,camera-1,carried over
+10 Phone,camera0,carried over
+10 Phone,camera1,carried over
+10 Phone,Eye -1,carried over
+10 Phone,Glint-1,carried over
+10 Phone,Eye 1,carried over
+10 Phone,Glint1,carried over
+10 Phone,Camera,carried over
+08 Neck,27_collar,carried over
+08 Neck,28_stop,carried over
+08 Neck,6805,carried over
+08 Neck,Tongue,carried over
+08 Neck,shim,carried over
+02 Wheel R,R 08_cover,carried over
+02 Wheel R,R 11_boss,carried over
+02 Wheel R,R 12_backer,carried over
+02 Wheel R,R 624_0_14,carried over
+02 Wheel R,R 624_93_0,carried over
+02 Wheel R,R 624_93_14,carried over
+02 Wheel R,R bolt93_0,carried over
+02 Wheel R,R bridge,carried over
+02 Wheel R,R collar93_0,carried over
+02 Wheel R,R core,carried over
+02 Wheel R,R disc,carried over
+02 Wheel R,R encoder,carried over
+02 Wheel R,R front_bolt,carried over
+02 Wheel R,R front_lock,carried over
+02 Wheel R,R front_shim,carried over
+02 Wheel R,R front_tube,carried over
+02 Wheel R,R gearbox,carried over
+02 Wheel R,R horn,carried over
+02 Wheel R,R horn_screw0,carried over
+02 Wheel R,R horn_screw1,carried over
+02 Wheel R,R horn_screw2,carried over
+02 Wheel R,R horn_screw3,carried over
+02 Wheel R,R hub,carried over
+02 Wheel R,R hubbolt0,carried over
+02 Wheel R,R hubbolt1,carried over
+02 Wheel R,R hubbolt2,carried over
+02 Wheel R,R hubbolt3,carried over
+02 Wheel R,R inboard-8,carried over
+02 Wheel R,R inboard8,carried over
+02 Wheel R,R insert_-8_-2,carried over
+02 Wheel R,R insert_-8_16,carried over
+02 Wheel R,R insert_8_-2,carried over
+02 Wheel R,R insert_8_16,carried over
+02 Wheel R,R lock93_0,carried over
+02 Wheel R,R motor,carried over
+02 Wheel R,R motorbolt-4.5,carried over
+02 Wheel R,R motorbolt4.5,carried over
+02 Wheel R,R outboard-8,carried over
+02 Wheel R,R outboard8,carried over
+02 Wheel R,R outer,carried over
+02 Wheel R,R plug,carried over
+02 Wheel R,R rear,carried over
+02 Wheel R,R rear_in,carried over
+02 Wheel R,R rear_mid,carried over
+02 Wheel R,R rear_out,carried over
+02 Wheel R,R rear_tube,carried over
+02 Wheel R,R rimbolt0,carried over
+02 Wheel R,R rimbolt1,carried over
+02 Wheel R,R rimbolt2,carried over
+02 Wheel R,R rimbolt3,carried over
+02 Wheel R,R rimnut0,carried over
+02 Wheel R,R rimnut1,carried over
+02 Wheel R,R rimnut2,carried over
+02 Wheel R,R rimnut3,carried over
+02 Wheel R,R shaft,carried over
+02 Wheel R,R tire,carried over
+02 Wheel R,R trim,carried over
+02 Wheel R,R Medallion0,carried over
+02 Wheel R,R Medallion1,carried over
+02 Wheel R,R PanelScrew0,carried over
+02 Wheel R,R PanelScrew1,carried over
+04 Rocker tub,R 13_keeper,carried over
+04 Rocker tub,R 6804,carried over
+04 Rocker tub,R ST3215,carried over
+04 Rocker tub,R bus,carried over
+04 Rocker tub,R case_screw-10.25,carried over
+04 Rocker tub,R case_screw10.25,carried over
+04 Rocker tub,R keeper_screw0,carried over
+04 Rocker tub,R keeper_screw1,carried over
+04 Rocker tub,R keeper_screw2,carried over
+04 Rocker tub,R keeper_screw3,carried over
+04 Rocker tub,R keeper_screw4,carried over
+04 Rocker tub,R servo_tail,carried over
+04 Rocker tub,L 13_keeper,carried over
+04 Rocker tub,L 6804,carried over
+04 Rocker tub,L keeper_screw0,carried over
+04 Rocker tub,L keeper_screw1,carried over
+04 Rocker tub,L keeper_screw2,carried over
+04 Rocker tub,L keeper_screw3,carried over
+04 Rocker tub,L keeper_screw4,carried over
+01 Wheel L,L 08_cover,carried over
+01 Wheel L,L 11_boss,carried over
+01 Wheel L,L 12_backer,carried over
+01 Wheel L,L 624_0_14,carried over
+01 Wheel L,L 624_93_0,carried over
+01 Wheel L,L 624_93_14,carried over
+01 Wheel L,L bolt93_0,carried over
+01 Wheel L,L bridge,carried over
+01 Wheel L,L collar93_0,carried over
+01 Wheel L,L core,carried over
+01 Wheel L,L disc,carried over
+01 Wheel L,L encoder,carried over
+01 Wheel L,L front_bolt,carried over
+01 Wheel L,L front_lock,carried over
+01 Wheel L,L front_shim,carried over
+01 Wheel L,L front_tube,carried over
+01 Wheel L,L gearbox,carried over
+01 Wheel L,L hub,carried over
+01 Wheel L,L hubbolt0,carried over
+01 Wheel L,L hubbolt1,carried over
+01 Wheel L,L hubbolt2,carried over
+01 Wheel L,L hubbolt3,carried over
+01 Wheel L,L inboard-8,carried over
+01 Wheel L,L inboard8,carried over
+01 Wheel L,L insert_-8_-2,carried over
+01 Wheel L,L insert_-8_16,carried over
+01 Wheel L,L insert_8_-2,carried over
+01 Wheel L,L insert_8_16,carried over
+01 Wheel L,L lock93_0,carried over
+01 Wheel L,L motor,carried over
+01 Wheel L,L motorbolt-4.5,carried over
+01 Wheel L,L motorbolt4.5,carried over
+01 Wheel L,L outboard-8,carried over
+01 Wheel L,L outboard8,carried over
+01 Wheel L,L outer,carried over
+01 Wheel L,L plug,carried over
+01 Wheel L,L rear,carried over
+01 Wheel L,L rear_in,carried over
+01 Wheel L,L rear_mid,carried over
+01 Wheel L,L rear_out,carried over
+01 Wheel L,L rear_tube,carried over
+01 Wheel L,L rimbolt0,carried over
+01 Wheel L,L rimbolt1,carried over
+01 Wheel L,L rimbolt2,carried over
+01 Wheel L,L rimbolt3,carried over
+01 Wheel L,L rimnut0,carried over
+01 Wheel L,L rimnut1,carried over
+01 Wheel L,L rimnut2,carried over
+01 Wheel L,L rimnut3,carried over
+01 Wheel L,L shaft,carried over
+01 Wheel L,L tire,carried over
+01 Wheel L,L trim,carried over
+01 Wheel L,L Medallion0,carried over
+01 Wheel L,L Medallion1,carried over
+01 Wheel L,L PanelScrew0,carried over
+01 Wheel L,L PanelScrew1,carried over
+05 Battery and power,A8 Bus adapter,carried over
+05 Battery and power,A8 Drive BEC,carried over
+06 Logic shelf,A8 Driver chip,carried over
+06 Logic shelf,A8 Driver pad0,carried over
+06 Logic shelf,A8 Driver pad1,carried over
+06 Logic shelf,A8 Driver pad2,carried over
+06 Logic shelf,A8 Driver pad3,carried over
+06 Logic shelf,A8 Driver pad4,carried over
+06 Logic shelf,A8 Driver pad5,carried over
+06 Logic shelf,A8 Driver,carried over
+06 Logic shelf,A8 Feather chip,carried over
+06 Logic shelf,A8 Feather pad0,carried over
+06 Logic shelf,A8 Feather pad1,carried over
+06 Logic shelf,A8 Feather pad2,carried over
+06 Logic shelf,A8 Feather pad3,carried over
+06 Logic shelf,A8 Feather pad4,carried over
+06 Logic shelf,A8 Feather pad5,carried over
+06 Logic shelf,A8 Feather,carried over
+06 Logic shelf,A8 IMU chip,carried over
+06 Logic shelf,A8 IMU pad0,carried over
+06 Logic shelf,A8 IMU pad1,carried over
+06 Logic shelf,A8 IMU pad2,carried over
+06 Logic shelf,A8 IMU pad3,carried over
+06 Logic shelf,A8 IMU pad4,carried over
+06 Logic shelf,A8 IMU pad5,carried over
+06 Logic shelf,A8 IMU,carried over
+05 Battery and power,A8 Power bay,carried over
+04 Rocker tub,A8 Shelf bracket -1,carried over
+04 Rocker tub,A8 Shelf bracket 1,carried over
+06 Logic shelf,A8 Shelf,carried over
+04 Rocker tub,A8 Retainer,carried over

@@ -1,0 +1,68 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Marc • Motion trials</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1240px;padding:24px;background:#161f24;color:#faf6ea;font:15px/1.45 system-ui}header,nav,footer{display:flex;align-items:center;gap:7px;flex-wrap:wrap}h1{font-size:clamp(32px,5vw,56px);letter-spacing:-.055em;line-height:1;margin:10px 0 20px}small{letter-spacing:.14em;font-weight:700;color:#ffbd66}button,select{font:inherit;background:#2b383d;color:inherit;border:0;padding:9px 16px;border-radius:24px;cursor:pointer}button.on{background:#ffbf6d;color:#201f1a}nav{margin-bottom:14px}main{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}article{background:#263338;border-radius:18px;overflow:hidden;border:2px solid transparent}article:nth-child(2){border-color:#ffbf6d}canvas{width:100%;display:block;touch-action:pan-y;cursor:grab}h3{margin:13px 15px;font-size:17px}b{color:#ffbf6d}span{margin-left:auto}dl{display:grid;grid-template-columns:1fr auto;margin:14px;gap:4px;color:#bcd0ce;font-size:14px}dd{color:white;font-variant-numeric:tabular-nums}footer{margin-top:17px}input{flex:1;min-width:95px;accent-color:#ffbf6d}p,details{max-width:890px;color:#c1cfce}summary{cursor:pointer}#caption{font-size:17px;color:white}pre{white-space:pre-wrap}@media(max-width:700px){main{grid-template-columns:1fr}body{padding:12px}article{display:grid;grid-template-columns:53% 47%;align-items:center}canvas{grid-row:1/3}h3,dl{font-size:11px;margin:5px}dd{margin:0}span{margin:0}button,select{font-size:13px;padding:7px 11px}}
+</style>
+<header><small>ROBOTICS &nbsp; / &nbsp; MARC V8</small><span>MuJoCo &nbsp; · &nbsp; 3 s trials</span></header>
+<h1>One beat, three bodies.</h1>
+<nav><button class=on>01 &nbsp; Giggle</button><button>02 &nbsp; Fake-out</button><button>03 &nbsp; Twist</button><span></span><select id=surface aria-label="Rear friction"><option>Wood · μ 0.25</option><option>Rubber mat · μ 0.50</option></select><select id=cam aria-label="View"><option>Studio</option><option>Side</option><option>Overhead</option></select></nav>
+<main></main>
+<footer><button id=play>Pause</button><input type=range min=0 max=149 value=0 aria-label="Replay time"><output>0.00 s</output><select id=speed aria-label="Playback speed"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select></footer>
+<p id=caption></p>
+<details><summary>What was learned?</summary><p>Three independent training seeds per design. The replay uses the best training return for each task, then retests the same policy at higher rear friction. No motion capture. Each robot learned its own rhythmic wheel, neck and rocker commands. Task frequencies and reward terms were chosen by the designer. Movements repeat from the original starting state every three seconds. Drag a robot sideways to orbit all three.</p><p>Spans are peak to peak. Return error is horizontal displacement at the last physics step. Simulated wheel contacts use spheres. Servo dynamics, current and friction are approximations. Shells are illustrative and do not collide. The single version assumes an ideal shared frame with no extra linkage mass. Scores compare configurations within one task only. Do not send these trajectories to hardware.</p><pre>LICENSE_TEXT</pre></details>
+<script type=module>
+import * as T from 'data:text/javascript;base64,LIBRARY';
+const {BoxGeometry,Vector3}=T;
+GEOMETRY
+const clips=TRAJECTORIES;
+const $=s=>document.querySelector(s),buttons=[...document.querySelectorAll('nav button')],cards=[];
+let task=0,surf=0,playing=true,frame=0,angle=.85,high=.28;
+const mat=(color,roughness=.52)=>new T.MeshStandardMaterial({color,roughness}),white=mat(0xfff3da),seam=mat(0xb3a995),black=mat(0x252428),face=mat(0x08090a,.19),gold=new T.MeshBasicMaterial({color:0xffb531}),pearl=mat(0xe7dac4)
+function group(p,x=0,y=0,z=0){let a=new T.Group();p.add(a);a.position.set(x,y,z);return a}
+function mesh(p,g,m,x,y,z){let a=new T.Mesh(g,m);a.position.set(x,y,z);p.add(a);return a}
+function box(p,m,x,y,z,w,d,h,r){return mesh(p,new RoundedBoxGeometry(w,d,h,3,r),m,x,y,z)}
+function disk(p,m,x,y,z,r,h){return mesh(p,new T.CylinderGeometry(r,r,h,48),m,x,y,z)}
+const pad=document.createElement('canvas');pad.width=pad.height=128;let ctx=pad.getContext('2d'),grad=ctx.createRadialGradient(64,64,0,64,64,64);grad.addColorStop(0,'#181313b0');grad.addColorStop(1,'#18131300');ctx.fillStyle=grad;ctx.fillRect(0,0,128,128);const shadow=new T.MeshBasicMaterial({map:new T.CanvasTexture(pad),transparent:true,depthWrite:false});
+for(let k=0;k<3;k++){
+ let el=document.createElement('article');el.innerHTML='<canvas></canvas><h3>'+['V8.0 &nbsp; Rigid','<b>V8.1A &nbsp; Single rocker</b>','V8.1B &nbsp; Dual rocker'][k]+'</h3><dl></dl>';$('main').append(el);
+ let cv=el.firstChild,renderer=new T.WebGLRenderer({canvas:cv,antialias:true,preserveDrawingBuffer:true});renderer.setSize(600,530,false);
+ let scene=new T.Scene(),camera=new T.OrthographicCamera(-207,207,183,-183,1,2500);camera.up.set(0,0,1);scene.background=new T.Color(0xe2d9cb)
+ let light=new T.DirectionalLight(0xfff3df,2.35);light.position.set(180,-230,420);scene.add(light,new T.HemisphereLight(0xffffff,0xb7ada0,1.82));let rim=new T.DirectionalLight(0xffffff,1.6);rim.position.set(-100,100,70);scene.add(rim)
+ let grid=new T.GridHelper(2600,52,0xc4b8a9,0xd4c9ba);grid.rotation.x=Math.PI/2;scene.add(grid)
+ const tub=group(scene),head=group(tub,30,0,90),bars=[],wheels=[],sh=group(scene);
+ mesh(sh,new T.PlaneGeometry(288,249),shadow,0,0,.4)
+ box(tub,pearl,-8,0,7,136,109,46,19);box(tub,white,-6,0,21,131,107,29,13)
+ mesh(tub,new T.CylinderGeometry(21,29,24,36),pearl,30,0,43).rotation.x=Math.PI/2
+ box(head,white,0,0,0,79,175,92,26);box(head,face,27,0,0,30,145,72,15)
+ for(let s of [1,-1]){
+
+  mesh(head,new T.SphereGeometry(1,24,20),gold,42.5,s*15,0).scale.set(2.3,8.7,17)
+  mesh(head,new T.SphereGeometry(1,24,20),white,45,s*15-2,7).scale.set(.9,2.2,3.6)
+  let ear=mesh(head,new T.SphereGeometry(1,24,24),new T.MeshStandardMaterial({color:0xffdb92,emissive:0xff9500,emissiveIntensity:.35}),0,s*58,42);ear.scale.set(14,12,25);ear.rotation.x=-s*.13
+  let bar=group(tub);bars.push(bar)
+  box(bar,pearl,-9,s*61,0,149,17,42,8)
+  for(let x of [46,-65]){
+    let wheel=group(bar,x,s*84);wheels.push(wheel)
+    let tire=mesh(wheel,new T.TorusGeometry(25,9,16,48),black,0,0,0);tire.rotation.x=Math.PI/2
+    disk(wheel,black,0,0,0,31,17);disk(wheel,pearl,0,0,0,26,19);disk(wheel,white,0,0,0,21,20)
+    disk(wheel,seam,0,s*10,19,2,1);mesh(sh,new T.PlaneGeometry(94,65),shadow,x,s*84,1)
+  }
+  box(bar,white,-9.5,s*100,0,150,11,35,5)
+  for(let x of [46,-65])disk(bar,white,x,s*100,0,17.5,11)
+ }
+ cv.onpointerdown=e=>cv.setPointerCapture(e.pointerId);cv.onpointermove=e=>{if(cv.hasPointerCapture(e.pointerId)){angle+=e.movementX*.012;draw()}}
+ cards.push({renderer,scene,camera,tub,head,bars,wheels,sh,el})
+}
+function draw(){cards.forEach(({renderer,scene,camera,tub,head,bars,wheels,sh},k)=>{
+ let r=clips[k][surf][task].frames[Math.floor(frame)]
+ tub.position.set(...r.slice(0,3).map(n=>n*1000));tub.quaternion.set(r[4],r[5],r[6],r[3]);head.rotation.z=r[7];bars.forEach((o,i)=>o.rotation.y=r[8+i]);wheels.forEach((o,i)=>o.rotation.y=r[10+i])
+ sh.position.set(tub.position.x,tub.position.y,0);sh.rotation.z=new T.Euler().setFromQuaternion(tub.quaternion,'ZYX').z
+ camera.position.set(800*Math.cos(angle)*Math.cos(high),-800*Math.sin(angle)*Math.cos(high),86+800*Math.sin(high));camera.lookAt(0,0,86);renderer.render(scene,camera)
+});$('input').value=frame;$('output').value=(frame/50).toFixed(2)+' s'}
+function refresh(){frame=0;buttons.forEach((b,i)=>b.classList.toggle('on',i==task));cards.forEach(({el},k)=>{
+ let a=clips[k][surf][task].stats;el.lastChild.innerHTML=['Pitch span','Turn span','Fore / aft','Return error','Peak rocker','Reward'].map((s,i)=>'<dt>'+s+'</dt><dd>'+[a[1].toFixed(1)+'°',a[2].toFixed(1)+'°',a[4].toFixed(0)+' mm',a[5].toFixed(1)+' mm',k?a[7].toFixed(2)+' N·m':'—',a[0].toFixed(2)][i]+'</dd>').join('')})
+ $('#caption').textContent=['The rigid robot shakes its head. Watch the single rocker add a small rolling shuffle to a rapid whole-body nod.','The wheel motors reverse and the body swivels. Compare the turning span on the two surfaces.','Watch the phone turn against the chassis. The single rocker travels far, but the dual version returns closer on the mat.'][task];draw()}
+buttons.forEach((b,i)=>b.onclick=()=>{task=i;refresh()});$('#surface').onchange=e=>{surf=e.target.selectedIndex;refresh()};$('#cam').onchange=e=>{let i=e.target.selectedIndex;angle=[.85,Math.PI/2,Math.PI/2][i];high=[.28,.02,1.569][i];draw()}
+function toggle(){playing=!playing;$('#play').textContent=playing?'Pause':'Play'}$('#play').onclick=toggle;$('input').oninput=e=>{if(playing)toggle();frame=+e.target.value;draw()}
+let last=performance.now();function tick(now){if(playing){frame=(frame+Math.max(0,now-last)*.05*Number($('#speed').value))%150;draw()}last=now;requestAnimationFrame(tick)}
+refresh();requestAnimationFrame(tick)
+</script>

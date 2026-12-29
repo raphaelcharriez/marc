@@ -1,0 +1,27 @@
+# Marc   /   V8.4
+
+**A companion robot with four wheels, one rocker and a Galaxy S23 for a face.**
+
+[Visit the project](https://raphaelcharriez.github.io/marc/) · [Print at the office](office/) · [Shop parts](shopping/) · [Explore motion](experiments/)
+
+![Marc exploded into modules](marc/v8/V8.4/Modules.png)
+
+## Start with the fit tests
+
+[Download Plate 00](https://raphaelcharriez.github.io/marc/office/Plate00.zip) or clone the whole project. Open the extracted Start.html offline. The first five pieces test interfaces before a full build. All plates are geometry only. Confirm machine, spool and slice in Bambu Studio.
+
+| Workbench | Files |
+|---|---|
+| Current build | [V8.4](marc/v8/V8.4/) · [assembly PDF](marc/v8/V8.4/Assembly.pdf) · [Blender](marc/v8/V8.4/Marc-V8.4.blend) |
+| Fabrication | [23 plates](marc/v8/V8.4/plates/) · [78 STL exports](marc/v8/V8.4/STL/) · [material and slice notes](marc/v8/V8.4/PlateManifest.csv) |
+| Electronics | [loom](marc/v8/V8.4/Loom.csv) · [routing](marc/v8/V8.4/Routes.png) · [hardware](marc/v8/V8.4/Hardware.csv) |
+| Engineering | [V8 calculations](marc/v8/) · [axle checks](marc/v8/V8.4/Axle-check.csv) · [crossmember study](marc/v8/V8.1A.3/Study.md) |
+| Behaviour | [phone and server prototypes](marc/v6.1/) · [touch and social reactions](marc/v4/personality/) · [personality studio](marc/v8/lab/wild/personality/) |
+
+**Fit prototype.** The rocker gauge cannot support loads. Powered operation, battery protection, servo compatibility and actual motion remain unverified. Never send simulated policies directly to hardware.
+
+## History
+
+[First concept](marc/v1/) → [wheel design](marc/v2/) → [chassis](marc/v3/) → [expressions](marc/v4/) → [Android](marc/v5/) → [event processing](marc/v6/) → [packaging](marc/v7.5/) → [single rocker](marc/v8/).
+
+Earlier folders preserve design studies, simulation outputs and source for reference. Use V8.4 for printing. Historical instructions may reference omitted archives, older fabrication exports, local dependencies or signed apps. No signing credentials or installed environments are distributed.

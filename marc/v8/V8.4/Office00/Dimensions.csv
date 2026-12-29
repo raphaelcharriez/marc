@@ -1,0 +1,6 @@
+Object,X mm,Y mm,Z mm,Other nominal features mm
+623 test,16.0,16.0,4.0,ID 10.10
+M3 test,4.6,4.6,2.0,ID 3.28
+Shim seat,40.0,40.0,2.0,Pocket 35.60 / through 24 / ledge 0.50
+S3 envelope,23.5,18.0,6.5,Bare-board space only
+Rocker dummy,45.22,37.25,24.72,Case depth 32 / watch projections

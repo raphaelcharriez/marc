@@ -1,0 +1,25 @@
+const {chromium}=require('../../../lab/node_modules/playwright-core');
+(async()=>{let b=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',args:['--enable-unsafe-swiftshader']})
+try{let p=await b.newPage({viewport:{width:1280,height:880}})
+p.on('pageerror',e=>console.log(e.message));p.on('console',e=>{if(e.type()==='error')console.log(e.text().slice(0,150))})
+await p.goto('file://'+process.cwd()+'/Marc-Touch.html');await p.waitForSelector('#err',{state:'hidden',timeout:10000})
+await p.click('#camera');await p.click('#play');await p.waitForTimeout(300)
+let box=await p.locator('#view').boundingBox(),x=box.x+box.width/2,y=box.y+box.height*.39
+for(let mode of ['Lick','Grumpy','Auto','Off']){
+ await p.click('#modes button:text-is("'+mode+'")')
+ if(mode==='Auto')for(let i=0;i<2;i++)await p.mouse.click(x,y)
+ await p.mouse.move(x,y);await p.mouse.down();await p.mouse.move(x+62,y+12,{steps:3});await p.waitForTimeout(370)
+ console.log(mode,await p.innerText('#reaction'),await p.innerText('#yaw'))
+ await p.screenshot({path:'/private/tmp/touch'+mode+'.png'});await p.mouse.up()
+}
+let mobile=await b.newPage({viewport:{width:390,height:844},hasTouch:true,isMobile:true})
+await mobile.goto('file://'+process.cwd()+'/Marc-Touch.html')
+await mobile.waitForSelector('#err',{state:'hidden'})
+await mobile.click('#camera');await mobile.waitForTimeout(300)
+let r=await mobile.locator('#view').boundingBox()
+for(let i=0;i<3;i++)await mobile.touchscreen.tap(r.x+r.width/2,r.y+r.height*.4)
+await mobile.waitForTimeout(220)
+console.log('mobile',await mobile.innerText('#reaction'))
+await mobile.waitForTimeout(1300)
+console.log('released',await mobile.innerText('#reaction'))
+}finally{await b.close()}})()

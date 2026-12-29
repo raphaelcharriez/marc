@@ -1,0 +1,8 @@
+# Marc V8.1A.2 • Unpowered rocker fixture
+Extract the complete archive. Open Start.html for instructions, exploded views and checks. Print 01-Fit first. The four 3MF files contain all 20 parts including temporary gauges and alternate manual pivots. The STL directory duplicates these parts individually. Use one format. No printer profiles or G-code are included.
+
+The .blend is the assembled servo version with a yaw-independent pitch preview. The left rail is passive. The bench rails, deck and screw lengths are specific to the fixture. Only the center geometry and general mechanism transfer to the robot. Do not substitute this fixture for the complete chassis.
+
+The standalone source directory regenerates the solids, generic plates and verification tables. From source run python3 check.py and python3 plates.py in an environment with numpy and manifold3d (tested with 2.2.6 and 4.0.0). Blender file and guide are separate deliverables. In mm, X points rearward, right is +Y, up is +Z. The hinge is at X 28, Z 0. Top of bench at Z -34. Plot dimensions, clearance thresholds and idealized screw models are in build.py. Empty pairs in checks.csv mean no calculated overlap above 0.001 cubic mm. Beyond travel the roller interference is intentional. Hardware solids are simplified envelopes, not threads. Pin and locknut envelopes use nominal sizes. Pilot screws use pilot-sized shanks in the interference model. Check the physical parts.
+
+This development revision has had digital checks only. Slicing, manufacture, assembly, servo torque/current qualification and electrical protection remain open. Keep the servo disconnected.

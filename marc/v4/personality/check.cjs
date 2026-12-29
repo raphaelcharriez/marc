@@ -1,0 +1,11 @@
+const {chromium}=require('../../../lab/node_modules/playwright-core');
+(async()=>{let b=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',args:['--enable-unsafe-swiftshader']})
+try{let p=await b.newPage({viewport:{width:1280,height:880}})
+p.on('pageerror',e=>console.log(e.message));p.on('console',e=>{if(e.type()==='error')console.log(e.text().slice(0,150))})
+await p.goto('file://'+process.cwd()+'/Marc-Studio.html');await p.waitForSelector('#err',{state:'hidden',timeout:10000})
+await p.click('text=Happy');await p.click('#play');await p.fill('#seek','420');await p.waitForTimeout(300);await p.screenshot({path:'/private/tmp/marc42.png'})
+for(let x of await p.locator('#cards button').all())await x.click()
+await p.click('#auto');await p.click('text=Controls');await p.fill('#syaw','23');await p.waitForTimeout(400);console.log(await p.innerText('#meters'))
+await p.fill('#syaw','0');let d=p.waitForEvent('download');await p.click('#export');let data=JSON.parse(require('fs').readFileSync(await (await d).path()));require('assert').deepStrictEqual(data.frames,require('./cues.json')[data.name].frames);console.log(data.name,data.frames.length)
+await p.click('#reset');await p.setViewportSize({width:390,height:844});console.log(await p.evaluate(()=>document.body.scrollWidth))
+}finally{await b.close()}})()

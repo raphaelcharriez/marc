@@ -1,0 +1,18 @@
+Item,One side,Pair,Specification,Status
+Drive,1,2,Pololu 5142 back connector,Verify actual D length and extension
+Lift,1,2,Waveshare ST3215 22414 with metal horn,Hole threads and stand-off to measure
+Motor screws,2,4,M1.6 low head OD <=3.6 height <=1.5,Choose length from thread depth and 2.35 mm web
+Horn screws,4,8,14 mm pitch circle low head <=4.0 x 1.7,Check thread before choosing
+Servo fixture screws,4,8,M2 case pattern,Check available depth and head height
+Ball bearings,3,6,624ZZ 4 x 13 x 5,Check seat coupon
+Front pin,1,2,4 mm polished 12 mm grip head <=7 x 2,Dimension target not sourced
+Pin retention pad,1,2,8 mm diameter x 2.5 mm under cover,Mockup only
+Front inner-race shim,1,2,4.1 ID x 5.9 OD x 1.75,Check shield clearance
+Rear shoulder axle,1,2,4 mm smooth bearing section 31 mm grip plus threaded retention,Dimension target not sourced
+Rear axle nut,1,2,Match axle thread and provide locking,Verify projection
+Rear centre spacer,1,2,4.1 ID x 5.9 OD x 9,Match measured inner race separation
+Rear face spacers,2,4,4.1 ID x 5.9 OD x 2,Check shield clearance
+Threaded inserts,4,8,M3 x 5 nominal brass,Select before adjusting 4.08 pilot
+Bridge inner screws,2,4,M3 x 6 low head <=5.6 x 1.8,4.2 mm engagement
+Bridge outer screws,2,4,M3 x 8 head <=5.6 x 2.6,4 mm engagement
+Cover pad tape,4,8,7 x 20 x 0.25 removable,Temporary bench retention

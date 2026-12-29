@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="575" viewBox="0 0 1050 575">
+<rect width="1050" height="575" fill="#f7f5ef"/><g font-family="Helvetica,Arial" fill="#193736" font-size="17">
+<text x="40" y="49" font-size="28" font-weight="bold">Marc P1  /  Unloaded drive test</text>
+<text x="40" y="82">3.3 V regulated supply   ·   0.15 A initial limit   ·   Pololu #4763 motor cable only</text>
+<g stroke="#2a6356" fill="#e0efe9" stroke-width="2"><rect x="32" y="124" width="210" height="326" rx="12"/><rect x="365" y="124" width="216" height="326" rx="12"/><rect x="725" y="124" width="290" height="326" rx="12"/></g>
+<g text-anchor="middle" font-weight="bold"><text x="137" y="156">Bench controls</text><text x="473" y="156">#2130 DRV8833</text><text x="870" y="156">#5142  /  #4763</text></g>
+<path d="M242 200H365 M581 200H725" stroke="#ce4740" stroke-width="4"/>
+<path d="M242 246H365 M581 246H725" stroke="#263439" stroke-width="4"/>
+<path d="M242 333H365 M242 381H365" stroke="#98702a" stroke-width="4"/>
+<text x="51" y="205">+3.3 V via cutoff</text><text x="51" y="251">Supply ground</text><text x="51" y="297">SPDT center off</text><text x="51" y="338">Throw 1</text><text x="51" y="386">Throw 2</text><text x="51" y="424">Common to +3.3 V</text>
+<text x="383" y="205">VIN</text><text x="383" y="251">GND</text><text x="383" y="338">AIN1</text><text x="383" y="386">AIN2</text><text x="383" y="424">SLP open</text>
+<text x="496" y="205">AOUT1</text><text x="496" y="251">AOUT2</text>
+<text x="744" y="205">6  Red  /  motor M1</text><text x="744" y="251">5  Black  /  motor M2</text><text x="744" y="297">4  Blue  /  +3.3 V</text><text x="744" y="338">3  Yellow  /  A to scope</text><text x="744" y="381">2  White  /  B to scope</text><text x="744" y="424">1  Green  /  supply ground</text>
+<text x="40" y="497">Use a spring-return switch. Center coasts. Let the wheel stop before reversing.</text>
+<text x="40" y="532">Black is a switched output. Connect instrument ground only to supply ground. Insulate unused leads separately.</text>
+</g></svg>

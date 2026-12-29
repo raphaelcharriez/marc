@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 790" width="1100" height="790">
+<style>text{font-family:Helvetica,Arial;font-size:17px;fill:#1a3434}.t{font-size:28px;font-weight:bold}.h{font-weight:bold;font-size:19px}.line{fill:none;stroke:#287569;stroke-width:3}.power{stroke:#be5928;stroke-width:3;fill:none}.box{fill:#fff;stroke:#acc3bc;stroke-width:1.6}</style>
+<rect width="1100" height="790" fill="#f5f4ee"/>
+<text x="35" y="47" class="t">Marc P2   /   Dual USB bench wiring</text>
+<text x="35" y="80">Locked suspension · Wheels off the bench · Separate actuator supplies through one two-pole cutoff</text>
+<rect x="35" y="110" width="270" height="398" class="box" rx="12"/><rect x="433" y="110" width="230" height="205" class="box" rx="12"/><rect x="790" y="110" width="275" height="398" class="box" rx="12"/>
+<text x="52" y="143" class="h">Feather ESP32-S3 #5477</text><text x="52" y="172">Mac USB 1 · CircuitPython</text>
+<text x="450" y="143" class="h">DRV8833 #2130</text><text x="450" y="172">VIN ← 5 V via pole 1</text>
+<text x="807" y="143" class="h">Drive motor #5142</text><text x="807" y="172">Pololu #4763 cable only</text>
+<path class="line" d="M305 197H433 M305 228H433 M305 259H433 M305 290H433 M663 197H790 M663 228H790 M305 345H790 M305 378H790 M305 411H790 M305 444H790"/>
+<g text-anchor="end"><text x="287" y="203">D5</text><text x="287" y="234">D6</text><text x="287" y="265">D11</text><text x="287" y="296">GND</text><text x="287" y="351">3V</text><text x="287" y="384">GND</text><text x="287" y="417">D9</text><text x="287" y="450">D10</text></g>
+<text x="450" y="203">AIN1</text><text x="450" y="234">AIN2</text><text x="450" y="265">SLP</text><text x="450" y="296">GND + 5 V return</text>
+<text x="580" y="203">AOUT1</text><text x="580" y="234">AOUT2</text>
+<text x="807" y="203">6 · Red · M1</text><text x="807" y="234">5 · Black · M2</text>
+<text x="807" y="277" class="h">Black is a motor lead.</text>
+<text x="807" y="351">4 · Blue · encoder VCC</text><text x="807" y="384">1 · Green · encoder ground</text>
+<text x="807" y="417">3 · Yellow · A</text><text x="807" y="450">2 · White · B</text>
+<text x="52" y="485">D12 → hold button → GND</text><text x="347" y="485">Normally open · Release requests stop</text>
+<rect x="35" y="540" width="270" height="110" rx="12" class="box"/><rect x="433" y="540" width="230" height="110" rx="12" class="box"/><rect x="790" y="540" width="275" height="110" rx="12" class="box"/>
+<text x="52" y="573" class="h">Mac USB 2</text><text x="52" y="605">Data cable · 1 Mbps</text><path class="line" d="M305 594H433 M663 594H790"/>
+<text x="451" y="573" class="h">Bus Servo Adapter A</text><text x="451" y="604">Jumper B · USB</text><text x="451" y="631">DC input + return</text><text x="693" y="582">Bus lead</text>
+<text x="807" y="573" class="h">ST3215 · 12 V version</text><text x="807" y="605">ID 1 · position mode</text><text x="807" y="631">One servo only</text>
+<path class="power" d="M548 650V682H320"/><text x="35" y="688">12 V supply via cutoff pole 2</text>
+<text x="35" y="742" class="h">Cut both actuator rails to stop independently of software. Support the rocker before releasing torque.</text>
+<text x="35" y="770">Remove the old switch from AIN1 and AIN2. Keep 12 V isolated from all Feather, encoder and wheel power pins.</text>
+</svg>

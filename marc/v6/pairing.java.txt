@@ -1,0 +1,35 @@
+    private java.net.HttpURLConnection endpoint(String profile) throws Exception {
+        if(profile==null) return (java.net.HttpURLConnection)new java.net.URL("http://127.0.0.1:17851/events").openConnection(java.net.Proxy.NO_PROXY);
+        JSONObject config=new JSONObject(profile);
+        String ip=config.getString("ip"), token=config.getString("token");
+        if(!android.util.Patterns.IP_ADDRESS.matcher(ip).matches()||ip.contains(":")||
+            !java.net.InetAddress.getByName(ip).isSiteLocalAddress()||!token.matches("[0-9a-f]{64}"))
+            throw new IOException("Invalid profile");
+        java.security.cert.CertificateFactory factory=java.security.cert.CertificateFactory.getInstance("X.509");
+        java.security.cert.X509Certificate certificate=(java.security.cert.X509Certificate)factory.generateCertificate(
+            new ByteArrayInputStream(config.getString("certificate").getBytes("US-ASCII")));
+        certificate.checkValidity();
+        java.security.KeyStore store=java.security.KeyStore.getInstance(java.security.KeyStore.getDefaultType());
+        store.load(null,null);store.setCertificateEntry("core",certificate);
+        javax.net.ssl.TrustManagerFactory trust=javax.net.ssl.TrustManagerFactory.getInstance(javax.net.ssl.TrustManagerFactory.getDefaultAlgorithm());
+        trust.init(store);
+        javax.net.ssl.SSLContext context=javax.net.ssl.SSLContext.getInstance("TLS");
+        context.init(null,trust.getTrustManagers(),null);
+        javax.net.ssl.HttpsURLConnection c=(javax.net.ssl.HttpsURLConnection)new java.net.URL("https://"+ip+":17852/events").openConnection(java.net.Proxy.NO_PROXY);
+        c.setSSLSocketFactory(context.getSocketFactory());
+        c.setRequestProperty("Authorization","Bearer "+token);
+        return c;
+    }
+    private void importProfile(Intent data){
+        try(InputStream in=getContentResolver().openInputStream(data.getData())){
+            ByteArrayOutputStream buf=new ByteArrayOutputStream();byte[] block=new byte[1024];int n;
+            while((n=in.read(block))!=-1){
+                if(buf.size()+n>8192)throw new IOException();
+                buf.write(block,0,n);
+            }
+            String profile=buf.toString("UTF-8");
+            endpoint(profile).disconnect();
+            getPreferences(MODE_PRIVATE).edit().putString("core",profile).apply();
+            message("Profile imported. Enable Core and send a message to test Wi-Fi.");
+        }catch(Exception ex){message("Invalid or expired profile. Previous settings kept.");}
+    }

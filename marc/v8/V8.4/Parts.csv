@@ -1,0 +1,242 @@
+Tray,Blender part,Revision
+11 Face,20_bezel,V8.4 interface
+09 Head,22_frame,V8.4 interface
+12 Rear cover,23_back,V8.4 interface
+08 Neck,27_collar,V8.4 interface
+08 Neck,29_spindle,V8.4 interface
+06 Logic shelf,A8 Driver chip,V8.4 interface
+06 Logic shelf,A8 Driver pad0,V8.4 interface
+06 Logic shelf,A8 Driver pad1,V8.4 interface
+06 Logic shelf,A8 Driver pad2,V8.4 interface
+06 Logic shelf,A8 Driver pad3,V8.4 interface
+06 Logic shelf,A8 Driver pad4,V8.4 interface
+06 Logic shelf,A8 Driver pad5,V8.4 interface
+06 Logic shelf,A8 Driver,V8.4 interface
+06 Logic shelf,A8 IMU chip,V8.4 interface
+06 Logic shelf,A8 IMU pad0,V8.4 interface
+06 Logic shelf,A8 IMU pad1,V8.4 interface
+06 Logic shelf,A8 IMU pad2,V8.4 interface
+06 Logic shelf,A8 IMU pad3,V8.4 interface
+06 Logic shelf,A8 IMU pad4,V8.4 interface
+06 Logic shelf,A8 IMU pad5,V8.4 interface
+06 Logic shelf,A8 IMU,V8.4 interface
+07 Lid and nose,A8 Lid,V8.4 interface
+05 Battery and power,A8 Pack,V8.4 interface
+04 Rocker tub,A8 Retainer,V8.4 interface
+06 Logic shelf,A8 S3 Zero,V8.4 interface
+06 Logic shelf,A8 Shelf,V8.4 interface
+04 Rocker tub,A8 Tub,V8.4 interface
+06 Logic shelf,A8 Zero clearance,V8.4 interface
+05 Battery and power,Bay bridge,V8.4 interface
+01 Wheel L,L 11_boss,V8.4 interface
+01 Wheel L,L 623 front,V8.4 interface
+01 Wheel L,L 623 inner,V8.4 interface
+01 Wheel L,L 623 outer,V8.4 interface
+01 Wheel L,L core,V8.4 interface
+01 Wheel L,L front_head,V8.4 interface
+01 Wheel L,L front_shim,V8.4 interface
+01 Wheel L,L inner,V8.4 interface
+01 Wheel L,L outer,V8.4 interface
+01 Wheel L,L rear,V8.4 interface
+01 Wheel L,L rear_in,V8.4 interface
+01 Wheel L,L rear_mid,V8.4 interface
+01 Wheel L,L rear_out,V8.4 interface
+05 Battery and power,Pack bridge,V8.4 interface
+04 Rocker tub,Passive M3x22,V8.4 interface
+04 Rocker tub,Passive nyloc,V8.4 interface
+02 Wheel R,R 623 front,V8.4 interface
+02 Wheel R,R 623 inner,V8.4 interface
+02 Wheel R,R 623 outer,V8.4 interface
+02 Wheel R,R core,V8.4 interface
+02 Wheel R,R front_head,V8.4 interface
+02 Wheel R,R front_shim,V8.4 interface
+02 Wheel R,R inner,V8.4 interface
+02 Wheel R,R outer,V8.4 interface
+02 Wheel R,R rear,V8.4 interface
+02 Wheel R,R rear_in,V8.4 interface
+02 Wheel R,R rear_mid,V8.4 interface
+02 Wheel R,R rear_out,V8.4 interface
+09 Head,Shoe-1,V8.4 interface
+09 Head,Shoe1,V8.4 interface
+13 Cable routes at neutral,Wire Ear L,V8.4 interface
+13 Cable routes at neutral,Wire Ear R,V8.4 interface
+13 Cable routes at neutral,Wire Logic,V8.4 interface
+13 Cable routes at neutral,Wire Motor L,V8.4 interface
+13 Cable routes at neutral,Wire Motor R,V8.4 interface
+13 Cable routes at neutral,Wire Pack mock lead,V8.4 interface
+13 Cable routes at neutral,Wire Rocker,V8.4 interface
+13 Cable routes at neutral,Wire Yaw,V8.4 interface
+05 Battery and power,bay -45,V8.4 interface
+05 Battery and power,bay 42,V8.4 interface
+11 Face,"bridge (-40, 131.6)",V8.4 interface
+11 Face,"bridge (-40, 52.4)",V8.4 interface
+11 Face,"bridge (40, 131.6)",V8.4 interface
+11 Face,"bridge (40, 52.4)",V8.4 interface
+08 Neck,"collar (-14, -20)",V8.4 interface
+08 Neck,"collar (-14, 20)",V8.4 interface
+08 Neck,"collar (10, -20)",V8.4 interface
+08 Neck,"collar (10, 20)",V8.4 interface
+11 Face,"face (-79, 109)",V8.4 interface
+11 Face,"face (-79, 75)",V8.4 interface
+11 Face,"face (79, 109)",V8.4 interface
+11 Face,"face (79, 75)",V8.4 interface
+07 Lid and nose,"lid (5, -49)",V8.4 interface
+07 Lid and nose,"lid (5, 49)",V8.4 interface
+07 Lid and nose,"lid (68, -49)",V8.4 interface
+07 Lid and nose,"lid (68, 49)",V8.4 interface
+07 Lid and nose,neck -10,V8.4 interface
+07 Lid and nose,neck 6,V8.4 interface
+05 Battery and power,pack -41,V8.4 interface
+05 Battery and power,pack 1,V8.4 interface
+12 Rear cover,"rear (-80, 100)",V8.4 interface
+12 Rear cover,"rear (-80, 84)",V8.4 interface
+12 Rear cover,"rear (80, 100)",V8.4 interface
+12 Rear cover,"rear (80, 84)",V8.4 interface
+06 Logic shelf,"shelf (5, -40)",V8.4 interface
+06 Logic shelf,"shelf (5, 40)",V8.4 interface
+06 Logic shelf,"shelf (68, -40)",V8.4 interface
+06 Logic shelf,"shelf (68, 40)",V8.4 interface
+08 Neck,shim,V8.4 interface
+08 Neck,stop -10,V8.4 interface
+08 Neck,stop 10,V8.4 interface
+11 Face,21_mask,carried over
+11 Face,Bridge-1,carried over
+11 Face,Bridge1,carried over
+09 Head,Ear-1,carried over
+09 Head,Ear1,carried over
+09 Head,"PortPlug(-1, -1)",carried over
+09 Head,"PortPlug(-1, 1)",carried over
+09 Head,"PortPlug(1, -1)",carried over
+09 Head,"PortPlug(1, 1)",carried over
+09 Head,"RGB(-1, -1)",carried over
+09 Head,"RGB(-1, 1)",carried over
+09 Head,"RGB(1, -1)",carried over
+09 Head,"RGB(1, 1)",carried over
+08 Neck,SG92R,carried over
+10 Phone,S23,carried over
+10 Phone,camera-1,carried over
+10 Phone,camera0,carried over
+10 Phone,camera1,carried over
+10 Phone,Eye -1,carried over
+10 Phone,Glint-1,carried over
+10 Phone,Eye 1,carried over
+10 Phone,Glint1,carried over
+10 Phone,Camera,carried over
+08 Neck,28_stop,carried over
+08 Neck,6805,carried over
+08 Neck,Tongue,carried over
+02 Wheel R,R 08_cover,carried over
+02 Wheel R,R 11_boss,carried over
+02 Wheel R,R 12_backer,carried over
+02 Wheel R,R bolt93_0,carried over
+02 Wheel R,R bridge,carried over
+02 Wheel R,R collar93_0,carried over
+02 Wheel R,R disc,carried over
+02 Wheel R,R encoder,carried over
+02 Wheel R,R front_bolt,carried over
+02 Wheel R,R front_lock,carried over
+02 Wheel R,R gearbox,carried over
+02 Wheel R,R horn,carried over
+02 Wheel R,R horn_screw0,carried over
+02 Wheel R,R horn_screw1,carried over
+02 Wheel R,R horn_screw2,carried over
+02 Wheel R,R horn_screw3,carried over
+02 Wheel R,R hub,carried over
+02 Wheel R,R hubbolt0,carried over
+02 Wheel R,R hubbolt1,carried over
+02 Wheel R,R hubbolt2,carried over
+02 Wheel R,R hubbolt3,carried over
+02 Wheel R,R inboard-8,carried over
+02 Wheel R,R inboard8,carried over
+02 Wheel R,R insert_-8_-2,carried over
+02 Wheel R,R insert_-8_16,carried over
+02 Wheel R,R insert_8_-2,carried over
+02 Wheel R,R insert_8_16,carried over
+02 Wheel R,R lock93_0,carried over
+02 Wheel R,R motor,carried over
+02 Wheel R,R motorbolt-4.5,carried over
+02 Wheel R,R motorbolt4.5,carried over
+02 Wheel R,R outboard-8,carried over
+02 Wheel R,R outboard8,carried over
+02 Wheel R,R plug,carried over
+02 Wheel R,R rimbolt0,carried over
+02 Wheel R,R rimbolt1,carried over
+02 Wheel R,R rimbolt2,carried over
+02 Wheel R,R rimbolt3,carried over
+02 Wheel R,R rimnut0,carried over
+02 Wheel R,R rimnut1,carried over
+02 Wheel R,R rimnut2,carried over
+02 Wheel R,R rimnut3,carried over
+02 Wheel R,R shaft,carried over
+02 Wheel R,R tire,carried over
+02 Wheel R,R trim,carried over
+02 Wheel R,R Medallion0,carried over
+02 Wheel R,R Medallion1,carried over
+02 Wheel R,R PanelScrew0,carried over
+02 Wheel R,R PanelScrew1,carried over
+04 Rocker tub,R 13_keeper,carried over
+04 Rocker tub,R 6804,carried over
+04 Rocker tub,R ST3215,carried over
+04 Rocker tub,R bus,carried over
+04 Rocker tub,R case_screw-10.25,carried over
+04 Rocker tub,R case_screw10.25,carried over
+04 Rocker tub,R keeper_screw0,carried over
+04 Rocker tub,R keeper_screw1,carried over
+04 Rocker tub,R keeper_screw2,carried over
+04 Rocker tub,R keeper_screw3,carried over
+04 Rocker tub,R keeper_screw4,carried over
+04 Rocker tub,R servo_tail,carried over
+04 Rocker tub,L 13_keeper,carried over
+04 Rocker tub,L 6804,carried over
+04 Rocker tub,L keeper_screw0,carried over
+04 Rocker tub,L keeper_screw1,carried over
+04 Rocker tub,L keeper_screw2,carried over
+04 Rocker tub,L keeper_screw3,carried over
+04 Rocker tub,L keeper_screw4,carried over
+01 Wheel L,L 08_cover,carried over
+01 Wheel L,L bolt93_0,carried over
+01 Wheel L,L bridge,carried over
+01 Wheel L,L collar93_0,carried over
+01 Wheel L,L disc,carried over
+01 Wheel L,L encoder,carried over
+01 Wheel L,L front_bolt,carried over
+01 Wheel L,L front_lock,carried over
+01 Wheel L,L gearbox,carried over
+01 Wheel L,L hub,carried over
+01 Wheel L,L hubbolt0,carried over
+01 Wheel L,L hubbolt1,carried over
+01 Wheel L,L hubbolt2,carried over
+01 Wheel L,L hubbolt3,carried over
+01 Wheel L,L inboard-8,carried over
+01 Wheel L,L inboard8,carried over
+01 Wheel L,L insert_-8_-2,carried over
+01 Wheel L,L insert_-8_16,carried over
+01 Wheel L,L insert_8_-2,carried over
+01 Wheel L,L insert_8_16,carried over
+01 Wheel L,L lock93_0,carried over
+01 Wheel L,L motor,carried over
+01 Wheel L,L motorbolt-4.5,carried over
+01 Wheel L,L motorbolt4.5,carried over
+01 Wheel L,L outboard-8,carried over
+01 Wheel L,L outboard8,carried over
+01 Wheel L,L plug,carried over
+01 Wheel L,L rimbolt0,carried over
+01 Wheel L,L rimbolt1,carried over
+01 Wheel L,L rimbolt2,carried over
+01 Wheel L,L rimbolt3,carried over
+01 Wheel L,L rimnut0,carried over
+01 Wheel L,L rimnut1,carried over
+01 Wheel L,L rimnut2,carried over
+01 Wheel L,L rimnut3,carried over
+01 Wheel L,L shaft,carried over
+01 Wheel L,L tire,carried over
+01 Wheel L,L trim,carried over
+01 Wheel L,L Medallion0,carried over
+01 Wheel L,L Medallion1,carried over
+01 Wheel L,L PanelScrew0,carried over
+01 Wheel L,L PanelScrew1,carried over
+05 Battery and power,A8 Bus adapter,carried over
+05 Battery and power,A8 Drive BEC,carried over
+01 Wheel L,A8 Guard -1,carried over
+02 Wheel R,A8 Guard 1,carried over
+03 Beam and clamps,A8 Tie,carried over

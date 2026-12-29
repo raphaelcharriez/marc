@@ -1,0 +1,53 @@
+﻿Stage,Store,Part,Needed,Order units,USD per order unit,Line USD,Link,Fit and pack notes
+Office,Bolt Depot,M3 × 25 socket • 6384,4,6,0.08,0.48,https://boltdepot.com/Product-Details?product=6384,Beam
+Office,Bolt Depot,M3 hex nut • 4783,12,16,0.05,0.8,https://boltdepot.com/Product-Details?product=4783,4 beam + 8 disc
+Office,Bolt Depot,M3 × 22 socket • 18867,1,2,0.07,0.14,https://boltdepot.com/Product-Details?product=18867,Left pivot
+Office,Bolt Depot,M3 nylon locknut • 4792,5,7,0.07,0.49,https://boltdepot.com/Product-Details?product=4792,Axles + left pivot
+Office,Bolt Depot,M3 × 16 socket • 22472,2,3,0.12,0.36,https://boltdepot.com/Product-Details?product=22472,Front axles
+Office,Bolt Depot,M3 × 40 socket • 22477,2,3,0.3,0.9,https://boltdepot.com/Product-Details?product=22477,Rear axles
+Office,Bolt Depot,M3 × 14 socket • 24894,12,16,0.12,1.92,https://boltdepot.com/Product-Details?product=24894,8 cores + 4 lid
+Office,Bolt Depot,#2-56 × 5/16 pan • 21971,8,10,0.09,0.9,https://boltdepot.com/Product-Details?product=21971,1079 hubs only
+Office,Bolt Depot,M3 × 6 button • 7218,4,6,0.06,0.36,https://boltdepot.com/Product-Details?product=7218,Inner bridge
+Office,Bolt Depot,M3 × 8 button • 7219,4,6,0.06,0.36,https://boltdepot.com/Product-Details?product=7219,Outer bridge
+Office,Bolt Depot,M2.5 × 8 pan • 6821,4,6,0.05,0.3,https://boltdepot.com/Product-Details?product=6821,Shell trial. Check boss depth
+Office,Bolt Depot,M2 × 6 flat 90° • 6845,10,12,0.06,0.72,https://boltdepot.com/Product-Details?product=6845,Keepers. Heads must be flush
+Office,Bolt Depot,M2 × 5 pan • 17847,2,4,0.08,0.32,https://boltdepot.com/Product-Details?product=17847,Servo case trial
+Office,Bolt Depot,M2 × 14 pan • 6817,4,6,0.06,0.36,https://boltdepot.com/Product-Details?product=6817,Horn trial
+Office,Bolt Depot,M3 × 10 socket • 6380,2,4,0.06,0.24,https://boltdepot.com/Product-Details?product=6380,Pack bar
+Office,Bolt Depot,M2 × 8 pan • 6814,12,16,0.05,0.8,https://boltdepot.com/Product-Details?product=6814,2 bay + 2 spindle + 4 collar + 4 bezel
+Office,Bolt Depot,M3 × 8 socket • 6379,4,6,0.06,0.36,https://boltdepot.com/Product-Details?product=6379,Shelf
+Office,Bolt Depot,M2 × 6 pan • 6813,6,12,0.05,0.6,https://boltdepot.com/Product-Details?product=6813,4 phone bridges + 2 stop. Screen heads before installing
+Office,Bolt Depot,M2 × 16 pan • 6818,4,6,0.06,0.36,https://boltdepot.com/Product-Details?product=6818,Back cover
+Office,Bolt Depot,M2 × 10 pan • 6815,4,6,0.05,0.3,https://boltdepot.com/Product-Details?product=6815,Ear flanges
+Office,Bolt Depot,M2 hex nut • 18057,4,6,0.07,0.42,https://boltdepot.com/Product-Details?product=18057,Ear flanges
+Office,Bolt Depot,Mini ties 4 in • 26649,12,1,1.45,1.45,https://boltdepot.com/Product-Details?product=26649,One bag of 100. Pass narrow edge through slots.
+Office,Pololu,5142 motor with encoder,2,2,29.95,59.9,https://www.pololu.com/product/5142,"210:1 MP 6 V, back connector. Check stock and shaft."
+Office,Pololu,4763 encoder lead,2,2,3,6,https://www.pololu.com/product/4763,One per drive motor.
+Office,Pololu,1079 hub pair,2,1,9.95,9.95,https://www.pololu.com/product/1079,Two 3 mm hubs. Confirm set screws included.
+Office,Pololu,1954 M1.6 × 3 screws,4,1,3.71,3.71,https://www.pololu.com/product/1954,Pack of six for motor faces.
+Office,Pololu,2130 DRV8833,1,1,10.95,10.95,https://www.pololu.com/product/2130,Bare board. Fit before soldering headers.
+Office,JSB,6804-2RS • 20 × 32 × 7,2,2,3.5,7.0,https://jsbgreatbearings.com/product/6804-2rs-c3-emq-premium-rubber-seal-ball-bearing-abec-3-20x32x7-6804-2rs-6804rs/,Both rocker sides. Price valid for 2–9 only.
+Office,JSB,6805-2RS • 25 × 37 × 7,1,1,5.9,5.9,https://jsbgreatbearings.com/product/6805-2rs-c3-emq-premium-rubber-seal-ball-bearing-abec-3-25x37x7-6805-2rs-6805rs/,Neck bearing. Thrust shim separate.
+Office,eBay,624ZZ • 4 × 13 × 5,6,1,9.99,9.99,https://www.ebay.com/itm/162442914585,10-pack • alab.design. Plain shielded. Avoid the flanged F624.
+Office,K&S,4 mm OD brass • 0.45 wall,83.2 mm,1,9.99,9.99,https://ksmetals.com/products/br45mm-4,Three 300 mm lengths. ID nominal 3.10. Cut two each 10.8 and 30.8 mm after measuring.
+Office,K&S,5 mm OD brass • 0.45 wall,30 mm,1,10.99,10.99,https://ksmetals.com/products/br45mm-5,Three 300 mm lengths. ID nominal 4.10. Cut six 2 and two 9 mm spacers. Check slip fit before cutting.
+Office,KB-3D,M3 × 4.6 OD × 4 insert,8,12,0.09,1.08,https://kb-3d.com/store/inserts-fasteners-adhesives/97-brass-heat-set-threaded-insert-for-plastic-m3x46x4mm-1656866391036.html,Eight bridge inserts plus four for practice. Verify bore and insertion method first.
+Office,Waveshare,"ST3215 • 22414, 12 V",1,1,21.99,21.99,https://www.waveshare.com/st3215-servo.htm?sku=22414,"One only. Select 22414. Confirm 19.2 mm disk, M2 threads at 14 mm PCD and center retainer. Use loose until verified."
+Office,Adafruit,169 • SG92R micro servo,1,1,5.95,5.95,https://www.adafruit.com/product/169,Request supplied horns. Yaw coupling unresolved.
+Office,Adafruit,5477 • ESP32-S3 Feather,1,1,17.5,17.5,https://www.adafruit.com/product/5477,4 MB flash and 2 MB PSRAM. Use without headers for fit.
+Office,Adafruit,4503 • LSM6DS3TR-C IMU,1,1,9.95,9.95,https://www.adafruit.com/product/4503,Rotate 25.3 × 17.8 board to 17.8 × 25.3 in the 23 × 26 envelope. Check plug and axis mapping.
+Office,Adafruit,5019 foam rectangles,4 pieces,2,0.75,1.5,https://www.adafruit.com/product/5019,"Two per pack. 1.6 mm each. Use on dummies only, keep liner on. Too thick for phone lands or 1 mm PCB gap."
+Stock,Micro Center,White PETG • 503741,1 kg,1,12.99,12.99,https://www.microcenter.com/product/503741/inland,"Main body and gauges. Check slicer estimate before buying more. Regular price budget, check local stock."
+Stock,Micro Center,Black PETG • 503745,1 kg,1,12.99,12.99,https://www.microcenter.com/product/503745/inland,"Mask. Borrow a short length if available. Regular price budget, check local stock."
+Stock,Micro Center,Transparent PETG • 503746,1 kg,1,14.99,14.99,https://www.microcenter.com/product/503746/inland,"Two ear diffusers. Regular price budget, check local stock."
+Stock,Micro Center,Black TPU • 610047,1 kg,1,24.99,24.99,https://www.microcenter.com/product/610047/inland,"Tires and plugs. Check flexible filament compatibility. Regular price budget, check local stock."
+Stock,Office stock,PLA-CF • beam and key,1 spool on hand,1,0,0,,Already owned. Use matched abrasion-resistant nozzle.
+Stock,KB-3D,5952 foam tape 10 mm × 3 m,1,1,10.99,10.99,https://kb-3d.com/store/inserts-fasteners-adhesives/341-3m-vhb-foam-tape-10mm-3-meter-roll-5952-1634423904035.html,Optional 1.1 mm roll. Use as a pad sample with liner. Permanent adhesive. Keep away from phone and cells.
+Stock,Office stock,"Thin tape, 1 mm insulating pads, soft edge shims, cord",1 kit,1,6,6,,"Allowance. Use scrap for the dummy. Front gap ~0.45 mm, rear ~1.05 mm. Measure first."
+Quote,Custom,25.2 ID × 28 OD × 0.45 mm thrust shim,1,1,10,10,https://www.northernindmfg.com/quick-turnaround-shim-manufacturer/,"Budget placeholder only. Request one, confirm dimensions, flatness and shipping. No matching stocked washer verified. Hold neck assembly until sourced."
+Later,Adafruit,1655 • 5050 RGB pixels,4,1,4.5,4.5,https://www.adafruit.com/product/1655,"10 loose 5 mm LEDs. Carrier, buffer and wiring still required."
+Later,Waveshare,Bus Servo Adapter A,1,1,4.99,4.99,https://www.waveshare.com/product/modules/bus-servo-adapter-a.htm,"Hold. Verify board, connectors and case against 19 × 39 × 27 dummy."
+Later,GetFPV,Tattu 650 mAh 3S XT30,1,1,17.99,17.99,https://www.getfpv.com/tattu-650mah-3s1p-75c-11-1v-lipo-battery-pack-with-xt30-plug.html,"Reference dimensions only. Pack and lead clearance, retention, charging and protection unapproved."
+Later,HRP,Hobbywing 30607000,1,1,13.99,13.99,https://www.hobbyrecreationproducts.com/collections/hobbywing-electric-accessories/products/hwi30607000-ubec-5a-v2-air-2-8s,Reference only. No confirmed fit or rail selection.
+Later,Pololu,2813 HP switch,1,1,8.95,8.95,https://www.pololu.com/product/2813,"Prior candidate, not a complete disconnect or battery protection system."
+Later,Unspecified,"Loom, connectors, fuse, cutoff, power conversion and protection",1,1,35,35,,Planning allowance only. No approved parts list. A compatible charger and shop tools are excluded.

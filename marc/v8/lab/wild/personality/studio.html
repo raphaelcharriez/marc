@@ -1,0 +1,129 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Marc · Personality studio</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#10191e;color:#f6f3eb;font:14px/1.45 system-ui,sans-serif;max-width:1530px;padding:0 3vw 25px;--accent:#ffbd69;--faint:#aabec2;--line:#304047}header,footer,nav,.row,.brand,.tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{padding:20px 0;border-bottom:1px solid var(--line);margin-bottom:22px}header .brand{margin-right:auto;font-size:21px;font-weight:700;letter-spacing:-.8px}small,label,.label{color:var(--faint);font-size:12px}small{font-weight:650;letter-spacing:.12em}label{display:block;margin-top:16px;margin-bottom:6px}h1{font-size:clamp(26px,3vw,42px);letter-spacing:-.05em;margin:0;line-height:1.2;overflow-wrap:anywhere}h2{margin:0;font-size:19px;letter-spacing:-.5px}button,input,select,textarea{color:inherit;font:inherit;background:#25333b;border:1px solid transparent;border-radius:10px;padding:9px 11px;max-width:100%;min-width:0}button,select{cursor:pointer}button:hover,select:hover{border-color:var(--faint)}button:disabled{opacity:.35;cursor:default}button[aria-pressed=true],.primary{color:#162027;background:var(--accent);font-weight:650}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid #8ae1d9}main{display:grid;grid-template-columns:minmax(204px, .88fr) minmax(390px,2.15fr) minmax(280px,1.1fr);gap:18px}section,aside{background:#19252c;border-radius:18px;padding:17px}#library{display:flex;flex-direction:column;gap:9px}#library input,#library select,#edit input[type=text],textarea{width:100%}textarea{resize:vertical}#list{overflow-y:auto;height:440px;flex:auto;scrollbar-width:thin;scrollbar-color:#45606c transparent}#list button{width:100%;display:flex;text-align:left;align-items:center;gap:9px;background:transparent;padding:10px 6px;border-bottom:1px solid var(--line);border-radius:8px}#list button.current{background:#31434a;border-color:#78c5b3}#list strong{font-weight:550;overflow-wrap:anywhere}#list div{flex:1}i{width:10px;height:10px;border-radius:100%;display:inline-block;flex-shrink:0}progress{width:100%;accent-color:#7bd6c2;height:6px}article{align-self:start;min-width:0}nav{margin:12px 0}.row>*:last-child,nav>*:last-child{margin-left:auto}.hero{overflow:hidden;border-radius:18px;background:#1c2c33}.stage{position:relative}#robot{width:100%;display:block;cursor:grab;touch-action:pan-y}#face{width:114px;border-radius:16px;display:block;position:absolute;right:12px;bottom:12px;box-shadow:0 2px 8px #18202b40;pointer-events:none}footer{padding:11px}#time{flex:1;accent-color:var(--accent);min-width:60px;padding:0}output{font-variant-numeric:tabular-nums}.tools{margin:12px 0}.tools>*{font-size:13px;flex:1;padding:8px 4px}#moods,#ratings{display:grid;grid-template-columns:1fr 1fr;gap:6px}#moods button{display:flex;align-items:center;gap:7px;font-size:13px;padding:9px}#moods button.active{border-color:var(--hue);background:#34444a}#ratings{grid-template-columns:repeat(3,1fr)}#ratings button{padding:9px 2px;font-size:12px}#ratings b{font-size:21px;display:block}#edit{align-self:start}#ear{padding:3px;height:34px;width:62px}.ears{display:flex;gap:6px;align-items:center}.ears span{flex:1}#saved{color:#8bdbc6;font-size:12px}details{color:var(--faint);margin-top:14px}summary{cursor:pointer}pre{white-space:pre-wrap}#msg{color:#ffcd87}#stats{display:flex;gap:6px;justify-content:space-around;text-align:center;color:var(--faint);font-size:12px;padding:8px 0}#stats strong{display:block;font-size:18px;color:#f7efe2;font-weight:500}.logo{background:#080e12;padding:7px 11px;border-radius:12px;border:2px solid #f9e6c7;display:inline-flex;gap:5px}.logo:before,.logo:after{content:'';width:6px;height:14px;background:#ffb541;border-radius:9px;box-shadow:0 0 8px #f8952580}#count{font-size:12px}.mint{color:#80d7c4}
+@media(max-width:1050px){main{grid-template-columns:1fr 305px}#library{grid-row:2;grid-column:1/-1}#list{height:220px}#edit{grid-column:2;grid-row:1}}@media(max-width:700px){body{padding:0 12px 24px}main{display:flex;flex-direction:column}main>*{width:100%}#library{order:3}header{margin-bottom:12px;padding:12px 0}header .brand{width:100%}#face{width:76px}#moods{grid-template-columns:repeat(3,1fr)}#moods button{padding:8px 4px;font-size:12px}.tools>*{font-size:12px}button,select{padding:7px}aside{padding:14px}}
+</style>
+<header><div class=brand><span class=logo></span> Marc <span style="font-weight:350">Personality studio</span></div><span id=saved role=status></span><button id=import>Import</button><input hidden type=file id=file accept=".json"><button id=export>Export library ↓</button></header>
+<main>
+<section id=library><div class=row><h2>Discoveries</h2><span id=count></span></div><progress max=198 value=0></progress>
+<input id=find type=search placeholder="Search name or #ID" aria-label="Search"><select id=filter aria-label="Rating filter"><option>All ratings</option><option>Unrated</option><option>Love</option><option>Funny</option><option>Pass</option></select>
+<select id=origin aria-label="Movement source"><option>All moves</option><option>Generated</option><option>Originals</option></select><select id=emotion aria-label="Assigned emotion filter"><option>All emotions</option><option>Unassigned</option></select><div class=row><span id=matches class=label></span><button id=clear>Clear filters</button></div><div id=list></div></section>
+<article><small class=mint id=badge></small><nav><h1></h1><span id=tag></span></nav>
+<div class=mint id=lineage></div><div class=hero><div class=stage><canvas id=robot></canvas><canvas id=face width=570 height=240 aria-label="Live front view of Marc’s eyes"></canvas></div>
+<footer><button id=play class=primary>Pause</button><input type=range min=0 max=149 value=0 id=time aria-label="Scrub"><output>0.00 s</output><select id=speed aria-label="Speed"><option value=1>1×</option><option value=.5>½×</option><option value=.25>¼×</option></select></footer></div>
+<div class=tools><select id=cam aria-label="Camera"><option>Studio</option><option>Front</option><option>Side</option><option>Top</option></select><select id=surface aria-label="Friction"><option>Wood</option><option>Mat</option></select><button id=prev>← Prev</button><button id=shuffle>Shuffle</button><button id=next>Next →</button></div>
+<section id=learning style="padding:14px;margin-bottom:12px"><div class=row><h2>Learn from my ratings</h2><small class=mint id=summary></small></div>
+<div class=tools><select id=scope aria-label="Parents"><option>My favorites</option><option>This move</option></select><select id=spread aria-label="Variation"><option value=".55">Subtle</option><option selected value="1">Balanced</option><option value="1.65">Adventurous</option></select><button class=primary id=train>Generate moves</button></div>
+<div class=label id=tip></div><div role=status class=mint id=info></div></section><div id=stats></div><p id=msg role=status></p>
+</article>
+<aside id=edit><div class=row><h2>Your take</h2><span id=assigned class=label></span></div>
+<label>Rate the movement · tap again to clear</label>
+<div id=ratings><button><b>❤️</b>Love</button><button><b>😂</b>Funny</button><button><b>👎</b>Pass</button></div>
+<label>Assign an emotion</label><div id=moods></div>
+<label>Ear lights</label><div class=ears><input type=color id=ear aria-label="Custom ear color"><span id=hex></span><button id=reset>Default</button></div>
+<label for=name>Movement name</label><input type=text id=name maxlength=55>
+<label for=note>Notes for future training</label><textarea rows=2 maxlength=450 id=note placeholder="Love the little head shake…"></textarea>
+<button class=primary id=fresh style="width:100%;margin-top:12px">Next unrated →</button></aside></main>
+<details><summary>About this library · controls and saved data</summary><p>198 single-rocker clips, each three seconds long. Rotate with a drag. Space pauses, ← and → browse, 1 / 2 / 3 rate. The first six have suggested expressions until you assign one. The others start neutral. Changing an emotion resets the ears to its palette. Your choices apply to both surfaces. Clearing an assignment restores the preview.</p><p>Ratings and edits save in this browser for this file. Export JSON before moving it, switching browsers or clearing data. Import merges reviewed entries by discovery ID after confirmation. Each batch fits a similarity model to your current votes. Love = 1, Funny = 0.55, Pass = −1. Loved policies supply parents, or Funny if no Love exists. The generator varies wheel, neck and pitch controls and tests 72 candidates in MuJoCo. Up to three distinct matches passing both simulated surfaces join the library. Re-rate these to evolve another generation. Names, notes and emotions do not affect physics. Generated clips preview their first parent’s emotion. Export includes generated motions, controls and votes. Ear colors and eyes are animated previews. Friction coefficients are 0.25 and 0.50. No hardware commands.</p><pre>LICENSE_TEXT</pre></details><details><summary>MuJoCo 4.2.0 · JS loader adapted for a local worker · licenses</summary><pre>MJ_LICENSE</pre></details>
+<script type=module>
+import * as T from 'data:text/javascript;base64,LIBRARY';
+const {BoxGeometry,Vector3}=T;
+GEOMETRY
+const clips=TRAJECTORIES;
+const $=s=>document.querySelector(s),cards=[],ears=[],names=['The crab walk','Popcorn','Hard no','Boomerang','Double take','The getaway'],suggest=['Suspicious','Happy','Annoyed','Playful','Curious','Scared']
+let task=1,surf=0,playing=true,frame=0,angle=.58,high=.22,midX=0,midY=0;
+const palette={Happy:'#ffbc32',Playful:'#ff69ac',Curious:'#39dec6',Annoyed:'#ff4136',Suspicious:'#bc88ff',Scared:'#60a8ff',Sleepy:'#7884ff',Love:'#ff527d',Surprised:'#ff9445',Neutral:'#ffb546'},ratings=['Love','Funny','Pass'],icons=['❤️','😂','👎'],key='marc.v81a.library.1'
+const original=clips.length,genKey=key+'.offspring'
+try{clips.push(...JSON.parse(localStorage.getItem(genKey)||'[]'))}catch{}
+let genSaved=true,db={},current=[],localSaved=true
+try{db=JSON.parse(localStorage.getItem(key)||'{}')}catch{localSaved=false}
+const id=()=>clips[task].id,entry=(i=task)=>db[clips[i].id]||{},title=i=>entry(i).name||names[i]||(clips[i].parents?'Variation '+(i-original+1):'')||'Discovery #'+clips[i].id,mood=()=>entry().emotion||suggest[task]||clips[task].preview||'Neutral'
+const displayCanvas=$('#face'),pen=displayCanvas.getContext('2d'),tex=new T.CanvasTexture(displayCanvas);tex.colorSpace=T.SRGBColorSpace;tex.generateMipmaps=false;tex.minFilter=T.LinearFilter
+function expression(r){
+ const m=mood(),color=entry().ear||palette[m],t=frame/150,a=2*Math.PI*t,bounce=Math.sin(a*4),blink=Math.min(1,Math.abs(t-.795)*31),gaze= -r[7]*47+Math.sin(a)*5
+ pen.setTransform(5,0,0,5,0,0);pen.fillStyle='#080909';pen.fillRect(0,0,114,48)
+ for(let s of [-1,1]){
+ let w=8.5,h=15,y=0,rot=0
+ if(m=='Curious'){h+=s*3*Math.cos(a);y=-3*s;w+=s*1.6}
+ if(m=='Suspicious'){h=6+s*2;y=-s*2;rot=-s*.16}
+ if(m=='Annoyed'){h=7;w=11;rot=-s*.43;y=1}
+ if(m=='Sleepy'){h=3+2*(1+Math.cos(a));y=4}
+ if(m=='Scared'){h=17;w=6}
+ if(m=='Surprised'){w=12;h=16+2*Math.sin(2*a)}
+ if(m=='Playful'&&s==1)h*=Math.min(1,.05+Math.abs(t-.38)*10)
+ pen.save();pen.translate(57+s*18+gaze+(m=='Scared'?2*Math.sin(15*a):0),24+y+(m=='Happy'?bounce*2:0));pen.rotate(rot);pen.scale(1,.06+.94*blink)
+ pen.fillStyle=pen.strokeStyle='#ffb32e';pen.shadowBlur=22;pen.shadowColor='#ff9000';pen.lineCap='round';pen.lineWidth=7;pen.beginPath()
+ if(m=='Happy'){pen.moveTo(-10,4);pen.quadraticCurveTo(0,-15-bounce*4,10,4);pen.stroke()}
+ else if(m=='Love'){pen.scale(1+.09*Math.sin(a*3),1+.09*Math.sin(a*3));pen.fillStyle='#ff6783';pen.moveTo(0,12);pen.bezierCurveTo(-24,-5,-7,-18,0,-7);pen.bezierCurveTo(7,-18,24,-5,0,12);pen.fill()}
+ else{pen.roundRect(-w,-h,2*w,2*h,Math.min(w,h));pen.fill();if(h>8){pen.fillStyle='#fff5cb';pen.beginPath();pen.ellipse(-w*.31,-h*.49,2,3,0,0,7);pen.fill()}}
+ pen.restore()}
+ tex.needsUpdate=true
+ ears.forEach((ear,i)=>{let e=ear.material;e.color.set(color).multiplyScalar(.38);e.emissive.set(color);e.emissiveIntensity=.62+.24*Math.sin(a*({Sleepy:1,Scared:7,Happy:4,Annoyed:3}[m]||2)+(m=='Playful'?i*Math.PI:0))})
+}
+GRAPHICS
+function status(){$('#saved').textContent=localSaved&&genSaved?'Saved locally':'Session only · export to keep'}
+function save(){try{localStorage.setItem(key,JSON.stringify(db));localSaved=true}catch{localSaved=false}status()}
+function patch(p){let v={...entry(),...p};for(let k in v)if(!v[k])delete v[k];if(Object.keys(v).length)db[id()]=v;else delete db[id()];save();refresh(false)}
+function list(reveal){
+ let box=$('#list'),top=box.scrollTop,query=$('#find').value.trim().toLowerCase(),rf=$('#filter').selectedIndex,ef=$('#emotion').selectedIndex
+ current=[];box.replaceChildren()
+ clips.forEach((v,i)=>{
+ if($('#origin').selectedIndex==1&&!v.parents||$('#origin').selectedIndex==2&&v.parents)return;let a=entry(i),r=ratings.indexOf(a.rating)
+ if(!((title(i)+' #'+v.id).toLowerCase().includes(query))||rf&&r+2!=rf||ef&&($('#emotion').value!=(a.emotion||'Unassigned')))return
+ current.push(i);let b=document.createElement('button');b.className=i==task?'current':''
+ let dot=document.createElement('i');dot.style.background=a.ear||palette[a.emotion]||'#52666e'
+ let div=document.createElement('div'),titleEl=document.createElement('strong'),sub=document.createElement('div');titleEl.textContent=title(i);sub.textContent='#'+v.id+' · '+(a.emotion||'Unassigned');sub.className='label';div.append(titleEl,sub);b.append(dot,div,icons[r]||'');b.onclick=()=>go(i);box.append(b)
+ })
+ let n=clips.filter((_,i)=>entry(i).rating).length;$('#count').textContent=n+' / '+clips.length+' rated';$('progress').max=clips.length;$('progress').value=n;$('#fresh').disabled=n==clips.length;$('#matches').textContent=current.length+' shown'
+ if(!current.length)box.textContent='No matches. Try clearing filters.'
+ for(let sel of ['#next','#prev','#shuffle'])$(sel).disabled=!current.length
+ box.scrollTop=top;let active=$('.current');if(reveal&&active){let y=active.getBoundingClientRect().top-box.getBoundingClientRect().top;if(y<0||y+active.offsetHeight>box.clientHeight)box.scrollTop+=y-box.clientHeight*.4}
+}
+function refresh(reveal=true){
+ let v=entry(),m=mood(),a=clips[task].stats[surf],c=v.ear||palette[m]
+ $('#badge').textContent='V8.1A   /   SINGLE ROCKER   •   #'+id();$('h1').textContent=title(task);$('#tag').textContent=(v.emotion?'Assigned':(suggest[task]||clips[task].preview)?'Suggested':'Preview')+' · '+m;$('#tag').style.color=c
+ $('#assigned').textContent=v.emotion?'Tap again to clear':'Unassigned'
+ $('#ear').value=c;$('#hex').textContent=c.toUpperCase();$('#reset').disabled=!v.ear
+ for(let [i,btn] of [...$('#ratings').children].entries())btn.setAttribute('aria-pressed',v.rating==ratings[i])
+ for(let btn of $('#moods').children){btn.classList.toggle('active',v.emotion==btn.textContent);btn.setAttribute('aria-pressed',v.emotion==btn.textContent)}
+ $('#stats').replaceChildren()
+ for(let [k,x] of Object.entries({'Pivot travel':Math.round(a[0]*1000)+' mm','Turn span':(a[5]*57.296).toFixed(1)+'°','Pitch span':(a[6]*57.296).toFixed(1)+'°','Neck span':(a[7]*57.296).toFixed(1)+'°'})){let d=document.createElement('div');d.innerHTML='<strong>'+x+'</strong>'+k;$('#stats').append(d)}
+ list(reveal);brief();draw()
+}
+function go(i){task=i;frame=0;$('#msg').textContent='';let f=clips[i].frames[surf],x=f.map(r=>r[0]/10),y=f.map(r=>r[1]/10)
+ midX=(Math.min(...x)+Math.max(...x))/2;midY=(Math.min(...y)+Math.max(...y))/2
+ $('#name').value=entry().name||'';$('#name').placeholder=names[i]||title(i);$('#note').value=entry().note||'';refresh()}
+function step(dir,ids=current){if(!ids.length)return;let a=ids.filter(i=>dir>0?i>task:i<task);go(dir>0?(a[0]??ids[0]):(a.at(-1)??ids.at(-1)))}
+function rate(i){patch({rating:entry().rating===ratings[i]?null:ratings[i]})}
+for(let [i,b] of [...$('#ratings').children].entries())b.onclick=()=>rate(i)
+for(let [m,c] of Object.entries(palette)){let b=document.createElement('button');b.innerHTML='<i style="background:'+c+'"></i>'+m;b.style.setProperty('--hue',c);b.onclick=()=>patch({emotion:entry().emotion===m?null:m,ear:null});$('#moods').append(b);$('#emotion').add(new Option(m,m))}
+$('#ear').oninput=e=>patch({ear:e.target.value});$('#reset').onclick=()=>patch({ear:null});$('#note').oninput=e=>patch({note:e.target.value});$('#name').oninput=e=>patch({name:e.target.value.trim()})
+for(let s of ['#find','#filter','#emotion','#origin'])$(s).oninput=()=>list(false)
+function clearFilters(){$('#find').value='';$('#origin').selectedIndex=$('#filter').selectedIndex=$('#emotion').selectedIndex=0;list(true)}
+$('#clear').onclick=clearFilters;$('#fresh').onclick=()=>{clearFilters();$('#filter').selectedIndex=1;list(false);step(1)}
+$('#next').onclick=()=>step(1);$('#prev').onclick=()=>step(-1);$('#shuffle').onclick=()=>{let a=current.filter(i=>i!=task);if(a.length)go(a[Math.floor(Math.random()*a.length)])}
+$('#surface').onchange=e=>{surf=e.target.selectedIndex;go(task)};$('#cam').onchange=e=>{let i=e.target.selectedIndex;angle=[.58,0,1.571,1.571][i];high=[.22,.03,.02,1.569][i];draw()}
+function toggle(){playing=!playing;$('#play').textContent=playing?'Pause':'Play'}$('#play').onclick=toggle;$('#time').oninput=e=>{if(playing)toggle();frame=+e.target.value;draw()}
+document.onkeydown=e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.repeat||e.target.matches('input,textarea,select'))return;if(['1','2','3'].includes(e.key))rate(+e.key-1);if(e.key=='ArrowRight')step(1);if(e.key=='ArrowLeft')step(-1);if(e.code=='Space'&&!e.target.matches('button')){e.preventDefault();toggle()}}
+$('#export').onclick=()=>{let rows=clips.map((c,i)=>({id:c.id,...entry(i),previewName:title(i),wood:c.stats[0],mat:c.stats[1]}))
+let json={schema:key,generated:clips.slice(original),fields:'path_m yaw_travel_rad pitch_travel_rad neck_travel_rad end_m yaw_span_rad pitch_span_rad neck_span_rad radius_m lift_proxy_m torque_Nm motor_rms_A x_span_m y_span_m end_yaw_rad pass'.split(' '),rows}
+let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(json,null,2)],{type:'application/json'}));a.download='Marc-V81A-ratings.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+$('#import').onclick=()=>$('#file').click()
+$('#file').onchange=async e=>{let file=e.target.files[0];if(!file)return;try{
+ let j=JSON.parse(await file.text());if(j.schema!=key||!Array.isArray(j.rows))throw Error()
+ let changes={},extras=j.generated||[]
+ if(!Array.isArray(extras)||!extras.every(valid)||new Set(extras.map(c=>c.id)).size!==extras.length)throw Error()
+ let added=extras.filter(c=>!clips.some(v=>v.id===c.id))
+ for(const c of extras){let old=clips.find(v=>v.id===c.id);if(old&&JSON.stringify(old.p)!==JSON.stringify(c.p))throw Error()}
+ for(let r of j.rows){
+ if(!clips.concat(added).some(c=>c.id===r.id))throw Error()
+ let v={};for(let k of ['rating','emotion','name','note','ear'])if(r[k]!=null){let x=r[k];if(typeof x!='string'||!x||x.length>(k=='note'?450:55)||k=='rating'&&!ratings.includes(x)||k=='emotion'&&!Object.hasOwn(palette,x)||k=='ear'&&!/^#[a-fA-F0-9]{6}$/.test(x))throw Error();v[k]=x}
+ if(Object.keys(v).length)changes[r.id]={...db[r.id],...v}
+ }
+ let n=Object.keys(changes).length;if(!n&&!added.length){$('#msg').textContent='No saved edits in this export.';return}
+ if(confirm('Add '+added.length+' generated moves and merge '+n+' edited discoveries? Imported fields replace matching local entries.')){clips.push(...added);db={...db,...changes};save();keep();clearFilters();go(task);$('#msg').textContent='Imported '+n+' discoveries.'}
+}catch{$('#msg').textContent='Could not import. Choose a Marc V8.1A ratings JSON.'}finally{e.target.value=''}}
+LEARN_JS
+let last=performance.now();function tick(now){if(playing){frame=(frame+Math.max(0,now-last)*.05*Number($('#speed').value))%150;draw()}last=now;requestAnimationFrame(tick)}
+status();go(task);requestAnimationFrame(tick)
+</script></html>

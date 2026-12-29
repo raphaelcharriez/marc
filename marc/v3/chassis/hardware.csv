@@ -1,0 +1,11 @@
+Part,Robot_quantity,Interface,Check_before_purchase
+6804-2RS,2,20 ID 32 OD 7 wide,Confirm abutment diameters seal clearance and starting drag
+Horn stack screws,8,14 mm circle through 11.90 mm grip nominal,Measure actual thread and safe engagement in supplied metal horn
+ST3215 case screws,4,Rear pair of case M2 holes 2.4 mm web,Check hole depth and driver access before fitting keeper
+Keeper screws,10,M2 flush heads 1.7 pilot 1.35 plate,Test head depth and thread form on scrap
+Deck and rail screws,12,M3 countersunk nominal 8 mm overall with 2.5 pilots,Measure real depth and thread form on printed parts
+Hatch screws,4,M2.5 flush heads through 5.5 mm stack,Rear nut must clear tray and insulated leads
+Hatch lock nuts,4,M2.5,Check tool clearance or use retained nuts
+Board ties,6,Nonconductive 2.5 mm wide,Two per board with thin insulating pads
+Battery mock-up straps,2,Up to 8 mm wide and under 1 mm thick,No metal buckle above cassette
+Wheel assemblies,2,V3.2 omit 09 and original servo screws,See module hardware list for remaining hardware

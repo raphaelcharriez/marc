@@ -1,0 +1,46 @@
+# Marc V3.4 · Galaxy S23 head and neck
+
+![Marc assembled](Marc.png)
+
+This is an **unpowered fit prototype** for the V3.3 frame and V3.2 wheel assemblies. The ivory cowl replaces the exposed top of the chassis. The side openings allow the smooth wheel bars to swing. The head comes off with four screws. The rear cover and the front phone cartridge can be serviced separately.
+
+[Exploded view](Service.png) · [Rear](Rear.png) · [Neck detail](Neck.png) · [Hardware](hardware.csv) · [Print counts](print-list.csv)
+
+## Print sequence for the H3C
+
+The five generic 3MF plates contain positioned geometry only. Select the installed nozzle, material profile and machine in Bambu Studio. STLs are individual alternatives. No files have been sliced or physically printed. Start with a 0.4 mm nozzle and 0.16 mm layers if installed. Use the final intended material on the fit piece. Verify first-layer expansion, thin walls and bridges in preview. Try light ivory PETG for visible parts and diffusing natural filament for the ears.
+
+| Plate | What to check |
+|---|---|
+| [A · Journal](print/A-Journal.3mf) | With the notch left, test the supplied 28 mm spindle in 28.25 / 28.40 / 28.55 mm holes. The middle is the collar design. It should turn by hand without sticking or rocking. Do not scale the whole assembly. |
+| [B · Cartridge](print/B-Cartridge.3mf) | Bezel, two phone bridges and rear cap. Test a 146.3 × 70.9 × 7.6 mm dummy before the phone. Check inside overhangs, inset bosses and acoustic slots. |
+| [C · Frame](print/C-Frame.3mf) | Structural ring, two LED shoes, rotary collar and spindle keeper. Check internal lugs, ear apertures, servo cradle and horizontal pilots. Use local supports as required. |
+| [D · Cowl](print/D-Cowl.3mf) | Print top down. The spindle is separate so the large flat top lies on the plate. Check the rear vents, side cutouts and screw seats. |
+| [E · Ears](print/E-Ears.3mf) | Two hollow opal diffusers with flanges. Print flange down and inspect the tip closure. The nominal radial wall is 1.35 mm. Use the same part twice with the second rotated 180°. |
+
+## Assembly
+
+1. **Lower body.** Follow the adjacent chassis and module instructions, omitting the superseded wheel template. Leave motors isolated, pack removed and bars mechanically supported. Try the cowl on the upper deck with the rounded nose forward. Its six holes reuse the frame screw locations. Check the longer fasteners by measuring engagement, and ensure the countersinks do not crush the lid. The cowl underside is relieved for tie routing. Route mock leads through the rear paired feed-throughs before closing.
+2. **Neck.** With the cowl off, fasten 29 from below using two flush screws. Reinstall the cowl. Place the low-friction washer over the post, then slide 27 over it. Recess up. Install 28 on the fixed post through the recess. The 33.7 mm keeper flange captures the collar with about 0.35 mm nominal axial play. It is a plain bearing. Check free rotation, pull-off resistance, backlash and wear before adding any weight.
+3. **Dock.** Provisionally align insulated spring contacts in the two collar bores with pads under 22. The spring bodies and pads in the model are placeholders, not selected connector parts. The ring turns with the head. A short internal power loop still runs from the body to the ring. Data remains wireless. Use a keyed insulated mount, head-presence switching, fault protection and strain relief before any live test. Never hot-swap. Start with the phone running on its own battery. No charging through the neck.
+4. **Frame.** Secure 22 from inside with the four collar screws before mounting the phone. Position the inverted SG92R in the cradle with its output over the axis. The stationary fork accepts a removable tongue on the actual servo horn. As the horn reacts against the fork, the body of the servo turns the head. A loose tongue would compromise steering of the head. Confirm horn type, flange dimensions, shaft location and positive servo retention on hardware. The model shows an envelope, not a printable spline. Keep within ±25° for manual checks. There are no certified hard stops or continuous rotation.
+5. **Ears.** Put two pixels on each shoe and mount it under the roof, emitters facing up. Put a diffuser on top and align two holes through all three layers. Route LED leads toward the rear with disconnects and service slack. The C3 board straps onto the inside pads of the removable back. Keep the antenna free. Use the V1 ear wiring concept only after verifying the chosen board and pixels. The four modeled packages omit the flexible PCB, solder and leads.
+6. **Phone.** Place 20 face down on a soft surface. Lay an uncased dummy face down with the camera end on the viewer's left when assembled. Check all four corners, buttons, ports, camera protrusions and earpiece alignment. The 147.2 × 71.8 mm stop spacing leaves 0.45 mm per side using the nominal handset. Two padded bridges screw down behind the phone clear of the camera proxy. Their job is retention without clamping the glass. Do not use the real phone until the dummy is positively retained without hard pressure. Four rear-access screws through the midframe attach this cartridge. Support it from the front before releasing.
+7. **Close.** Connect the ear and power harness with the supply disconnected. Use the four rear counterbores to close the cap. To service the phone, open and unplug the back first, remove the four inner bezel screws and withdraw the front module. To remove the complete head, support it and access the floor screws with the front and rear panels off. Disconnect the power first. The outer frame can lift off the collar. This is a screw-retained dock.
+8. **Before power.** Check for trapped leads, free movement, airflow and sound using the phone outside the enclosure first. Verify the selfie camera through the aperture, record sound and compare speaker output with the cover closed. The short-end slots are acoustic openings. They do not establish USB plug clearance. Remove the phone to charge it for now. The rear slots provide an airflow path, but temperature rise, actual sound, antenna performance, light diffusion and all electrical behavior remain untested.
+
+## Digital checks
+
+- No modeled solid intersection above 0.001 mm³ in the nominal assembled pose. Three CSVs list detected issues only. Header-only means none found within the tested set.
+- [Sweep](sweep.csv) uses the V3.3 geometry. Arms were sampled every degree from −7° through +32° against the cowl. Neck rotation was sampled from −25° to +25°. The near-floor head components were compared with both rear tyres, trims and bar covers over 2,040 arm/yaw pairs. The journal and body were checked against the rotating head. No manufacturing tolerances, wires or screw heads were added to these envelopes.
+- [Removal](removal.csv) checks straight-line paths at neutral orientation in 1 mm steps after fasteners and cables are released. Includes 45 mm forward cartridge travel, 50 mm rear cap travel, 42 mm head lift and 80 mm cassette drop against the cowl. It does not check hand or screwdriver access.
+- The cowl's minimum sampled height over the old V3.1 trajectory is 11.56 mm. The V3.3 battery tray remains lower at 4.41 mm in that replay. This is not a fresh full-robot dynamic validation.
+- [Mass study](head-mass.csv) moves the phone and head electronics to the new nominal positions in the V3.1 simulation. It varies one shell/neck mass proxy without retuning the controller. At 220 g the original pitch test passed. At 240 and 260 g the hold errors were 3.36° and 3.87°, above the nominal 3° tolerance. Neither recorded a belly strike. These are individual examples, not a hardware weight limit. The simplified lower body, inertias and contact model are unchanged.
+- Weigh 20–25, 27–29, pads, ties, contacts and fasteners together, excluding the S23, electronics, fixed body cover and servo. Record those excluded masses separately. Compare actual front and rear scale readings to the V3.1 setup. Rebuild the mass model and retune before attempting balance. The phone alone is 168 g. The volume column in the print list is solid geometry, not sliced mass.
+- The $400 robot target excludes the S23 and H3C. No new motor or rolling bearing has been added. The adjacent V3.3 budget was $398.71 including allowances. The washer, custom horn adapter, fasteners, spring contacts and additional filament have not been individually quoted. Do not assume the $1.29 margin covers overruns.
+
+## References and rebuild
+
+[Samsung Galaxy S23 dimensions](https://image-us.samsung.com/SamsungUS/samsungbusiness/mobile/phones/galaxy-s/galaxy-s23/hhp-s23-spec-vzw_apr23.pdf#page=3) · [Adafruit SG92R](https://www.adafruit.com/product/169) · [QT Py ESP32-C3](https://www.adafruit.com/product/5405). Verify all accessory dimensions against the delivered revision. The nominal camera, vent and horn positions need physical confirmation.
+
+Keep the archive layout. Inside head, run check.py then plates.py with Python 3.10, manifold3d 4.0.0 and NumPy 2.2.6. Run sensitivity.py using NumPy and MuJoCo 4.2.0. Run Blender 5.2 in background with -P view.py. Frames 1–4 show assembled, exploded, rear and neck views. The screen eyes are visual artwork. Scripts overwrite generated files. Never slice hardware proxies from the scene folder.

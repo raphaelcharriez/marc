@@ -1,0 +1,5 @@
+Scenario,Minutes,Questions,Brightness,Start battery %,End battery %,Start temperature C,End temperature C,Core requests,Fallbacks,Notes
+Idle with Core enabled,30,0,,,,,,,,
+Touch only with Core enabled,30,0,,,,,,,,One touch per minute
+Scripted conversation,30,15,,,,,,,,One typed prompt every two minutes
+Mac conversation over Wi-Fi,30,15,,,,,,,,Same prompts and timing

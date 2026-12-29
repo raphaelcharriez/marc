@@ -1,0 +1,18 @@
+Dummy,Part,Intersection mm3,Gap mm capped at 5
+Cell,17_cassette,0.0,0.0
+Cell,15_rails,0.0,4.134
+UBEC,S3,0.0,1.55
+UBEC,Cell,0.0,1.55
+UART,ST3215_R,0.0,2.5
+UART,servo_tail_R,0.0,3.409
+UART,15_rails,0.0,2.5
+UART,servo_tail_L,0.0,3.409
+UART,14_deck,0.0,3.0
+UART,ST3215_L,0.0,2.5
+UART,cowl,0.0,4.9
+Protection,16_post1,0.0,3.5
+Protection,17_cassette,0.0,3.5
+Protection,encoder_envelope_R,0.0,4.5
+Fuses,16_post-1,0.0,3.5
+Fuses,encoder_envelope_L,0.0,4.5
+Fuses,17_cassette,0.0,3.5

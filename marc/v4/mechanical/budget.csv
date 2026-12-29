@@ -1,0 +1,35 @@
+Phase,Part,Qty,Unit USD,Basis,Source,Line USD
+Fixture,Pololu 5142 210 to 1 MP 6V rear connector,2,29.95,listed,https://www.pololu.com/product/5142/specs,59.90
+Fixture,Pololu 2130 DRV8833,1,10.95,listed,https://www.pololu.com/product/2130,10.95
+Fixture,Adafruit 5477 Feather ESP32-S3,1,17.50,"Listed price, unavailable at check",https://www.adafruit.com/product/5477,17.50
+Fixture,Adafruit 4503 LSM6DS3TR-C,1,9.95,Catalog reference,https://www.adafruit.com/product/4503,9.95
+Fixture,Adafruit 169 SG92R,1,5.95,listed,https://www.adafruit.com/product/169,5.95
+Fixture,6804-2RS 20 x 32 x 7,2,3.50,2-9 tier,https://jsbgreatbearings.com/product/6804-2rs-c3-emq-premium-rubber-seal-ball-bearing-abec-3-20x32x7-6804-2rs-6804rs/,7.00
+Fixture,"624ZZ pack of ten, six used",1,9.99,Marketplace listing,https://www.ebay.com/itm/162442914585,9.99
+Fixture,RGB pixels and buffer,1,8,Allowance,,8.00
+Fixture,Rigid and flexible material consumed,1,18,Allowance,,18.00
+Fixture,"Rear shoulder axles, front pins and spacers",1,12,Allowance,,12.00
+Fixture,Inserts and module fasteners,1,10,Allowance,,10.00
+Fixture,Harness connectors and leads,1,10,Allowance,,10.00
+Fixture,Pivot deck rail and hatch fasteners,1,6,Allowance,,6.00
+Fixture,Straps and pads,1,2,Allowance,,2.00
+Fixture,Tax shipping and iteration,1,55,Allowance,,55.00
+Fixture,Pololu 4763 30 cm SH motor leads,2,3,Catalog reference,https://www.pololu.com/product/4763,6.00
+Fixture,Hobbywing UBEC Air V2 5A set to 5V,1,13.99,Catalog reference,https://www.helidirect.com/collections/hobbywing/products/hobbywing-5-0-7-4v-5a-15a-ubec-air-v2-2-8s,13.99
+Fixture,"DC disconnect, input and branch fusing",1,16,Allowance,,16.00
+Fixture,"Capacitors, resistors and buffer carrier",1,5,Allowance,,5.00
+Fixture,"Head screws, washer and straps",1,8,Allowance,,8.00
+Fixture,Waveshare 22414 ST3215 12V,2,21.99,"V3 price reference, reconfirm SKU 22414",https://www.waveshare.com/st3215-servo.htm?sku=22414,43.98
+Mobile,2S standard LiPo within gauge incl wrap,1,14.99,Allowance,,14.99
+Mobile,Compatible 2S balance charger and supply,1,25.00,Allowance,,25.00
+Fixture,Waveshare 25514 UART adapter,1,8,Allowance,https://docs.waveshare.com/Bus_Servo_Adapter_A,8.00
+Mobile,"Cell protection, manual reset and transient control",1,30,Allowance,,30.00
+Fixture,Pololu 1079 pair,1,9.95,Reference,https://www.pololu.com/product/1079,9.95
+Fixture,6805-2RS,1,5.9,Reference,https://jsbgreatbearings.com/product/6805-2rs-c3-emq-premium-rubber-seal-ball-bearing-abec-3-25x37x7-6805-2rs-6805rs/,5.9
+Fixture,Flexible four-way keyed harness,1,4,Allowance,,4
+Fixture,Hub screws nuts and shims,1,5,Allowance,,5
+Fixture,Extra 5V supply provision for separated drive,1,13.99,Allowance,,13.99
+Fixture,Extra trial prints and longer bars,1,4,Allowance,,4
+Fixture,,,,,,386.05
+Mobile addition,,,,,,69.99
+Total,,,,,,456.04

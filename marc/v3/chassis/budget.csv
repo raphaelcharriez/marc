@@ -1,0 +1,23 @@
+Stage,Part,Qty,Each_USD,Evidence,Link,Line_USD
+Drive,Pololu 5142 210 to 1 MP 6V rear connector,2,29.95,listed,https://www.pololu.com/product/5142/specs,59.90
+Drive,Pololu 2130 DRV8833,1,10.95,listed,https://www.pololu.com/product/2130,10.95
+Body,Adafruit 5477 Feather ESP32-S3,1,17.50,"Listed price, unavailable at check",https://www.adafruit.com/product/5477,17.50
+Body,Adafruit 4754 BNO085 SPI,1,29.50,listed,https://www.adafruit.com/product/4754,29.50
+Head,Adafruit 5405 QT Py ESP32-C3,1,9.95,"Listed price, unavailable at check",https://www.adafruit.com/product/5405,9.95
+Head,Adafruit 169 SG92R,1,5.95,listed,https://www.adafruit.com/product/169,5.95
+Lift,Waveshare 22414 ST3215 12V,2,21.99,"V3 price reference, reconfirm SKU 22414",https://www.waveshare.com/st3215-servo.htm?sku=22414,43.98
+Power,Tattu 850mAh 3S XT60,1,14.99,"Regular price reference, no protection hardware included",https://www.genstattu.com/tattu-850mah-11-1v-75c-3s1p-lipo-battery-pack-with-xt60-plug.html,14.99
+Pivot,6804-2RS 20 x 32 x 7,2,3.50,2-9 tier,https://jsbgreatbearings.com/product/6804-2rs-c3-emq-premium-rubber-seal-ball-bearing-abec-3-20x32x7-6804-2rs-6804rs/,7.00
+Wheels,"624ZZ pack of ten, six used",1,9.99,Marketplace listing,https://www.ebay.com/itm/162442914585,9.99
+Power,Compatible balance charger and power supply,1,25,Allowance,,25
+Power,Rail conversion fuse cutoff low-voltage protection and bus adapter,1,35,Allowance,,35
+Head,RGB pixels and buffer,1,8,Allowance,,8
+Print,Rigid and flexible material consumed,1,18,Allowance,,18
+Wheels,"Rear shoulder axles, front pins and spacers",1,12,Allowance,,12
+Wheels,Inserts and module fasteners,1,10,Allowance,,10
+Head,Dock and mounting hardware,1,8,Allowance,,8
+Electrical,Harness connectors and leads,1,10,Allowance,,10
+Chassis,Pivot deck rail and hatch fasteners,1,6,Allowance,,6
+Chassis,Straps and pads,1,2,Allowance,,2
+Reserve,Tax shipping and iteration,1,55,Allowance,,55
+TOTAL,,,,,,398.71

@@ -1,0 +1,86 @@
+Plate,STL,Qty,Use,Material
+01-Joint-tests.3mf,A_grip,1,Gauge,PETG
+01-Joint-tests.3mf,A_pins,1,Gauge,PETG
+01-Joint-tests.3mf,A_thread,1,Gauge,PETG
+01-Joint-tests.3mf,A_seat,1,Gauge,PETG
+02-Joints.3mf,LockRail,1,Gauge,PETG
+02-Joints.3mf,LockTray,1,Gauge,PETG
+02-Joints.3mf,BossTest,1,Gauge,PETG
+02-Joints.3mf,SeatTest,1,Gauge,PETG
+03-Neck-tests.3mf,NeckTest,1,Gauge,PETG
+03-Neck-tests.3mf,ShaftTest,1,Gauge,PETG
+04-Hardware-fit.3mf,fit,1,Gauge,PETG
+04-Hardware-fit.3mf,horn_check,1,Gauge,PETG
+04-Hardware-fit.3mf,insert_check,1,Gauge,PETG
+05-Dummy.3mf,PhoneDummy,1,Gauge,PETG
+06-Gauges.3mf,Adapter,1,Gauge,PETG
+06-Gauges.3mf,UBEC,1,Gauge,PETG
+06-Gauges.3mf,Fuse,1,Gauge,PETG
+06-Gauges.3mf,Latch,1,Gauge,PETG
+06-Gauges.3mf,Alarm,1,Gauge,PETG
+06-Gauges.3mf,Button,1,Gauge,PETG
+06-Gauges.3mf,XT30,1,Gauge,PETG
+07-Regulator-gauge.3mf,ServoBEC-gauge,1,Gauge,PETG
+10-Belly.3mf,Rails74,1,Installed,PETG
+10-Belly.3mf,Tray74,1,Installed,PETG
+10-Belly.3mf,Shelf,1,Installed,PETG
+10-Belly.3mf,InertPack,1,Gauge,PETG
+11-Cowl.3mf,Cowl74,1,Installed,PETG
+12-Rear.3mf,Carrier,1,Installed,PETG
+12-Rear.3mf,Hood74,1,Installed,PETG
+13-Deck.3mf,14_deck,1,Installed,PETG
+13-Deck.3mf,16_post1,2,Installed,PETG
+14-TPU.3mf,Grommet,1,Installed,TPU
+17-Drive-single.3mf,01_inner,1,Installed,PETG
+17-Drive-single.3mf,04_core,1,Installed,PETG
+17-Drive-single.3mf,11_boss,1,Installed,PETG
+17-Drive-single.3mf,12_backer,1,Installed,PETG
+17-Drive-single.3mf,P2_bridge,1,Installed,PETG
+17-Drive-single.3mf,disc,1,Installed,PETG
+17-Drive-single.3mf,rear_collar,1,Installed,PETG
+18-Suspension-single.3mf,carrier_R,1,Installed,PETG
+18-Suspension-single.3mf,keeper_R,1,Installed,PETG
+18-Suspension-single.3mf,lock_bottom,2,Lock only,PETG
+18-Suspension-single.3mf,lock_top,2,Lock only,PETG
+18-Suspension-single.3mf,nut_spacer,2,Installed,PETG
+18-Suspension-single.3mf,lower,2,Spring only,PETG
+18-Suspension-single.3mf,stop,2,Spring only,PETG
+19-Left-drive.3mf,Left_01_inner,1,Installed,PETG
+19-Left-drive.3mf,Left_04_core,1,Installed,PETG
+19-Left-drive.3mf,Left_11_boss,1,Installed,PETG
+19-Left-drive.3mf,Left_12_backer,1,Installed,PETG
+19-Left-drive.3mf,Left_P2_bridge,1,Installed,PETG
+19-Left-drive.3mf,Left_disc,1,Installed,PETG
+19-Left-drive.3mf,Left_rear_collar,1,Installed,PETG
+20-Left-suspension.3mf,Left_carrier,1,Installed,PETG
+20-Left-suspension.3mf,Left_keeper,1,Installed,PETG
+20-Left-suspension.3mf,Left_lock_bottom,2,Lock only,PETG
+20-Left-suspension.3mf,Left_lock_top,2,Lock only,PETG
+20-Left-suspension.3mf,Left_nut_spacer,2,Installed,PETG
+20-Left-suspension.3mf,Left_lower,2,Spring only,PETG
+20-Left-suspension.3mf,Left_stop,2,Spring only,PETG
+21-R-side.3mf,ROuter,1,Installed,PETG
+21-R-side.3mf,RPanel,1,Installed,PETG
+21-R-side.3mf,Hub,2,Installed,PETG
+22-L-side.3mf,LOuter,1,Installed,PETG
+22-L-side.3mf,LPanel,1,Installed,PETG
+22-L-side.3mf,Hub,2,Installed,PETG
+23-Treads-TPU.3mf,Tread,2,Installed,TPU
+24-Idlers.3mf,Rear,2,Installed,PETG
+25-Trim.3mf,Trim,2,Installed,PETG
+30-Face.3mf,20_bezel,1,Installed,PETG
+30-Face.3mf,Bridge1,1,Installed,PETG
+30-Face.3mf,Bridge-1,1,Installed,PETG
+31-Black.3mf,21_mask,1,Installed,Black PETG
+32-Frame.3mf,22_frame,1,Installed,PETG
+32-Frame.3mf,Shoe1,2,Installed,PETG
+33-Back.3mf,23_back,1,Installed,PETG
+34-Plugs-TPU.3mf,Plug,4,Installed,TPU
+35-Neck.3mf,27_collar,1,Installed,PETG
+35-Neck.3mf,28_stop,1,Installed,PETG
+35-Neck.3mf,29_spindle,1,Installed,PETG
+36-Ears.3mf,Ear1,2,Installed,Translucent PETG
+40-Optional-04-tenths.3mf,Shim-4,4,Shim option,PETG
+40-Optional-08-tenths.3mf,Shim-8,4,Shim option,PETG
+40-Optional-12-tenths.3mf,Shim-12,4,Shim option,PETG
+40-Optional-16-tenths.3mf,Shim-16,4,Shim option,PETG

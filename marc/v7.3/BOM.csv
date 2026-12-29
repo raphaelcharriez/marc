@@ -1,0 +1,26 @@
+Phase,Part,Qty,Unit USD,USD,Source or estimate
+Drive,Pololu 5142,2,29.95,59.9,https://www.pololu.com/product/5142
+Drive,4763 leads,2,3.0,6.0,https://www.pololu.com/product/4763
+Drive,1079 hub pair,1,9.95,9.95,https://www.pololu.com/product/1079
+Drive,1954 screw pack,1,3.71,3.71,https://www.pololu.com/product/1954
+Drive,ST3215 22414 12 V,2,21.99,43.98,https://www.waveshare.com/st3215-servo.htm?sku=22414
+Drive,6804 2RS,2,3.5,7.0,https://jsbgreatbearings.com/product/6804-2rs-c3-emq-premium-rubber-seal-ball-bearing-abec-3-20x32x7-6804-2rs-6804rs/
+Drive,624ZZ ten pack,1,9.99,9.99,https://www.ebay.com/itm/162442914585
+Drive,6805 2RS,1,5.9,5.9,https://jsbgreatbearings.com/product/6805-2rs-c3-emq-premium-rubber-seal-ball-bearing-abec-3-25x37x7-6805-2rs-6805rs/
+Drive,K&S 4 mm,1,9.99,9.99,https://ksmetals.com/products/br45mm-4
+Drive,K&S 5 mm,1,10.99,10.99,https://ksmetals.com/products/br45mm-5
+Control,Feather S3,1,17.5,17.5,https://www.adafruit.com/product/5477
+Control,DRV8833,1,10.95,10.95,https://www.pololu.com/product/2130
+Control,Bus Servo Adapter A,1,4.99,4.99,https://www.waveshare.com/product/modules/bus-servo-adapter-a.htm
+Control,SG92R,1,5.95,5.95,https://www.adafruit.com/product/169
+Control,RGB pixels and buffer,1,8.0,8.0,estimate
+Power,Tattu 650 3S XT30,1,17.99,17.99,https://www.getfpv.com/tattu-650mah-3s1p-75c-11-1v-lipo-battery-pack-with-xt30-plug.html
+Power,Hobbywing 30607000 5A AIR,1,13.99,13.99,https://www.hobbywingdirect.com/collections/ubec/products/ubec-5a-air
+Power,Pololu HP switch,1,8.95,8.95,https://www.pololu.com/product/2813
+Power,Per-cell alarm,1,5.99,5.99,https://pyrodrone.com/products/1-8s-lipo-battery-voltage-tester-low-voltage-buzzer-alarm
+Power,Fusing terminals insulated XT30 harness and power button,1,17.0,17.0,estimate
+Build,Fasteners shim straps inserts,1,16.0,16.0,estimate
+Build,Material consumed,1,18.0,18.0,estimate
+Charging,ToolkitRC M4 Pocket,1,29.99,29.99,https://www.toolkitrc.com/product/m4-pocket/
+Upgrade,IMU 4503,1,9.95,9.95,https://www.adafruit.com/product/4503
+Upgrade,Lee LCM055D08S four plus spare,5,8.04,40.2,https://www.leespring.com/product/compression-spring-lcm055d08s-stainless-steel

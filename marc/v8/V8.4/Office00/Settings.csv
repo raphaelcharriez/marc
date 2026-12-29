@@ -1,0 +1,31 @@
+Studio area,Setting,Starting value,Scope
+Printer,Machine,Bambu Lab H3C,Confirm actual office printer
+Printer,Tool,0.4 mm standard flow,One tool only
+Printer,Plate,Textured PEI,Confirm actual plate
+Filament,Profile,Bambu PETG HF @BBL H3C,Only for this spool
+Filament,Nozzle first / later C,245 / 245,Standard flow only
+Filament,Bed first / later C,70 / 70,Textured PEI only
+Filament,Flow cooling retraction and volumetric limit,Inherit matching system filament profile,Do not copy across brands
+Process,Base,0.20mm Standard @BBL H3C,Save a new local copy
+Quality,Layer / initial layer mm,0.10 / 0.20,Adaptive layers off
+Quality,Wall generator,Arachne,Confirm thin ring survives
+Quality,Wall width outer / inner mm,0.40 / 0.40,Allow Arachne to vary
+Quality,Initial line width mm,0.42,Preview the small ring
+Quality,Elephant foot compensation mm,0.10,Check first-layer ring
+Quality,XY hole / contour compensation mm,0 / 0,Baseline
+Quality,Seam,Aligned,Keep off mating surfaces if possible
+Strength,Wall loops,4,Small sections use fewer
+Strength,Top / bottom layers,5 / 5,Minimum shell thickness 0.50 mm each
+Strength,Sparse infill,15% gyroid,Rings print primarily as walls
+Speed,First layer / first layer infill mm per s,20 / 25,All
+Speed,Outer / inner wall mm per s,35 / 55,All
+Speed,Top surface / sparse infill mm per s,35 / 70,All
+Speed,Bridge mm per s,25,Keep overhang slowdown on
+Support,Global,Off,Four gauges stay free
+Support,Rocker dummy only,Normal auto / build plate only / 30 degrees,Use object override or support painting
+Support,Top Z gap / XY clearance mm,0.20 / 0.35,Rocker only
+Support,Top interface layers,2,Rocker only
+Others,Brim,Outer only / 2 mm / 0.10 mm gap,M3 test only
+Others,Sequence,By layer,One material
+Others,Scale,100% XYZ,Millimeters
+Others,Unlisted settings,Inherit verified matching system profiles,Record actual deviations

@@ -1,0 +1,17 @@
+category,item,qty,unit_allowance_USD,total_USD
+Electronics,ESP32-S3 body board,1,14,14
+Electronics,ESP32-C3 ear controller,1,8,8
+Electronics,IMU breakout,1,30,30
+Electronics,RGB pixels buffer and passives,1,8,8
+Actuation,Geared motor with encoder,2,29,58
+Actuation,Feedback lift actuator,2,26,52
+Actuation,Yaw servo,1,14,14
+Actuation,Dual motor driver,1,11,11
+Power,Protected battery with matched charger,1,38,38
+Power,Regulation fuse and cutoff,1,22,22
+Mechanical,Front wheels and hubs,2,5,10
+Mechanical,Rear wheel cartridges,2,10,20
+Mechanical,Bearings shafts and transmission,1,16,16
+Mechanical,Fasteners inserts wiring and dock contacts,1,19,19
+Printing,Filament and test prints,1,20,20
+Reserve,Sales tax shipping and iteration,1,60,60

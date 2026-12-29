@@ -1,0 +1,16 @@
+V8.3  /  CAD checks and boundaries
+
+21 archives opened, 63 individual positive-volume connected meshes reimported from 3MF. Object volumes agreed with their standalone STLs within 0.05 cubic mm. Z minima on the plate, positive XY positions, extents within 230 mm and at least 7.98 mm between XY bounding boxes. First-layer section at 0.10 mm exceeded 7.5% of each footprint rectangle. This does not replace slicing, support preview, real clearance or adhesion tests.
+
+Pitch.csv compares rotating and fixed solids in 1 degree steps from -8 through +8. Paths.csv compares vertical insertion against earlier components at 1 mm steps up to 60 mm for beam, screws, lower blocks, bars, shelf and lid with mounted spindle. Header alone means no intersection above 0.01 cubic mm. These tests exclude flexible wires, tolerances, thread engagement, tool motion and physics. They do not establish that every assembly sequence is possible.
+
+Static.txt reports neutral nominal intersections above 0.01 cubic mm. Fastener names next to a printed part indicate intentional threaded engagement with pilot bores. Display eye, glint and camera overlaps refer to screen artwork and the phone proxy. Loom.csv reports capsule proxies including contact at their endpoints. Routes.json coordinates are mm from the rocker datum. No bend radii or slack are modeled. R is +Y, rear is +X, up is +Z. Hardware.csv and the illustrations are trial specifications, not supplier guarantees. The guide uses a short bit within the open frame for collar screws. Actual tool reach, connector insertion, sealing, axial clearances and every real fastener must be checked.
+
+Mechanical references
+Feather 5477   https://www.adafruit.com/product/5477
+Pololu 2130    https://www.pololu.com/product/2130/specs
+Motor 5142     https://www.pololu.com/product/5142/specs
+Motor screws   https://www.pololu.com/product/1954
+Hub 1079       https://www.pololu.com/product/1079
+Board bodies are envelopes. The shelf uses 1 mm insulating mounting pads and tie slots in lieu of a vendor-specific screw pattern. The lower bay dimensions are provisional, particularly for the bus adapter on edge. Confirm connector orientation before printing the tub. A named supplier part is not a verified fit.
+Driver-access.txt lists obstructing parts along hypothetical extended drivers on a closed assembly. Install screws before those parts as directed. Collar entries use a shorter bit through the rear opening.

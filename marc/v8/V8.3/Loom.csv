@@ -1,0 +1,9 @@
+run,diameter_mm,polyline_mm_no_slack,contacts
+Motor L,3.5,56.7,['L plug']
+Motor R,3.5,37.9,['R plug']
+Rocker,3.5,52.6,['R bus']
+Pack mock lead,3.5,42.4,['A8 Pack']
+Logic,3.5,171.3,[]
+Ear L,2.5,52.9,[]
+Ear R,2.5,52.9,[]
+Yaw,3.5,15.6,['SG92R']

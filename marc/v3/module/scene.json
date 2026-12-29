@@ -1,0 +1,236 @@
+{
+ "01_inner": [
+  "sage",
+  0,
+  true,
+  false
+ ],
+ "02_outer": [
+  "ivory",
+  6,
+  true,
+  false
+ ],
+ "03_bridge": [
+  "sage",
+  2,
+  true,
+  false
+ ],
+ "04_front_core": [
+  "ivory",
+  2,
+  true,
+  false
+ ],
+ "05_front_tread": [
+  "rubber",
+  2,
+  true,
+  false
+ ],
+ "06_rear": [
+  "rubber",
+  2,
+  true,
+  false
+ ],
+ "07_rear_trim": [
+  "ivory",
+  3,
+  true,
+  false
+ ],
+ "08_cover": [
+  "ivory",
+  8,
+  true,
+  true
+ ],
+ "09_servo_template": [
+  "sage",
+  -2,
+  true,
+  false
+ ],
+ "624_0_14": [
+  "steel",
+  4,
+  false,
+  false
+ ],
+ "624_93_0": [
+  "steel",
+  1,
+  false,
+  false
+ ],
+ "624_93_14": [
+  "steel",
+  4,
+  false,
+  false
+ ],
+ "shim_0_19.25": [
+  "brass",
+  4,
+  false,
+  false
+ ],
+ "shim_93_-2": [
+  "brass",
+  1,
+  false,
+  false
+ ],
+ "shim_93_19": [
+  "brass",
+  4,
+  false,
+  false
+ ],
+ "shim_93_5": [
+  "brass",
+  4,
+  false,
+  false
+ ],
+ "pin_pad": [
+  "dark",
+  7,
+  false,
+  false
+ ],
+ "front_pin": [
+  "steel",
+  7,
+  false,
+  false
+ ],
+ "bolt_93_0": [
+  "steel",
+  7,
+  false,
+  false
+ ],
+ "nut_93_0": [
+  "steel",
+  -1,
+  false,
+  false
+ ],
+ "bolt_46.5_8": [
+  "steel",
+  7,
+  false,
+  false
+ ],
+ "reverse_8": [
+  "steel",
+  -1,
+  false,
+  false
+ ],
+ "insert_8_-2": [
+  "brass",
+  2,
+  false,
+  false
+ ],
+ "insert_8_16": [
+  "brass",
+  2,
+  false,
+  false
+ ],
+ "bolt_46.5_-8": [
+  "steel",
+  7,
+  false,
+  false
+ ],
+ "reverse_-8": [
+  "steel",
+  -1,
+  false,
+  false
+ ],
+ "insert_-8_-2": [
+  "brass",
+  2,
+  false,
+  false
+ ],
+ "insert_-8_16": [
+  "brass",
+  2,
+  false,
+  false
+ ],
+ "motor": [
+  "steel",
+  -3,
+  false,
+  false
+ ],
+ "gearbox": [
+  "brass",
+  -3,
+  false,
+  false
+ ],
+ "encoder_envelope": [
+  "pcb",
+  -3,
+  false,
+  false
+ ],
+ "ST3215": [
+  "dark",
+  -4,
+  false,
+  false
+ ],
+ "horn": [
+  "steel",
+  -2,
+  false,
+  false
+ ],
+ "head0": [
+  "steel",
+  1,
+  false,
+  false
+ ],
+ "head1": [
+  "steel",
+  1,
+  false,
+  false
+ ],
+ "head2": [
+  "steel",
+  1,
+  false,
+  false
+ ],
+ "head3": [
+  "steel",
+  1,
+  false,
+  false
+ ],
+ "head4": [
+  "steel",
+  1,
+  false,
+  false
+ ],
+ "head5": [
+  "steel",
+  1,
+  false,
+  false
+ ]
+}

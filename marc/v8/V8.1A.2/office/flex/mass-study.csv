@@ -1,0 +1,178 @@
+item,grams,x,y,z,basis
+20_bezel,47.047,-34.93761772120233,0.5195825672797858,92.07664888019212,V8.1A.1 proxy
+21_mask,9.72,-43.252,0.0,92.0,V7.5 carry-over
+22_frame,41.546,-3.3706929249110957,0.1014301746042168,88.52392438447524,V8.1A.1 proxy
+23_back,34.637,30.496915026372214,-2.8298111654817054e-07,92.00000657156289,V8.1A.1 proxy
+27_collar,23.339,-1.9653211645536526,-2.4468973753500143e-09,34.89738946007539,V8.1A.1 proxy
+28_stop,3.498,-2.0,-0.0,37.17,V7.5 carry-over
+29_spindle,3.262,-2.0,0.0,31.78,V7.5 carry-over
+6805,22.0,-2.0,0.0,31.95,V7.5 carry-over
+"BackScrew(-1, -1)",0.649,24.774,-80.0,84.0,V7.5 carry-over
+"BackScrew(-1, 1)",0.649,24.774,-80.0,100.0,V7.5 carry-over
+"BackScrew(1, -1)",0.649,24.774,80.0,84.0,V7.5 carry-over
+"BackScrew(1, 1)",0.649,24.774,80.0,100.0,V7.5 carry-over
+Bridge-1,2.656,-27.25,-40.0,92.0,V7.5 carry-over
+Bridge1,2.656,-27.25,40.0,92.0,V7.5 carry-over
+Ear-1,4.921,-2.0,-48.334,148.8,V7.5 carry-over
+Ear1,4.921,-2.0,48.334,148.8,V7.5 carry-over
+"PortPlug(-1, -1)",0.136,34.967,-80.0,84.0,V7.5 carry-over
+"PortPlug(-1, 1)",0.136,34.967,-80.0,100.0,V7.5 carry-over
+"PortPlug(1, -1)",0.136,34.967,80.0,84.0,V7.5 carry-over
+"PortPlug(1, 1)",0.136,34.967,80.0,100.0,V7.5 carry-over
+S23,168.0,-33.35,-0.0,92.0,V7.5 carry-over
+Shoe-1,2.471,-2.0,-47.0,135.5,V7.5 carry-over
+Shoe1,2.471,-2.0,47.0,135.5,V7.5 carry-over
+Tongue,1.0,-2.0,0.0,40.125,V7.5 carry-over
+shim,0.3,-2.0,-0.0,28.225,V7.5 carry-over
+R 08_cover,17.501,37.998841877152365,104.91852554396466,1.4546729018875768,V8.1A.1 proxy
+R 11_boss,2.815,28.0,64.263,0.0,V7.5 carry-over
+R 12_backer,0.443,28.0,59.0,-0.0,V7.5 carry-over
+R 624_0_14,3.2,-18.0,91.0,-0.0,V7.5 carry-over
+R 624_93_0,3.2,93.0,77.0,-0.0,V7.5 carry-over
+R 624_93_14,3.2,93.0,91.0,-0.0,V7.5 carry-over
+R Medallion0,2.678,-18.000000306290666,108.98726757015142,-9.947179130504922e-10,V8.1A.1 proxy
+R Medallion1,2.678,93.00000000028304,108.9872675670114,1.9297980411891466e-09,V8.1A.1 proxy
+R PanelScrew0,0.502,-7.0,103.549,0.0,V7.5 carry-over
+R PanelScrew1,0.502,82.0,103.549,0.0,V7.5 carry-over
+R bolt93_0,2.759,93.0,83.829,-0.0,V7.5 carry-over
+R bridge,6.486,46.5,84.0,0.0,V7.5 carry-over
+R collar93_0,0.209,93.0,66.5,-0.0,V7.5 carry-over
+R core,15.147,-17.999998854610137,85.18519225554871,-2.9120865534856623e-10,V8.1A.1 proxy
+R disc,4.784,-18.0,81.036,-0.0,V7.5 carry-over
+R front_bolt,1.437,-18.0,92.827,-0.0,V7.5 carry-over
+R front_lock,0.584,-18.0,101.5,0.0,V7.5 carry-over
+R front_shim,0.109,-18.0,94.5,-0.0,V7.5 carry-over
+R front_tube,0.451,-18.0,93.925,-0.0,V7.5 carry-over
+R horn,3.0,28.0,57.0,0.0,V7.5 carry-over
+R horn_screw0,0.499,21.0,65.847,-0.0,V7.5 carry-over
+R horn_screw1,0.499,35.0,65.847,-0.0,V7.5 carry-over
+R horn_screw2,0.499,28.0,65.847,7.0,V7.5 carry-over
+R horn_screw3,0.499,28.0,65.847,-7.0,V7.5 carry-over
+R hub,2.5,-18.0,76.5,-0.0,V7.5 carry-over
+R hubbolt0,0.479,-11.65,81.522,0.0,V7.5 carry-over
+R hubbolt1,0.479,-18.0,81.522,6.35,V7.5 carry-over
+R hubbolt2,0.479,-24.35,81.522,-0.0,V7.5 carry-over
+R hubbolt3,0.479,-18.0,81.522,-6.35,V7.5 carry-over
+R inboard-8,0.659,46.5,71.794,-8.0,V7.5 carry-over
+R inboard8,0.659,46.5,71.794,8.0,V7.5 carry-over
+R inner,16.21,32.45777645089347,69.957207318088,1.9016102688062493e-11,V8.1A.1 proxy
+R insert_-8_-2,0.226,46.5,75.0,-8.0,V7.5 carry-over
+R insert_-8_16,0.226,46.5,93.0,-8.0,V7.5 carry-over
+R insert_8_-2,0.226,46.5,75.0,8.0,V7.5 carry-over
+R insert_8_16,0.226,46.5,93.0,8.0,V7.5 carry-over
+R lock93_0,0.59,93.0,62.5,0.0,V7.5 carry-over
+R motor,11.0,-18.0,53.2,0.0,V7.5 carry-over
+R motorbolt-4.5,0.147,-18.0,71.706,-4.5,V7.5 carry-over
+R motorbolt4.5,0.147,-18.0,71.706,4.5,V7.5 carry-over
+R outboard-8,0.769,46.5,97.559,-8.0,V7.5 carry-over
+R outboard8,0.769,46.5,97.559,8.0,V7.5 carry-over
+R outer,15.377,38.28269178881174,97.50000000000043,-2.171587942531601e-14,V8.1A.1 proxy
+R rear,21.05,92.9999997633824,84.65462185542378,-6.703315684245577e-07,V8.1A.1 proxy
+R rear_in,0.109,93.0,73.5,0.0,V7.5 carry-over
+R rear_mid,0.492,93.0,84.0,0.0,V7.5 carry-over
+R rear_out,0.109,93.0,94.5,0.0,V7.5 carry-over
+R rear_tube,1.281,93.0,84.0,0.0,V7.5 carry-over
+R rimbolt0,1.347,-3.5,87.034,-0.0,V7.5 carry-over
+R rimbolt1,1.347,-18.0,87.034,14.5,V7.5 carry-over
+R rimbolt2,1.347,-32.5,87.034,-0.0,V7.5 carry-over
+R rimbolt3,1.347,-18.0,87.034,-14.5,V7.5 carry-over
+R rimnut0,0.355,-3.5,80.3,-0.0,V7.5 carry-over
+R rimnut1,0.355,-18.0,80.3,14.5,V7.5 carry-over
+R rimnut2,0.355,-32.5,80.3,0.0,V7.5 carry-over
+R rimnut3,0.355,-18.0,80.3,-14.5,V7.5 carry-over
+R tire,15.798,-18.0,84.0,0.0,V7.5 carry-over
+R trim,3.056,92.99999947077914,92.6503245147941,4.283251083306203e-06,V8.1A.1 proxy
+R 13_keeper,1.684,37.221,67.168,0.798,V7.5 carry-over
+R 6804,17.0,28.0,63.0,0.0,V7.5 carry-over
+R ST3215,56.0,40.49,39.492,0.0,V7.5 carry-over
+R case_screw-10.25,0.279,57.0,57.253,-10.25,V7.5 carry-over
+R case_screw10.25,0.279,57.0,57.253,10.25,V7.5 carry-over
+R keeper_screw0,0.076,12.5,67.376,9.3,V7.5 carry-over
+R keeper_screw1,0.076,12.5,67.376,-9.3,V7.5 carry-over
+R keeper_screw2,0.076,46.0,67.376,-0.0,V7.5 carry-over
+R keeper_screw3,0.076,40.0,67.376,15.0,V7.5 carry-over
+R keeper_screw4,0.076,41.0,67.376,-14.0,V7.5 carry-over
+R pod leads,5.0,12.0,40.0,9.0,V7.5 carry-over
+L 08_cover,17.501,37.998841877152365,-104.91852554396466,1.4546729018875768,V8.1A.1 proxy
+L 11_boss,2.815,28.0,-64.263,0.0,V7.5 carry-over
+L 12_backer,0.443,28.0,-59.0,-0.0,V7.5 carry-over
+L 624_0_14,3.2,-18.0,-91.0,-0.0,V7.5 carry-over
+L 624_93_0,3.2,93.0,-77.0,-0.0,V7.5 carry-over
+L 624_93_14,3.2,93.0,-91.0,-0.0,V7.5 carry-over
+L Medallion0,2.678,-18.000000306290666,-108.98726757015142,-9.947179130504922e-10,V8.1A.1 proxy
+L Medallion1,2.678,93.00000000028304,-108.9872675670114,1.9297980411891466e-09,V8.1A.1 proxy
+L PanelScrew0,0.502,-7.0,-103.549,0.0,V7.5 carry-over
+L PanelScrew1,0.502,82.0,-103.549,0.0,V7.5 carry-over
+L bolt93_0,2.759,93.0,-83.829,-0.0,V7.5 carry-over
+L bridge,6.486,46.5,-84.0,0.0,V7.5 carry-over
+L collar93_0,0.209,93.0,-66.5,-0.0,V7.5 carry-over
+L core,15.147,-17.999998854610137,-85.18519225554871,-2.9120865534856623e-10,V8.1A.1 proxy
+L disc,4.784,-18.0,-81.036,-0.0,V7.5 carry-over
+L front_bolt,1.437,-18.0,-92.827,-0.0,V7.5 carry-over
+L front_lock,0.584,-18.0,-101.5,0.0,V7.5 carry-over
+L front_shim,0.109,-18.0,-94.5,-0.0,V7.5 carry-over
+L front_tube,0.451,-18.0,-93.925,-0.0,V7.5 carry-over
+L hub,2.5,-18.0,-76.5,-0.0,V7.5 carry-over
+L hubbolt0,0.479,-11.65,-81.522,0.0,V7.5 carry-over
+L hubbolt1,0.479,-18.0,-81.522,6.35,V7.5 carry-over
+L hubbolt2,0.479,-24.35,-81.522,-0.0,V7.5 carry-over
+L hubbolt3,0.479,-18.0,-81.522,-6.35,V7.5 carry-over
+L inboard-8,0.659,46.5,-71.794,-8.0,V7.5 carry-over
+L inboard8,0.659,46.5,-71.794,8.0,V7.5 carry-over
+L inner,16.21,32.45777645089347,-69.957207318088,1.9016102688062493e-11,V8.1A.1 proxy
+L insert_-8_-2,0.226,46.5,-75.0,-8.0,V7.5 carry-over
+L insert_-8_16,0.226,46.5,-93.0,-8.0,V7.5 carry-over
+L insert_8_-2,0.226,46.5,-75.0,8.0,V7.5 carry-over
+L insert_8_16,0.226,46.5,-93.0,8.0,V7.5 carry-over
+L lock93_0,0.59,93.0,-62.5,0.0,V7.5 carry-over
+L motor,11.0,-18.0,-53.2,0.0,V7.5 carry-over
+L motorbolt-4.5,0.147,-18.0,-71.706,-4.5,V7.5 carry-over
+L motorbolt4.5,0.147,-18.0,-71.706,4.5,V7.5 carry-over
+L outboard-8,0.769,46.5,-97.559,-8.0,V7.5 carry-over
+L outboard8,0.769,46.5,-97.559,8.0,V7.5 carry-over
+L outer,15.377,38.28269178881174,-97.50000000000043,-2.171587942531601e-14,V8.1A.1 proxy
+L rear,21.05,92.9999997633824,-84.65462185542378,-6.703315684245577e-07,V8.1A.1 proxy
+L rear_in,0.109,93.0,-73.5,0.0,V7.5 carry-over
+L rear_mid,0.492,93.0,-84.0,0.0,V7.5 carry-over
+L rear_out,0.109,93.0,-94.5,0.0,V7.5 carry-over
+L rear_tube,1.281,93.0,-84.0,0.0,V7.5 carry-over
+L rimbolt0,1.347,-3.5,-87.034,-0.0,V7.5 carry-over
+L rimbolt1,1.347,-18.0,-87.034,14.5,V7.5 carry-over
+L rimbolt2,1.347,-32.5,-87.034,-0.0,V7.5 carry-over
+L rimbolt3,1.347,-18.0,-87.034,-14.5,V7.5 carry-over
+L rimnut0,0.355,-3.5,-80.3,-0.0,V7.5 carry-over
+L rimnut1,0.355,-18.0,-80.3,14.5,V7.5 carry-over
+L rimnut2,0.355,-32.5,-80.3,0.0,V7.5 carry-over
+L rimnut3,0.355,-18.0,-80.3,-14.5,V7.5 carry-over
+L tire,15.798,-18.0,-84.0,0.0,V7.5 carry-over
+L trim,3.056,92.99999947077914,-92.6503245147941,4.283251083306203e-06,V8.1A.1 proxy
+L 13_keeper,1.684,37.221,-67.168,0.798,V7.5 carry-over
+L 6804,17.0,28.0,-63.0,0.0,V7.5 carry-over
+L keeper_screw0,0.076,12.5,-67.376,9.3,V7.5 carry-over
+L keeper_screw1,0.076,12.5,-67.376,-9.3,V7.5 carry-over
+L keeper_screw2,0.076,46.0,-67.376,-0.0,V7.5 carry-over
+L keeper_screw3,0.076,40.0,-67.376,15.0,V7.5 carry-over
+L keeper_screw4,0.076,41.0,-67.376,-14.0,V7.5 carry-over
+L pod leads,5.0,12.0,-40.0,9.0,V7.5 carry-over
+Phone pads and head screws,11.0,-3.0,0.0,87.0,V7.5 carry-over
+Cradle,6.903,39.99999997974166,-26.84746233623074,-13.037461551971768,V8.1A.1 proxy
+Guard -1,2.971,-23.916633778247107,-63.252520927238,-4.1692067308164885e-09,V8.1A.1 proxy
+Guard 1,2.971,-23.916633768939832,63.252520931338005,1.6896305994495543e-08,V8.1A.1 proxy
+Lid,29.584,25.411669766450586,-1.3261981936547482e-08,25.967381956731987,V8.1A.1 proxy
+Power bay,11.226,85.98433960767778,2.3919111433800077e-10,-3.418961053279844,V8.1A.1 proxy
+Retainer,0.987,27.99999994970528,-56.99999999999999,-2.3195376126780107e-15,polymer proxy
+Shelf bracket -1,0.824,36.00000000000001,-48.587750723088945,14.997992107713362,polymer proxy
+Shelf bracket 1,0.824,36.00000000000002,48.587750723088945,14.997992107713369,polymer proxy
+Shelf,9.25,33.515240506908604,3.160926790861365,15.0,V8.1A.1 proxy
+Tie,14.426,-29.299999237060547,0.0,0.0,Al tube
+Tub,63.07,28.690170296590505,-0.4547018666945662,-5.148875201247968,V8.1A.1 proxy
+Pack,59.0,40.0,-27.0,-7.5,allowance
+Neck,14.0,-2.0,0.0,55.0,allowance
+Harness + LEDs,35.0,22.0,0.0,25.0,allowance
+Hardware allowance,25.0,14.0,0.0,15.0,allowance
+Drive BEC,21.0,86.0,-24.0,0.0,allowance
+Adapter,13.0,86.0,18.0,0.0,allowance
+Controller group,11.0,23.0,0.0,16.0,allowance
+Protection,37.0,50.0,0.0,6.0,allowance
+Pitch regulation,35.0,65.0,0.0,17.0,allowance
+Logic supply,20.0,64.0,0.0,16.0,allowance
