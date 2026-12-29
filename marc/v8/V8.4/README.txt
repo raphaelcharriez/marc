@@ -1,4 +1,5 @@
 MARC V8.4  /  TWO-STORE FIT BUILD
+Phone target — base Galaxy S22. V8.4 CAD, Assembly.pdf and the Plate 03 phone blank still reference the S23. Before printing plates 13–16, check S22 camera clearance, screen alignment, retention, button and USB access against the actual phone. Plate 00 is unaffected.
 Unzip. Open Two-stores.html and Start.html. Print Assembly.pdf for the bench. Frame 1 of Marc-V8.4.blend is the neutral assembly, 61 separates modules and 121 opens the head. Artwork, cables and electronic envelopes in Parts.csv are not additional purchase items.
 
 Print 00 first, then 01–03. If migrating from 8.3, replace 06, 07, both 08 and 09 plates and 12. Add 19. Do not mix 624ZZ wheels or old brass parts with the new seats. Slicer settings, supports and actual profiles must be selected in Bambu Studio. The STL folder duplicates the 23 geometry plates. Measure the 1 mm and 2 mm rings after removing brim. Check small steps on the neck spindle in preview. Abort if the shim buckles or bearing rubs.

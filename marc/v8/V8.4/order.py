@@ -47,7 +47,7 @@ s='''<!doctype html><meta charset=utf-8><meta name=viewport content="width=devic
 <header><b id=total></b><div id=status></div></header>
 <p>Observed US prices for one order of each line, including four filament spools. Edit the full line amount in dollars. Use zero for supplies already available. Blank means unpriced. Confirm the selected offer has Prime delivery to your address and check the pack contents before paying. Prices and inventory may change.</p>
 <p>Freight + consumables $ <input type=number id=ship min=0 step=.01 value=16> Tax % <input type=number min=0 step=.001 id=tax value=8.875> <button onclick="items.at(-1).value=28.98;update()">Reserve servo</button> <button onclick="resetCart()">Reset</button></p>
-<aside>Includes $10 shipping and $6 office consumables as allowances. The unverified servo is excluded by default. Use the scenario button only to reserve its price. The conditional group includes a candidate IMU replacement and a positional servo multipack. Keep the S23, existing PLA-CF and workshop tools outside this budget. Use plate 03 blanks for the phone, battery, regulator and bus adapter. No powered-system purchases included.</aside>'''
+<aside>Includes $10 shipping and $6 office consumables as allowances. The unverified servo is excluded by default. Use the scenario button only to reserve its price. The conditional group includes a candidate IMU replacement and a positional servo multipack. Keep the base Galaxy S22, existing PLA-CF and workshop tools outside this budget. Use plate 03 blanks for the phone, battery, regulator and bus adapter. No powered-system purchases included.</aside>'''
 for st in [P,A,C,F,H]:
  s+='<h2>'+st+'</h2><section>'
  for stage,n,q,p,t,note,url in rows:

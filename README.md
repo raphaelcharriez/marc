@@ -1,6 +1,6 @@
 # Marc   /   V8.4
 
-**A companion robot with four wheels, one rocker and a Galaxy S23 for a face.**
+**A companion robot with four wheels, one rocker and a Galaxy S22 for a face.**
 
 [**Current state and next test**](PROJECT.md) · [Visit the project](https://raphaelcharriez.github.io/marc/) · [Print at the office](office/) · [Shop parts](shopping/) · [Explore motion](experiments/)
 

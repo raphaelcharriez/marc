@@ -1,5 +1,7 @@
 # Office bench • Plate 00
 
+Phone target — base Galaxy S22. V8.4 CAD, Assembly.pdf and the Plate 03 phone blank still reference the S23. Before printing plates 13–16, check S22 camera clearance, screen alignment, retention, button and USB access against the actual phone. Plate 00 is unaffected.
+
 On the office laptop with GitHub CLI installed, run once
 
 ```sh
