@@ -1,12 +1,12 @@
 # First order • office fit plus one drive channel
 
-The [order CSV](First-order.csv) includes the same mechanical packs as the [office kit](../office/README.md). Buy them once. With a borrowed M3 screw, merchandise is $100.37 before the rocker and $129.35 with a confirmed $28.98 rocker. Add $5.96 if buying the M3 pack. Tax, shipping, filament, tools, power and interface hardware are additional. Recheck stock and Prime at checkout. An independently useful alternative is two motors, two leads, the board, driver and all four fit packs for $124.29, with neither servo.
+The [order CSV](First-order.csv) includes the same mechanical packs as the [office kit](../office/README.md). Buy them once. With a borrowed M3 screw, merchandise is $100.37 before the rocker and $128.36 with the $27.99 C018 sample. Including a $12.99 external bench adapter raises that to $141.35. Both are held for internal installation. Add $5.96 if buying the M3 pack. Tax, shipping, filament, tools, power and interface hardware are additional. Recheck stock and Prime at checkout. An independently useful alternative is two motors, two leads, the board, driver and all four fit packs for $124.29, with neither servo.
 
 ## Single rocker decision
 
 Target one FEETECH ST-3215-C018 in position mode. The [manufacturer catalog](https://www.feetechrc.com/Data/feetechrc/upload/file/20240706/2024%E9%A3%9E%E7%89%B9%E5%AE%A3%E4%BC%A0%E5%86%8C.pdf#page=9) lists 10 kgf·cm rated (0.98 N·m), 30 kgf·cm stall, 45 rpm and 2.7 A stall at 12 V. C001 is specified at 7.4 V. The rated torque is about 2.6 times the [0.38 N·m simulated screening limit](../marc/v8/lab/wild/README.md). That ratio assumes direct drive and gives no measured thermal or shock margin.
 
-**Hold the Amazon rocker line until verified.** The [Geekstory listing](https://www.amazon.com/dp/B0GT8JHLLR) advertises 12 V and 30 kg·cm peak. It does not establish C018 identity. Request a label photo, supplier drawing, included horn and position-mode confirmation. Compare the 45.2 × 24.7 × 35 mm catalog dimensions against the gauge’s 45.22 × 24.72 × 32 mm case and 37.25 mm overall depth. Determine whether the 35 mm includes output features. Measure shaft center, spline, 14 mm four-hole pitch circle, mounting threads, plug exit and swept cable clearance before plates 04, 05 or either 08. Check the neck SG92R tabs, spline and 11 × 23 × 29 mm envelope independently.
+**[Read the CAD check before ordering](Rocker.md).** The Amazon one-pack specifies C018. The included horn pattern and case threads are unresolved. The Waveshare adapter conflicts with the tub. Keep plates 04, 05 and both 08 on hold. Check the SG92R neck servo independently.
 
 ## Proposed Waveshare ESP32-S3-Zero map
 

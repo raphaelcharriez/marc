@@ -1,0 +1,91 @@
+Neutral trial,V8.4 part,Overlap mm3
+baseline,A8 Tub,0.0
+baseline,Bay bridge,0.0
+baseline,A8 Shelf,0.0
+baseline,A8 Lid,0.0
+baseline,A8 Drive BEC,0.0
+baseline,Wire Rocker,0.0
+PCB 42x33x1.6,A8 Tub,59.85127
+PCB 42x33x1.6,Bay bridge,0.0
+PCB 42x33x1.6,A8 Shelf,0.0
+PCB 42x33x1.6,A8 Lid,0.0
+PCB 42x33x1.6,A8 Drive BEC,0.0
+PCB 42x33x1.6,Wire Rocker,0.0
+PCB 42x1.6x33,A8 Tub,159.65608
+PCB 42x1.6x33,Bay bridge,0.0
+PCB 42x1.6x33,A8 Shelf,0.0
+PCB 42x1.6x33,A8 Lid,0.0
+PCB 42x1.6x33,A8 Drive BEC,0.0
+PCB 42x1.6x33,Wire Rocker,0.0
+PCB 33x42x1.6,A8 Tub,48.0867
+PCB 33x42x1.6,Bay bridge,0.0
+PCB 33x42x1.6,A8 Shelf,0.0
+PCB 33x42x1.6,A8 Lid,0.0
+PCB 33x42x1.6,A8 Drive BEC,0.0
+PCB 33x42x1.6,Wire Rocker,0.0
+PCB 33x1.6x42,A8 Tub,198.84577
+PCB 33x1.6x42,Bay bridge,28.8
+PCB 33x1.6x42,A8 Shelf,0.0
+PCB 33x1.6x42,A8 Lid,0.0
+PCB 33x1.6x42,A8 Drive BEC,0.0
+PCB 33x1.6x42,Wire Rocker,0.0
+PCB 1.6x42x33,A8 Tub,117.28001
+PCB 1.6x42x33,Bay bridge,0.0
+PCB 1.6x42x33,A8 Shelf,0.0
+PCB 1.6x42x33,A8 Lid,0.0
+PCB 1.6x42x33,A8 Drive BEC,0.0
+PCB 1.6x42x33,Wire Rocker,0.0
+PCB 1.6x33x42,A8 Tub,169.20013
+PCB 1.6x33x42,Bay bridge,105.6
+PCB 1.6x33x42,A8 Shelf,0.0
+PCB 1.6x33x42,A8 Lid,0.0
+PCB 1.6x33x42,A8 Drive BEC,0.0
+PCB 1.6x33x42,Wire Rocker,0.0
+R ST3215,A8 Tub,0.0
+R ST3215,A8 Shelf,0.0
+R ST3215,A8 Lid,0.0
+R ST3215,Bay bridge,0.0
+R ST3215,R inner,0.0
+R ST3215,R 6804,0.0
+R ST3215,R 13_keeper,0.0
+R ST3215,Wire Rocker,0.0
+R servo_tail,A8 Tub,0.0
+R servo_tail,A8 Shelf,0.0
+R servo_tail,A8 Lid,0.0
+R servo_tail,Bay bridge,0.0
+R servo_tail,R inner,0.0
+R servo_tail,R 6804,0.0
+R servo_tail,R 13_keeper,0.0
+R servo_tail,Wire Rocker,0.0
+R horn,A8 Tub,0.0
+R horn,A8 Shelf,0.0
+R horn,A8 Lid,0.0
+R horn,Bay bridge,0.0
+R horn,R inner,0.0
+R horn,R 6804,0.0
+R horn,R 13_keeper,0.0
+R horn,Wire Rocker,0.0
+R bus,A8 Tub,0.0
+R bus,A8 Shelf,0.0
+R bus,A8 Lid,0.0
+R bus,Bay bridge,0.0
+R bus,R inner,0.0
+R bus,R 6804,0.0
+R bus,R 13_keeper,0.0
+R bus,Wire Rocker,15.52136
+C018 spline,A8 Tub,0.0
+C018 spline,A8 Shelf,0.0
+C018 spline,A8 Lid,0.0
+C018 spline,Bay bridge,0.0
+C018 spline,R inner,0.0
+C018 spline,R 6804,0.0
+C018 spline,R 13_keeper,0.0
+C018 spline,Wire Rocker,0.0
+C018 rear,A8 Tub,0.0
+C018 rear,A8 Shelf,0.0
+C018 rear,A8 Lid,0.0
+C018 rear,Bay bridge,0.0
+C018 rear,R inner,0.0
+C018 rear,R 6804,0.0
+C018 rear,R 13_keeper,0.0
+C018 rear,Wire Rocker,0.0
