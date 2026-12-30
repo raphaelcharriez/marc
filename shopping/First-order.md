@@ -1,5 +1,7 @@
 # First order • office fit plus one drive channel
 
+[**V8.6 rocker review and seller questions**](../marc/v8/V8.6/README.md) · Hold C018 pending mounted horn dimensions, threads and approved case attachment. The saved V8.5 hollow bar differs from Plate 04. V8.6 restores the keyed print geometry and four clamps. Check 00R patterns and 01/02 seat before structural prints. Fit checks only.
+
 [**V8.5 compact interface trial**](../marc/v8/V8.5/README.md) · V8.4/S22 remains the office baseline. Optional Pololu #2595 uses GPIO16 for both directions with GPIO44 free only in this trial. Print 07S for fit checks. Electrical validation pending.
 
 The [order CSV](First-order.csv) includes the same mechanical packs as the [office kit](../office/README.md). Buy them once. With a borrowed M3 screw, merchandise is $100.37 before the rocker and $128.36 with the $27.99 C018 sample. Including a $12.99 external bench adapter raises that to $141.35. Both are held for internal installation. Add $5.96 if buying the M3 pack. Tax, shipping, filament, tools, power and interface hardware are additional. Recheck stock and Prime at checkout. An independently useful alternative is two motors, two leads, the board, driver and all four fit packs for $124.29, with neither servo.

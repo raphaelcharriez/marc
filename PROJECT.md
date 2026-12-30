@@ -1,5 +1,7 @@
 # Marc • shared project state
 
+[**V8.6 rocker review and seller questions**](marc/v8/V8.6/README.md) · Hold C018 pending mounted horn dimensions, threads and approved case attachment. The saved V8.5 hollow bar differs from Plate 04. V8.6 restores the keyed print geometry and four clamps. Check 00R patterns and 01/02 seat before structural prints. Fit checks only.
+
 [**V8.5 compact interface trial**](marc/v8/V8.5/README.md) · V8.4/S22 remains the office baseline. Optional Pololu #2595 uses GPIO16 for both directions with GPIO44 free only in this trial. Print 07S for fit checks. Electrical validation pending.
 
 [Expanded first order and GPIO plan](shopping/First-order.md) • One drive sample, SG92R neck and S3-Zero for fit checks. FEETECH C018 selected as rocker target. [Exact C018 listing and CAD results](shopping/Rocker.md) located. Horn and mount fit remain pending. Waveshare board conflicts with the existing adapter bay. Keep it external for bench use only. The office kit alone requires no motor purchase.

@@ -1,5 +1,7 @@
 # V8.4 • rocker sourcing and fit decision
 
+[**V8.6 rocker review and seller questions**](../marc/v8/V8.6/README.md) · Hold C018 pending mounted horn dimensions, threads and approved case attachment. The saved V8.5 hollow bar differs from Plate 04. V8.6 restores the keyed print geometry and four clamps. Check 00R patterns and 01/02 seat before structural prints. Fit checks only.
+
 [One-pack C018](https://www.amazon.com/dp/B0FKY4Z15R) · [Waveshare serial adapter](https://www.amazon.com/dp/B0CJ6TP3TP) · [Order and alternatives](First-order.md)
 
 Amazon US displayed Prime shipping offers for both. Prices and availability can change. No purchase or physical verification has occurred.
