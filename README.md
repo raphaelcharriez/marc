@@ -1,5 +1,7 @@
 # Marc   /   V8.4
 
+[**V8.5 compact interface trial**](marc/v8/V8.5/README.md) · V8.4/S22 remains the office baseline. Optional Pololu #2595 uses GPIO16 for both directions with GPIO44 free only in this trial. Print 07S for fit checks. Electrical validation pending.
+
 [**Combined office ZIP**](office/Marc-V84-Office.zip) · [Packing checklist](office/Visit-Checklist.csv) · [12-page bench manual](office/Visit-Bench.pdf)
 
 Extract once and open START.html. Follow 00 → 03S → 13S → 14S. Record separate CSVs under the same run ID.

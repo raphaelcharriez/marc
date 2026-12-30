@@ -1,5 +1,7 @@
 # Marc • shared project state
 
+[**V8.5 compact interface trial**](marc/v8/V8.5/README.md) · V8.4/S22 remains the office baseline. Optional Pololu #2595 uses GPIO16 for both directions with GPIO44 free only in this trial. Print 07S for fit checks. Electrical validation pending.
+
 [Expanded first order and GPIO plan](shopping/First-order.md) • One drive sample, SG92R neck and S3-Zero for fit checks. FEETECH C018 selected as rocker target. [Exact C018 listing and CAD results](shopping/Rocker.md) located. Horn and mount fit remain pending. Waveshare board conflicts with the existing adapter bay. Keep it external for bench use only. The office kit alone requires no motor purchase.
 
 **Next session — V8.4 Plate 00.** Extract the [combined office kit](office/Marc-V84-Office.zip) and open START.html. Follow the [packing and printing sequence](office/Visit-Bench.pdf). The optional M2 pilot strip is separate from the four required jobs. The first physical fit results are still unknown. The immediate goal is an easy first assembly with enough clearance for natural movement.
