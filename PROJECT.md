@@ -1,5 +1,7 @@
 # Marc • shared project state
 
+[**V8.9 PLA interlock**](marc/v8/V8.9/README.md) · 00E replaces V8.7 hub and disc samples. Fit P14-10 first, inspect flank transfer and measure reversal play. Geometry only. Keep C018 and powered motion on hold pending interface and load tests.
+
 [**V8.8 PLA frame trial**](marc/v8/V8.8/README.md) · Prefer printed ribs and local solid layers over extra metal. Dry-fit 00D instead of both 00C strips. Compare floor flex and slip with a dummy before considering load tests.
 
 [**V8.7 removable cradle and split adapter**](marc/v8/V8.7/README.md) · Optional 00C dry fit after Plate 00. Original tub retained. Check floor grip, horn measurements and 6 mm inward slide with a dummy. P13 and P14 are trial patterns. Keep C018 and powered assembly on hold.
