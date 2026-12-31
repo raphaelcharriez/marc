@@ -1,0 +1,44 @@
+Joint,Item,Qty,Check
+Beam,M3x25 socket,4,5.5 AF M3 plain nuts in underside seats
+Beam and driven discs,M3 plain nut,12,4 beam and 8 rim
+Passive pivot,M3x22 socket,1,Check full nylon engagement and free running before covers
+Pivot and wheel axles,M3 nylon locknut,5,One passive and four wheel axles
+Front axle,M3x16 socket,2,Check front bearing preload
+Rear axle,M3x40 socket,2,Check rear bearing preload
+Core,M3x14 socket,8,Four per wheel
+Hub,#2-56 x 5/16 pan,8,1079 imperial tapped hubs
+Motor,M1.6x3 pan,4,5142 verify thread depth before tightening
+Side bridge,M3x6 button,4,Inside
+Side bridge,M3x8 button,4,Outside
+Side bridge,M3 insert,8,Measure first. Compare boss bore to actual insert specification
+Wheel shell,M2.5x8 pan trial,4,Check 4 mm support and head recess before use
+Bearing keepers,M2x6 countersunk 90 degrees,10,Five per 6804. Heads flush
+Pack bridge,M3x10 socket,2,Hard stops on posts
+Bay bridge,M2x8 low pan,2,Height under lid
+Shelf,M3x8 socket,4,Thread before installing boards
+Lid,M3x14 socket,4,Fit before head
+Spindle,M2x8 low pan,2,From below before lid
+Stop,M2x6 low pan,2,Max 3.9 mm head OD and 1.5 high. Check cap recess
+Frame to collar,M2x8 low pan,4,Short bit inside frame
+Phone bridges,M2x6 low pan,4,Do not load phone glass
+Bezel to frame,M2x8 low pan,4,Inside rear opening
+Rear cover,M2x16 low pan,4,Check boss pilot and thread depth
+Ear diffusers,M2x10 pan and M2 nuts,4,Small head at flange. Rotate nut away from LED
+Rocker bearings,6804 20x32x7 mm,2,Check seals and hubs
+Yaw,6805 25x37x7 mm,1,One stationary 25 x 35 x 0.50 shim below spindle flange
+Axles,623ZZ 3x10x4 mm,6,No sleeves. Check M3 passes freely.
+Spacers,Plate 19 PETG,10,"2 x 1 mm, 6 x 2 mm and 2 x 11 mm"
+Drive,Pololu 5142 + encoder leads,2,Check plug and motor face depth
+Hub,Pololu 1079 with supplied set screw,2,3 mm D shaft
+Neck,SG92R and supplied horn,1,Real spline to tongue interface pending
+Pack,Dummy pack only,1,58 x 31 x 16 mm
+Ears,5 mm RGB placeholder,4,Confirm module and lead style before fitting
+Workshop,Low profile ties + insulating pads + thin removable tape,1 set,Fit pads to measured gaps
+Tray,M3 x 8 pan + M3 plain nut,4,"2.8 mm head radius, check height and grip"
+R hub,M2 x 8 low pan,4,Rail screw proxy. Printed holes unthreaded
+R horn,M2 x 10 low pan,4,"Drive proxy. Check horn, head and actual thread"
+R horn,OEM center retainer,1,"Verify seated horn, screw and driver clearance"
+Rocker,C018 and compatible horn,1,Held. Use P005 as loose envelope only
+Phone,Bare Galaxy S22,1,Owned. Start with P012
+Bay,"Board, regulator and pack placeholders",1 each,P020 P011 P010
+Logic,"S3 Zero, DRV8833, LSM6DSO",1 each,Headerless candidate layout

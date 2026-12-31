@@ -1,4 +1,10 @@
-# Buying for the V8.4 fit build
+# Buying for Marc
+
+**Current dry-build kit • V9.3**　[Office ZIP](../office/Marc-V93.zip) · [Bench guide](../marc/v9.3/README.md) · [Shopping CSV](../marc/v9.3/Shopping.csv) · [Changelog](../CHANGELOG.md)
+
+Use job 01 first. The 29 numbered jobs replace the older queues for this trial. C018 fit and powered hardware remain on hold. Earlier kits below are historical references.
+
+---
 
 [Expanded first order and GPIO plan](First-order.md) • One drive sample, SG92R neck and S3-Zero for fit checks. FEETECH C018 selected as rocker target. Amazon identity and physical fit remain pending. The office kit alone requires no motor purchase.
 

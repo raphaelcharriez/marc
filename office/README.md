@@ -1,5 +1,11 @@
 # Office bench • Plate 00 and S22 head
 
+**Current dry-build kit • V9.3**　[Office ZIP](../office/Marc-V93.zip) · [Bench guide](../marc/v9.3/README.md) · [Shopping CSV](../marc/v9.3/Shopping.csv) · [Changelog](../CHANGELOG.md)
+
+Use job 01 first. The 29 numbered jobs replace the older queues for this trial. C018 fit and powered hardware remain on hold. Earlier kits below are historical references.
+
+---
+
 [**Combined office ZIP**](Marc-V84-Office.zip) · [Packing checklist](Visit-Checklist.csv) · [12-page bench manual](Visit-Bench.pdf)
 
 Extract once and open START.html. Follow 00 → 03S → 13S → 14S. Record separate CSVs under the same run ID.

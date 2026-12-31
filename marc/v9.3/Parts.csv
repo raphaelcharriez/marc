@@ -1,0 +1,83 @@
+ID,Part,Job,Plate,X mm,Y mm,Z mm,Stage
+P001,623 test,1,00,16.0,16.0,4.0,Gauge
+P002,M3 test,1,00,4.6,4.6,2.0,Gauge
+P003,Shim seat,1,00,40.0,40.0,2.0,Gauge
+P004,S3 envelope,1,00,23.5,18.0,6.5,Gauge
+P005,Rocker dummy,1,00,45.22,37.25,24.72,Gauge
+P006,Thread strip,2,01,68.0,16.0,12.0,Gauge
+P007,Bearing seat,2,01,40.0,40.0,7.0,Gauge
+P008,Key seat,2,01,26.0,22.0,19.0,Gauge
+P009,Beam end,3,02,31.0,19.0,18.0,Gauge
+P010,Inert block,4,03,58.0,31.0,16.0,Gauge
+P011,Regulator blank,4,03,36.0,19.0,27.0,Gauge
+P012,S22 gauge,5,03S,146.0,71.6,11.6,Gauge
+P013,Case-pattern,6,00R,43.0,27.0,2.0,Gauge
+P014,Horn-pattern,6,00R,19.2,19.2,2.0,Gauge
+P015,Tray,7,00C,47.02,24.0,10.8,Trial
+P016,88-Frame,8,00D,43.0,20.0,3.6,Trial
+P017,Hub-14-10,9,00E,22.7,22.7,9.0,Trial
+P018,Disc-14,9,00E,22.7,22.7,5.0,Trial
+P019,85-Bay-bridge-PETG,10,07S,16.0,93.0,5.6,Trial
+P020,85-Board-gauge,10,07S,10.16,12.7,2.04,Trial
+P021,R front_head,11,19,4.6,4.6,1.0,Dry build
+P022,R front_shim,11,19,4.6,4.6,2.0,Dry build
+P023,R rear_in,11,19,4.6,4.6,2.0,Dry build
+P024,R rear_mid,11,19,4.6,4.6,11.0,Dry build
+P025,R rear_out,11,19,4.6,4.6,2.0,Dry build
+P026,L front_head,11,19,4.6,4.6,1.0,Dry build
+P027,L front_shim,11,19,4.6,4.6,2.0,Dry build
+P028,L rear_in,11,19,4.6,4.6,2.0,Dry build
+P029,L rear_mid,11,19,4.6,4.6,11.0,Dry build
+P030,L rear_out,11,19,4.6,4.6,2.0,Dry build
+P031,L inner,12,08L,162.5,30.0,16.2,Dry build
+P032,L outer,12,08L,143.0,32.0,4.0,Dry build
+P033,L bridge,12,08L,26.0,14.0,23.0,Dry build
+P034,L 11_boss,12,08L,22.4,22.4,12.45,Dry build
+P035,L 13_keeper,12,08L,52.4,34.0,1.35,Dry build
+P036,A8 Retainer,12,08L,21.6,21.6,4.0,Dry build
+P037,A8 Guard -1,12,08L,30.0,19.8,11.67,Dry build
+P038,R inner,13,08R,162.5,30.0,16.2,Dry build
+P039,R outer,13,08R,143.0,32.0,4.0,Dry build
+P040,R bridge,13,08R,26.0,14.0,23.0,Dry build
+P041,R 13_keeper,13,08R,52.4,34.0,1.35,Dry build
+P042,A8 Guard 1,13,08R,30.0,19.8,11.67,Dry build
+P043,L core,14,09L,59.5,58.0,19.0,Dry build
+P044,L rear,14,09L,68.0,68.0,19.0,Dry build
+P045,L disc,14,09L,38.0,38.0,4.0,Dry build
+P046,L trim,14,09L,53.6,53.6,1.8,Dry build
+P047,L collar93_0,14,09L,8.0,8.0,4.0,Dry build
+P048,R core,15,09R,59.5,58.0,19.0,Dry build
+P049,R rear,15,09R,68.0,68.0,19.0,Dry build
+P050,R disc,15,09R,38.0,38.0,4.0,Dry build
+P051,R trim,15,09R,53.6,53.6,1.8,Dry build
+P052,R collar93_0,15,09R,8.0,8.0,4.0,Dry build
+P053,R tire,16,11,68.0,68.0,19.0,Dry build
+P054,L tire,16,11,68.0,68.0,19.0,Dry build
+P055,Beam,17,04R,136.0,31.0,18.0,Dry build
+P056,Tub,18,05R,149.52,133.0,36.6,Dry build
+P057,A8 Shelf,19,07,89.0,76.0,2.0,Dry build
+P058,Pack bridge,19,07,50.0,12.0,2.0,Dry build
+P059,A8 Lid,20,06,173.61,108.22,45.17,Dry build
+P060,29_spindle,21,12,27.9,27.9,9.0,Dry build
+P061,27_collar,21,12,67.0,67.0,16.55,Dry build
+P062,28_stop,21,12,39.1,39.1,5.95,Dry build
+P063,Shoe1,21,12,36.0,36.0,2.0,Dry build
+P064,Shoe-1,21,12,36.0,36.0,2.0,Dry build
+P065,20_bezel,22,13S,184.0,94.0,24.0,Dry build
+P066,Bridge-1,22,13S,86.0,10.0,2.5,Dry build
+P067,Bridge1,22,13S,86.0,6.05,10.0,Dry build
+P068,21_mask,23,14S,155.18,76.0,7.0,Dry build
+P069,22_frame,24,15,176.0,94.0,40.0,Dry build
+P070,Ear-1,25,17,36.0,36.0,27.68,Dry build
+P071,Ear1,25,17,36.0,36.0,27.68,Dry build
+P072,23_back,26,16,176.0,94.0,18.0,Dry build
+P073,"PortPlug(-1, -1)",27,18,6.9,6.9,4.05,Dry build
+P074,"PortPlug(-1, 1)",27,18,6.9,6.9,4.05,Dry build
+P075,"PortPlug(1, -1)",27,18,6.9,6.9,4.05,Dry build
+P076,"PortPlug(1, 1)",27,18,6.9,6.9,4.05,Dry build
+P077,L 08_cover,28,10L,156.0,50.5,9.9,Dry build
+P078,L Medallion0,28,10L,43.6,43.6,5.75,Dry build
+P079,L Medallion1,28,10L,43.6,43.6,5.75,Dry build
+P080,R 08_cover,29,10R,156.0,50.5,9.9,Dry build
+P081,R Medallion0,29,10R,43.6,43.6,5.75,Dry build
+P082,R Medallion1,29,10R,43.6,43.6,5.75,Dry build

@@ -1,0 +1,30 @@
+Job,Plate,Stage,File,Contents
+1,00,Gauge,01_00-Fit84-PETG.3mf,P001 623 test · P002 M3 test · P003 Shim seat · P004 S3 envelope · P005 Rocker dummy
+2,01,Gauge,02_01-Pilots-PETG.3mf,P006 Thread strip · P007 Bearing seat · P008 Key seat
+3,02,Gauge,03_02-Key-PLA-CF.3mf,P009 Beam end
+4,03,Gauge,04_03-Dummies-PETG.3mf,P010 Inert block · P011 Regulator blank
+5,03S,Gauge,05_03S-S22-gauge-PETG.3mf,P012 S22 gauge
+6,00R,Gauge,06_00R-patterns-PETG.3mf,P013 Case-pattern · P014 Horn-pattern
+7,00C,Trial,07_00C-cradle-PETG.3mf,P015 Tray
+8,00D,Trial,08_00D-frame-PLA.3mf,P016 88-Frame
+9,00E,Trial,09_00E-dogs-PLA.3mf,P017 Hub-14-10 · P018 Disc-14
+10,07S,Trial,10_07S-interface-PETG.3mf,P019 85-Bay-bridge-PETG · P020 85-Board-gauge
+11,19,Dry build,11_19-Spacers-PETG.3mf,P021 R front_head · P022 R front_shim · P023 R rear_in · P024 R rear_mid · P025 R rear_out · P026 L front_head · P027 L front_shim · P028 L rear_in · P029 L rear_mid · P030 L rear_out
+12,08L,Dry build,12_08-L-Frame-PETG.3mf,P031 L inner · P032 L outer · P033 L bridge · P034 L 11_boss · P035 L 13_keeper · P036 A8 Retainer · P037 A8 Guard -1
+13,08R,Dry build,13_08-R-Frame-PETG.3mf,P038 R inner · P039 R outer · P040 R bridge · P041 R 13_keeper · P042 A8 Guard 1
+14,09L,Dry build,14_09-L-Wheel-PETG.3mf,P043 L core · P044 L rear · P045 L disc · P046 L trim · P047 L collar93_0
+15,09R,Dry build,15_09-R-Wheel-PETG.3mf,P048 R core · P049 R rear · P050 R disc · P051 R trim · P052 R collar93_0
+16,11,Dry build,16_11-Tires-TPU.3mf,P053 R tire · P054 L tire
+17,04R,Dry build,17_04R-Beam-PLA.3mf,P055 Beam
+18,05R,Dry build,18_05R-Tub-PLA.3mf,P056 Tub
+19,07,Dry build,19_07-Deck-PETG.3mf,P057 A8 Shelf · P058 Pack bridge
+20,06,Dry build,20_06-Lid-PETG.3mf,P059 A8 Lid
+21,12,Dry build,21_12-Neck-PETG.3mf,P060 29_spindle · P061 27_collar · P062 28_stop · P063 Shoe1 · P064 Shoe-1
+22,13S,Dry build,22_13S-Bezel-PETG.3mf,P065 20_bezel · P066 Bridge-1 · P067 Bridge1
+23,14S,Dry build,23_14S-Mask-Black-PETG.3mf,P068 21_mask
+24,15,Dry build,24_15-Head-PETG.3mf,P069 22_frame
+25,17,Dry build,25_17-Ears-Translucent-PETG.3mf,P070 Ear-1 · P071 Ear1
+26,16,Dry build,26_16-Back-PETG.3mf,P072 23_back
+27,18,Dry build,27_18-Plugs-TPU.3mf,"P073 PortPlug(-1, -1) · P074 PortPlug(-1, 1) · P075 PortPlug(1, -1) · P076 PortPlug(1, 1)"
+28,10L,Dry build,28_10-L-Shell-PETG.3mf,P077 L 08_cover · P078 L Medallion0 · P079 L Medallion1
+29,10R,Dry build,29_10-R-Shell-PETG.3mf,P080 R 08_cover · P081 R Medallion0 · P082 R Medallion1

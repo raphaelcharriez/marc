@@ -2,6 +2,11 @@
 
 Newest first. [Current decisions](PROJECT.md) · [Full commit history](https://github.com/raphaelcharriez/marc/commits/main/)
 
+## [V9.3](marc/v9.3/README.md) • Consolidated dry build
+
+- New [office ZIP](office/Marc-V93.zip), 23-page bench book, exploded views, signal and power maps, hardware counts and staged shopping list. The numbered queue supersedes separate office packs for this trial. Original files and V9.2 CAD are unchanged.
+- Checked 29 unsliced plates, 82 named mesh objects and archive integrity. No physical print or powered validation. Remaining holds include P14 horn attachment, neck retention, bus reliability and pack protection. First bench result needed is the cooled job 01 fit.
+
 ## [V9.2](marc/v9.2/README.md) • Interior travel and assembly
 
 - Replaced only the beam and tub in the experimental assembly. Added unsliced 04R and 05R PLA trials. V8.4/S22 remains the office baseline.

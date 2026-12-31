@@ -1,5 +1,11 @@
 # Marc • shared project state
 
+**Current dry-build kit • V9.3**　[Office ZIP](office/Marc-V93.zip) · [Bench guide](marc/v9.3/README.md) · [Shopping CSV](marc/v9.3/Shopping.csv) · [Changelog](CHANGELOG.md)
+
+Use job 01 first. The 29 numbered jobs replace the older queues for this trial. C018 fit and powered hardware remain on hold. Earlier kits below are historical references.
+
+---
+
 [Changelog](CHANGELOG.md) · [V9.2 interior and assembly](marc/v9.2/README.md) · Experimental 04R/05R pair. Check beam flex and lid clearance unpowered. V8.4/S22 remains the office baseline. Soft bob #50 at 85% wheel command is the next simulation candidate.
 
 [**V9.1 Lift off**](marc/v9.1/README.md) · Six virtual discoveries. Start with reduced #196. V8.9 beam contacts lid or tub at ±9° in the mesh sweep. Investigate local relief before widening travel. No hardware release.
