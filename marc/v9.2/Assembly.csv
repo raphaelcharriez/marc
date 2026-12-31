@@ -1,0 +1,13 @@
+step,neighbor,max_overlap_mm3
+beam,A8 Tub,0.0
+beam,R inner,0.0
+beam,L inner,0.0
+beam,R motor,0.0
+beam,L motor,0.0
+beam,R encoder,0.0
+beam,L encoder,0.0
+lid,A8 Tie,0.0
+lid,R motor,0.0
+lid,L motor,0.0
+lid,R inner,0.0
+lid,L inner,0.0

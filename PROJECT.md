@@ -1,5 +1,7 @@
 # Marc • shared project state
 
+[Changelog](CHANGELOG.md) · [V9.2 interior and assembly](marc/v9.2/README.md) · Experimental 04R/05R pair. Check beam flex and lid clearance unpowered. V8.4/S22 remains the office baseline. Soft bob #50 at 85% wheel command is the next simulation candidate.
+
 [**V9.1 Lift off**](marc/v9.1/README.md) · Six virtual discoveries. Start with reduced #196. V8.9 beam contacts lid or tub at ±9° in the mesh sweep. Investigate local relief before widening travel. No hardware release.
 
 [**V9 motion replay**](marc/v9/README.md) · 641 original policies. Wheel commands at 85% add 78 two-surface passes. Prioritize Popcorn and #372 in simulation. Check lug play and tray slip before adding PLA. Historical model only.
