@@ -1,5 +1,7 @@
 # Marc • shared project state
 
+[**V9.1 Lift off**](marc/v9.1/README.md) · Six virtual discoveries. Start with reduced #196. V8.9 beam contacts lid or tub at ±9° in the mesh sweep. Investigate local relief before widening travel. No hardware release.
+
 [**V9 motion replay**](marc/v9/README.md) · 641 original policies. Wheel commands at 85% add 78 two-surface passes. Prioritize Popcorn and #372 in simulation. Check lug play and tray slip before adding PLA. Historical model only.
 
 [**V8.9 PLA interlock**](marc/v8/V8.9/README.md) · 00E replaces V8.7 hub and disc samples. Fit P14-10 first, inspect flank transfer and measure reversal play. Geometry only. Keep C018 and powered motion on hold pending interface and load tests.

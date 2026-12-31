@@ -1,0 +1,151 @@
+deg,moving,fixed,overlap_mm3
+-20,A8 Tub,L motor,33.295
+-20,A8 Tub,R motor,33.295
+-20,A8 Lid,L motor,47.043
+-20,A8 Lid,R motor,47.043
+-20,A8 Lid,A8 Tie,3440.774
+-20,27_collar,A8 Tie,1056.275
+-20,22_frame,L tire,49.103
+-20,22_frame,R tire,49.103
+-20,20_bezel,L tire,22.704
+-20,20_bezel,R tire,22.704
+-19,A8 Tub,L motor,33.09
+-19,A8 Tub,R motor,33.09
+-19,A8 Lid,L motor,36.133
+-19,A8 Lid,R motor,36.133
+-19,A8 Lid,A8 Tie,3417.847
+-19,27_collar,A8 Tie,616.167
+-19,22_frame,L tire,13.228
+-19,22_frame,R tire,13.228
+-19,20_bezel,L tire,8.413
+-19,20_bezel,R tire,8.413
+-18,A8 Tub,L motor,32.897
+-18,A8 Tub,R motor,32.897
+-18,A8 Lid,L motor,25.747
+-18,A8 Lid,R motor,25.747
+-18,A8 Lid,A8 Tie,3337.641
+-18,27_collar,A8 Tie,261.432
+-18,20_bezel,L tire,1.254
+-18,20_bezel,R tire,1.254
+-17,A8 Tub,L motor,32.716
+-17,A8 Tub,R motor,32.716
+-17,A8 Lid,L motor,15.816
+-17,A8 Lid,R motor,15.816
+-17,A8 Lid,A8 Tie,3010.473
+-17,27_collar,A8 Tie,56.571
+-16,A8 Tub,L motor,31.894
+-16,A8 Tub,R motor,31.894
+-16,A8 Lid,L motor,7.849
+-16,A8 Lid,R motor,7.849
+-16,A8 Lid,A8 Tie,2560.369
+-15,A8 Tub,L motor,28.938
+-15,A8 Tub,R motor,28.938
+-15,A8 Lid,L motor,2.473
+-15,A8 Lid,R motor,2.473
+-15,A8 Lid,A8 Tie,2061.455
+-14,A8 Tub,L motor,23.342
+-14,A8 Tub,R motor,23.342
+-14,A8 Lid,L motor,0.068
+-14,A8 Lid,R motor,0.068
+-14,A8 Lid,A8 Tie,1481.399
+-13,A8 Tub,L motor,14.704
+-13,A8 Tub,R motor,14.705
+-13,A8 Lid,A8 Tie,827.421
+-12,A8 Tub,L motor,6.396
+-12,A8 Tub,R motor,6.396
+-12,A8 Lid,A8 Tie,327.669
+-11,A8 Tub,L motor,1.235
+-11,A8 Tub,R motor,1.235
+-11,A8 Lid,A8 Tie,201.805
+-10,A8 Lid,A8 Tie,104.924
+-9,A8 Lid,A8 Tie,15.11
+-7,Wire Motor L,L plug,0.014
+-7,Wire Motor R,R plug,0.014
+-6,Wire Motor L,L plug,1.576
+-6,Wire Motor R,R plug,1.576
+-5,Wire Motor L,L plug,4.752
+-5,Wire Motor R,R plug,4.752
+-4,Wire Motor L,L plug,7.951
+-4,Wire Motor R,R plug,7.951
+-3,Wire Motor L,L plug,9.568
+-3,Wire Motor R,R plug,9.568
+-2,Wire Motor L,L plug,9.586
+-2,Wire Motor R,R plug,9.586
+-1,Wire Motor L,L plug,9.586
+-1,Wire Motor R,R plug,9.586
+0,Wire Motor L,L plug,9.586
+0,Wire Motor R,R plug,9.586
+1,Wire Motor L,L plug,9.586
+1,Wire Motor R,R plug,9.586
+2,Wire Motor L,L plug,9.586
+2,Wire Motor R,R plug,9.586
+3,Wire Motor L,L plug,9.568
+3,Wire Motor R,R plug,9.568
+4,Wire Motor L,L plug,7.951
+4,Wire Motor R,R plug,7.951
+5,Wire Motor L,L plug,4.752
+5,Wire Motor R,R plug,4.752
+6,Wire Motor L,L plug,1.576
+6,Wire Motor R,R plug,1.576
+7,Wire Motor L,L plug,0.013
+7,Wire Motor R,R plug,0.014
+9,A8 Tub,A8 Tie,94.717
+10,A8 Tub,A8 Tie,538.757
+11,A8 Tub,L motor,1.916
+11,A8 Tub,R motor,1.916
+11,A8 Tub,A8 Tie,798.531
+12,A8 Tub,L encoder,0.498
+12,A8 Tub,L motor,10.137
+12,A8 Tub,R encoder,0.498
+12,A8 Tub,R motor,10.137
+12,A8 Tub,A8 Tie,805.505
+13,A8 Tub,L encoder,12.763
+13,A8 Tub,L motor,24.621
+13,A8 Tub,R encoder,12.763
+13,A8 Tub,R motor,24.621
+13,A8 Tub,A8 Tie,810.464
+14,A8 Tub,L encoder,45.681
+14,A8 Tub,L motor,40.955
+14,A8 Tub,R encoder,45.681
+14,A8 Tub,R motor,40.955
+14,A8 Tub,A8 Tie,814.554
+15,A8 Tub,L encoder,78.166
+15,A8 Tub,L motor,53.185
+15,A8 Tub,R encoder,78.166
+15,A8 Tub,R motor,53.185
+15,A8 Tub,A8 Tie,817.795
+16,A8 Tub,L encoder,106.636
+16,A8 Tub,L motor,60.23
+16,A8 Tub,L plug,1.755
+16,A8 Tub,R encoder,106.636
+16,A8 Tub,R motor,60.23
+16,A8 Tub,R plug,1.755
+16,A8 Tub,A8 Tie,820.201
+17,A8 Tub,L encoder,129.147
+17,A8 Tub,L motor,62.929
+17,A8 Tub,L plug,21.839
+17,A8 Tub,R encoder,129.147
+17,A8 Tub,R motor,62.929
+17,A8 Tub,R plug,21.839
+17,A8 Tub,A8 Tie,821.777
+18,A8 Tub,L encoder,139.612
+18,A8 Tub,L motor,63.535
+18,A8 Tub,L plug,35.304
+18,A8 Tub,R encoder,139.612
+18,A8 Tub,R motor,63.535
+18,A8 Tub,R plug,35.304
+18,A8 Tub,A8 Tie,822.521
+19,A8 Tub,L encoder,141.415
+19,A8 Tub,L motor,63.907
+19,A8 Tub,L plug,40.093
+19,A8 Tub,R encoder,141.415
+19,A8 Tub,R motor,63.907
+19,A8 Tub,R plug,40.093
+19,A8 Tub,A8 Tie,822.424
+20,A8 Tub,L encoder,142.292
+20,A8 Tub,L motor,64.303
+20,A8 Tub,L plug,58.199
+20,A8 Tub,R encoder,142.292
+20,A8 Tub,R motor,64.303
+20,A8 Tub,R plug,58.199
+20,A8 Tub,A8 Tie,821.472
