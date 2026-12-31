@@ -1,3 +1,5 @@
+**Archived. Unsent custom inquiry retired. Use the [stock-only review](../stock-power/README.md).**
+
 # Marc V9.6 • protection and purchase decision
 
 **Hold the live battery order.** [Order register](Order.csv) · [Calculator](Budget.html) · [Scenarios](Scenarios.csv) · [Supplier draft](Quote.md) · [Existing harness map](Harness.csv)

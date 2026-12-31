@@ -1,6 +1,6 @@
 # Marc   /   V9.3
 
-[V9.6 purchase decision](marc/v9.6/README.md) · [Order and quote ZIP](office/Marc-V96.zip). Specialist search approved. Hold live pack and protection parts pending matched quote. Check office hardware and delivered price first.
+[Stock power review](marc/stock-power/README.md) · Catalog parts only. V9.6 supplier inquiry retired. No battery purchase or live commissioning yet.
 
 [V9.5 order review](marc/v9.5/README.md) · [Jobs 30–31 and budget](office/Marc-V95.zip). Palm Beach Bots approved. Charging equipment is workshop cost. Verify dummy cassette and harness access. Automatic per-cell protection, fuse and total still open.
 

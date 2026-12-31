@@ -2,6 +2,10 @@
 
 Newest first. [Current decisions](PROJECT.md) · [Full commit history](https://github.com/raphaelcharriez/marc/commits/main/)
 
+## [Stock power review](marc/stock-power) • V9.6 follow-up
+
+- Retired the custom pack option. Compared four published builds and screened two stock KBT envelopes. No changes to CAD or battery release.
+
 ## [V9.6](marc/v9.6/README.md) • Specialist protection review
 
 - Added fuse, holder and wire comparisons, supplier inquiry draft and cost scenarios. No compatible per-cell disconnect verified. Conservative priced lines exceed $400 after estimated NYC tax.
