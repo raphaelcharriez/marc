@@ -2,6 +2,11 @@
 
 Newest first. [Current decisions](PROJECT.md) · [Full commit history](https://github.com/raphaelcharriez/marc/commits/main/)
 
+## [V9.6](marc/v9.6/README.md) • Specialist protection review
+
+- Added fuse, holder and wire comparisons, supplier inquiry draft and cost scenarios. No compatible per-cell disconnect verified. Conservative priced lines exceed $400 after estimated NYC tax.
+- No change to fabrication files. Keep V9.3 unpowered. Confirm existing supplies and get a protected assembly quote.
+
 ## [V9.5](marc/v9.5/README.md) • Retention and order gates
 
 - Added optional P085–087 dummy cassette trial, replacing P058 only for this fit check. Checked nominal overlap and vertical access after disassembly. No live battery approval.
