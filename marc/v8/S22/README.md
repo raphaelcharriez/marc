@@ -1,6 +1,6 @@
 # Marc V8.4 • Galaxy S22 head study
 
-[Download S22 office kit](../../../office/Marc-S22-Office.zip) · [Five-page worksheet](../../../office/S22/Bench.pdf) · [Work laptop prompts](../../../office/S22/Prompts.md)
+[Download S22 office kit](../../../office/archive/Marc-S22-Office.zip) · [Five-page worksheet](../../../office/S22/Bench.pdf) · [Work laptop prompts](../../../office/S22/Prompts.md)
 
 [Open the Blender assembly](Marc-S22.blend) · [Three supplemental plates](plates/) · [Print dimensions](Print.csv) · [Clearance results](checks.csv)
 

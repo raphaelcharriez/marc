@@ -3,11 +3,15 @@
 Newest first. [Current decisions](PROJECT.md) · [Full commit history](https://github.com/raphaelcharriez/marc/commits/main/)
 
 
-## [V9.8 first print](office/Marc-V98-First-Print.zip) · [Five-page guide](marc/v9.8/bench/Guide.pdf)
+## [V10 pre-print freeze](marc/v10/README.md)
+
+Consolidated 28 plates, a single [office kit](office/Marc-Office.zip) and [order worksheet](marc/v10/Order.csv). Replaced legacy spacer, cover hardware, belly switch, power bay and Zero layout. Updated Workshop and archived superseded kits. [Checks](marc/v10/Checks.csv) cover nominal clearances and sampled travel. Print only 01 and 02. Neck horn, switch rating, electrical protection, complete routing and final checkout remain open.
+
+## [V9.8 first print](office/archive/Marc-V98-First-Print.zip) · [Five-page guide](marc/v9.8/bench/Guide.pdf)
 
 Run job 35, Pilot.stl, 33 and 34 in that order for the isolated chassis trial. The six CAD dimensions, PDF layout and kit archive were checked. Confirm office presets and inspect the local slice before printing. Record two unpowered removal cycles. No change to the V9.3 full dry build.
 
-## [V9.8 harness trial](marc/v9.8/README.md) · [Office kit](office/Marc-V98.zip)
+## [V9.8 harness trial](marc/v9.8/README.md) · [Office kit](office/archive/Marc-V98.zip)
 
 Power gauges and revised leads clear 49 rocker samples. Check actual parts against job 35 before tub 34. Carrier, strain relief and checkout total remain open. Keep V9.3 dry baseline unchanged.
 
@@ -36,7 +40,7 @@ Revised tub and removable saddle clear 49 sampled rocker positions. Trial PLA jo
 
 ## [V9.3](marc/v9.3/README.md) • Consolidated dry build
 
-- New [office ZIP](office/Marc-V93.zip), 23-page bench book, exploded views, signal and power maps, hardware counts and staged shopping list. The numbered queue supersedes separate office packs for this trial. Original files and V9.2 CAD are unchanged.
+- New [office ZIP](office/archive/Marc-V93.zip), 23-page bench book, exploded views, signal and power maps, hardware counts and staged shopping list. The numbered queue supersedes separate office packs for this trial. Original files and V9.2 CAD are unchanged.
 - Checked 29 unsliced plates, 82 named mesh objects and archive integrity. No physical print or powered validation. Remaining holds include P14 horn attachment, neck retention, bus reliability and pack protection. First bench result needed is the cooled job 01 fit.
 
 ## [V9.2](marc/v9.2/README.md) • Interior travel and assembly

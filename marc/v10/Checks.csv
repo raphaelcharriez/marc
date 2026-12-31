@@ -1,0 +1,40 @@
+part,test,result
+USB gauge,neutral,clear
+USB rear,neutral,clear
+Feather,neutral,clear
+Switch rear,neutral,clear
+Logic,neutral,clear
+Drive,neutral,clear
+MG90S,neutral,clear
+Buck shelf,neutral,clear
+85 bridge,neutral,clear
+A8 Lid,neutral,clear
+A8 Shelf,neutral,clear
+R outer,neutral,clear
+L outer,neutral,clear
+R 08_cover,neutral,clear
+L 08_cover,neutral,clear
+R front_head,neutral,clear
+R front_shim,neutral,clear
+R rear_in,neutral,clear
+R rear_mid,neutral,clear
+R rear_out,neutral,clear
+L front_head,neutral,clear
+L front_shim,neutral,clear
+L rear_in,neutral,clear
+L rear_mid,neutral,clear
+L rear_out,neutral,clear
+Drive exits,5 mm each end,clear
+Logic exits,5 mm each end,clear
+horn OD 8,stop overlap mm3,0.0
+horn OD 10,stop overlap mm3,9.467
+horn OD 16,stop overlap mm3,199.056
+A8 Tub,49 poses vs running gear,clear
+A8 Shelf,49 poses vs running gear,clear
+A8 Lid,49 poses vs running gear,clear
+85 bridge,49 poses vs running gear,clear
+Drive,49 poses vs running gear,clear
+Logic,49 poses vs running gear,clear
+Feather,49 poses vs running gear,clear
+Switch rear,49 poses vs running gear,clear
+Buck shelf,49 poses vs running gear,clear

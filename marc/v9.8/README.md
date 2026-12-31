@@ -1,11 +1,11 @@
 # V9.8 • Power harness dry fit
 
-## [V9.8 first print](../../office/Marc-V98-First-Print.zip) · [Five-page guide](../../marc/v9.8/bench/Guide.pdf)
+## [V9.8 first print](../../office/archive/Marc-V98-First-Print.zip) · [Five-page guide](../../marc/v9.8/bench/Guide.pdf)
 
 Run job 35, Pilot.stl, 33 and 34 in that order for the isolated chassis trial. The six CAD dimensions, PDF layout and kit archive were checked. Confirm office presets and inspect the local slice before printing. Record two unpowered removal cycles. No change to the V9.3 full dry build.
 
 
-[Office kit](../../office/Marc-V98.zip) · [Blender](Marc-V9.8.blend) · [Worksheet](Order.csv) · [Route dimensions](Routes.csv)
+[Office kit](../../office/archive/Marc-V98.zip) · [Blender](Marc-V9.8.blend) · [Worksheet](Order.csv) · [Route dimensions](Routes.csv)
 
 ![Tray with pack and saddle hidden](Routes.png)
 

@@ -1,6 +1,6 @@
 # Marc V9.3 • office build kit
 
-[Download the complete ZIP](https://github.com/raphaelcharriez/marc/raw/main/office/Marc-V93.zip) · [Open the bench guide](https://raphaelcharriez.github.io/marc/marc/v9.3/START.html) · [Printable PDF](Manual.pdf) · [Shopping list](Shopping.csv)
+[Download the complete ZIP](https://github.com/raphaelcharriez/marc/raw/main/office/archive/Marc-V93.zip) · [Open the bench guide](https://raphaelcharriez.github.io/marc/marc/v9.3/START.html) · [Printable PDF](Manual.pdf) · [Shopping list](Shopping.csv)
 
 Extract everything, open START.html in a browser and start with job 01. The PDF is the print companion. Checkboxes use local browser storage when available. Save progress exports a private text file. Keep measurements and exports outside the public repo. The included Blender file is the unchanged V9.2 geometry. Frames 1, 61 and 121 show assembly, modules and phone service. The HTML and CSV part IDs correspond to the 3MF object names. No physical markings are added.
 

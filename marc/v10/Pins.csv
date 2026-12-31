@@ -1,0 +1,19 @@
+Signal,Feather pad,GPIO,Check
+Left IN1,A0,18,PWM
+Left IN2,A1,17,PWM
+Right IN1,A2,16,PWM
+Right IN2,A3,15,PWM
+DRV nFAULT,A4,14,Open drain pull up to 3V3
+Left encoder A,D5,5,3V3
+Left encoder B,D6,6,3V3
+Right encoder A,D9,9,3V3
+Right encoder B,D10,10,3V3
+IMU SPI clock,SCK,36,3V3
+IMU SPI MOSI,MOSI,35,3V3
+IMU SPI MISO,MISO,37,3V3
+IMU CS,D11,11,Poll without interrupts
+Rocker UART transmit,TX,39,Release line before receive
+Rocker UART receive,TX,39,Same physical half-duplex pad via GPIO matrix
+Yaw,D12,12,Verify servo input threshold
+Buffered LED DIN,RX,38,Output via GPIO matrix to 5V buffer
+Pack ADC,A5,8,ADC1 via protected divider only

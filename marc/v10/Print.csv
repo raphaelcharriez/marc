@@ -1,0 +1,79 @@
+plate,part,x_mm,y_mm,z_mm,solid_cm3
+01-Fit-Coupons,P001 623 test,16.0,16.0,4.0,0.48
+01-Fit-Coupons,P002 M3 test,5.2,5.2,2.0,0.03
+01-Fit-Coupons,P003 Shim seat,40.0,40.0,2.0,0.79
+01-Fit-Coupons,P006 Thread strip,68.0,16.0,12.0,12.48
+02-S22-Gauge,P012 S22 gauge,146.0,71.6,11.6,82.94
+03-Seats,P007 Bearing seat,40.0,40.0,7.0,3.1
+03-Seats,P008 Key seat,26.0,22.0,19.0,6.64
+04-Beam-end,P009 Beam end,31.0,19.0,18.0,7.45
+05-Case-horn,P013 Case-pattern,43.0,27.0,2.0,2.15
+05-Case-horn,P014 Horn-pattern,19.2,19.2,2.0,0.48
+06-Cradle,P015 Tray,47.01,24.0,10.8,5.21
+07-Frame,P016 88-Frame,43.0,20.0,3.6,1.49
+08-Dogs,P017 Hub-14-10,22.7,22.7,9.0,2.05
+08-Dogs,P018 Disc-14,22.7,22.7,5.0,0.6
+09-Interface,P019 85-Bay-bridge-PETG,93.0,8.0,16.0,2.39
+09-Interface,P084 Logic support,23.0,19.0,2.0,0.85
+10-Spacers,P021 R front_head,5.2,5.2,1.0,0.01
+10-Spacers,P022 R front_shim,5.2,5.2,2.0,0.03
+10-Spacers,P023 R rear_in,5.2,5.2,2.0,0.03
+10-Spacers,P024 R rear_mid,5.2,5.2,11.0,0.14
+10-Spacers,P025 R rear_out,5.2,5.2,2.0,0.03
+10-Spacers,P026 L front_head,5.2,5.2,1.0,0.01
+10-Spacers,P027 L front_shim,5.2,5.2,2.0,0.03
+10-Spacers,P028 L rear_in,5.2,5.2,2.0,0.03
+10-Spacers,P029 L rear_mid,5.2,5.2,11.0,0.14
+10-Spacers,P030 L rear_out,5.2,5.2,2.0,0.03
+11-Left-frame,P031 L inner,162.5,30.0,16.2,17.59
+11-Left-frame,P032 L outer,143.0,32.0,4.0,13.83
+11-Left-frame,P033 L bridge,26.0,14.0,23.0,7.87
+11-Left-frame,P034 L 11_boss,22.4,22.4,12.45,2.9
+11-Left-frame,P035 L 13_keeper,52.4,34.0,1.35,1.34
+11-Left-frame,P036 A8 Retainer,21.6,21.6,4.0,1.43
+11-Left-frame,P037 A8 Guard -1,30.0,19.8,11.67,1.22
+12-Right-frame,P038 R inner,162.5,30.0,16.2,17.44
+12-Right-frame,P039 R outer,143.0,32.0,4.0,13.83
+12-Right-frame,P040 R bridge,26.0,14.0,23.0,7.87
+12-Right-frame,P041 R 13_keeper,52.4,34.0,1.35,1.34
+12-Right-frame,P042 A8 Guard 1,30.0,19.8,11.67,1.22
+13-Left-wheel,P043 L core,59.5,58.0,19.0,12.33
+13-Left-wheel,P044 L rear,68.0,68.0,19.0,17.33
+13-Left-wheel,P045 L disc,38.0,38.0,4.0,4.06
+13-Left-wheel,P046 L trim,53.6,53.6,1.8,2.43
+13-Left-wheel,P047 L collar93_0,8.0,8.0,4.0,0.17
+14-Right-wheel,P048 R core,59.5,58.0,19.0,12.33
+14-Right-wheel,P049 R rear,68.0,68.0,19.0,17.33
+14-Right-wheel,P050 R disc,38.0,38.0,4.0,4.06
+14-Right-wheel,P051 R trim,53.6,53.6,1.8,2.43
+14-Right-wheel,P052 R collar93_0,8.0,8.0,4.0,0.17
+15-Tires,P053 R tire,68.0,68.0,19.0,17.37
+15-Tires,P054 L tire,68.0,68.0,19.0,17.37
+16-Beam,P055 Beam,136.0,31.0,18.0,40.47
+17-Tub,P056 Tub,149.52,133.0,36.6,81.28
+18-Shelf,P057 A8 Shelf,102.0,89.0,2.0,13.33
+18-Shelf,P083 Saddle,90.4,53.8,11.0,5.18
+19-Lid,P059 A8 Lid,173.61,108.22,45.17,32.46
+20-Neck,P060 29_spindle,27.9,27.9,9.0,4.48
+20-Neck,P061 27_collar,67.0,67.0,16.55,20.06
+20-Neck,P062 28_stop,39.1,39.1,5.95,2.78
+20-Neck,P063 Shoe1,36.0,36.0,2.0,1.94
+20-Neck,P064 Shoe-1,36.0,36.0,2.0,1.94
+21-Bezel,P065 20_bezel,184.0,94.0,24.0,37.13
+21-Bezel,P066 Bridge-1,86.0,10.0,2.5,2.11
+21-Bezel,P067 Bridge1,86.0,6.05,10.0,2.19
+22-Mask,P068 21_mask,155.18,76.0,7.0,7.64
+23-Head,P069 22_frame,176.0,94.0,40.0,33.87
+24-Ears,P070 Ear-1,36.0,36.0,27.68,3.91
+24-Ears,P071 Ear1,36.0,36.0,27.68,3.91
+25-Back,P072 23_back,176.0,94.0,18.0,27.33
+26-Plugs,"P073 PortPlug(-1, -1)",6.9,6.9,4.05,0.11
+26-Plugs,"P074 PortPlug(-1, 1)",6.9,6.9,4.05,0.11
+26-Plugs,"P075 PortPlug(1, -1)",6.9,6.9,4.05,0.11
+26-Plugs,"P076 PortPlug(1, 1)",6.9,6.9,4.05,0.11
+27-Left-shell,P077 L 08_cover,156.0,50.5,9.9,13.91
+27-Left-shell,P078 L Medallion0,43.6,43.6,5.75,2.13
+27-Left-shell,P079 L Medallion1,43.6,43.6,5.75,2.13
+28-Right-shell,P080 R 08_cover,156.0,50.5,9.9,13.91
+28-Right-shell,P081 R Medallion0,43.6,43.6,5.75,2.13
+28-Right-shell,P082 R Medallion1,43.6,43.6,5.75,2.13

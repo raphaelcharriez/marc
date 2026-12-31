@@ -7,7 +7,7 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.eyes:before,.eyes:after{animation:none}}
 </style>
 <nav><a class=brand href="#"><i class=eyes></i>marc</a><div class=row><a href="#motion">Motion</a><a href="#studio">Studio</a><a href="#build">Build</a><a href="https://github.com/raphaelcharriez/marc">GitHub ↗</a></div></nav>
-<section class=hero><div><small>V8.4 &nbsp; / &nbsp; Fit prototype</small><h1>Marc<span>.</span></h1>
+<section class=hero><div><small>V10 &nbsp; / &nbsp; Fit prototype</small><h1>Marc<span>.</span></h1>
 <h2>Four wheels.<br>Big feelings.</h2><p>A little companion robot with a Galaxy S22 for a face. One rocker lets Marc lean into a bow, a giggle or a very dramatic retreat.</p>
 <div class=tabs><a class=pill href="#motion">▶ &nbsp; Watch Marc</a><a href="#build">Build guide ↓</a></div></div>
 <figure><img id=robot src="marc/v8/S22/Marc.png" alt="Ivory four-wheel robot with amber eyes"><div class=tabs id=views></div></figure></section>
@@ -17,15 +17,15 @@
 <p>Six moves in 18 seconds open the collection. The single-rocker search found 641 candidates. Just 198 passed the simulated checks on both surfaces. Physical testing is still ahead.</p>
 <a href="https://github.com/raphaelcharriez/marc/tree/main/experiments">Read the experiments ↗</a></section>
 <section class=lab id=studio><div><small>02 &nbsp; / &nbsp; Personality studio</small><h2>Teach Marc<br>your taste.</h2><p>Pick a movement. Give it a mood, change the eyes and ears, then rate the result. Try a new variation based on your favorites.</p><a class=pill href="marc/v8/lab/wild/personality/Marc-Personality.html">Open studio ↗</a> &nbsp; <a href="marc/v4/personality/Marc-Touch.html">Poke Marc ↗</a></div><img loading=lazy src="marc/v8/lab/wild/personality/preview.png" alt="Personality Studio with the Popcorn move selected"></section>
-<section id=build><small>03 &nbsp; / &nbsp; Workshop</small><h2>From pixels to PETG.</h2><p>Start with five fit checks. The full set has 23 plates and 78 parts. Verify the printer profile before slicing and keep the prototype unpowered.</p>
+<section id=build><small>03 &nbsp; / &nbsp; Workshop</small><h2>From pixels to PETG.</h2><p>Print two fit plates first. The remaining 26 jobs wait for hardware measurements. Keep the bench unpowered.</p>
 <div class=cards>
-<a href="office/Marc-V84-Office.zip"><img loading=lazy src="marc/v8/V8.4/Joint.png" alt="Wheel joint and rocker crossmember">Office kit ↓<span>Plate 00 and S22 head. Four plates, shopping checklist, bench guide and two measurement logs.</span></a>
-<a href="marc/v8/V8.4/Two-stores.html"><img loading=lazy src="marc/v8/V8.4/Shelf.png" alt="Electronics shelf">Shopping calculator ↗<span>Amazon and Pololu candidates. The $400 target excludes the phone. Servo selection is open.</span></a>
-<a href="marc/v8/V8.4/Start.html"><img loading=lazy src="marc/v8/V8.4/Modules.png" alt="Separated assemblies">Assembly guide ↗<span>Inspect the chassis, fasteners, wiring routes and removable panels.</span></a></div>
-<div class=row><a href="https://github.com/raphaelcharriez/marc/tree/main/office">Office sync instructions ↗</a><a href="office/Marc-S22-Office.zip">S22 fit kit ↓</a><a href="marc/v8/V8.4/Assembly.pdf">Bench manual PDF ↗</a><a href="marc/v8/S22/Marc-S22.blend" download>S22 Blender ↓</a><a href="https://github.com/raphaelcharriez/marc/tree/main/marc/v8/S22">S22 head guide ↗</a><a href="https://github.com/raphaelcharriez/marc/tree/main/marc/v8/V8.4/plates">All plates ↗</a></div></section>
+<a href="office/Marc-Office.zip"><img loading=lazy src="marc/v10/Fit.png" alt="Bearing, spacer, shim and pilot coupons">Office kit ↓<span>Start with fit coupons and the Galaxy S22 gauge.</span></a>
+<a href="marc/v10/Order.csv"><img loading=lazy src="marc/v10/Deck.png" alt="Feather electronics shelf">Shopping list ↓<span>Bench parts first. The $400 target excludes the phone and workshop tools.</span></a>
+<a href="https://github.com/raphaelcharriez/marc/tree/main/marc/v10"><img loading=lazy src="marc/v10/Power.png" alt="Revised tub">Build guide ↗<span>Review the mechanical checks and open power decisions.</span></a></div>
+<div class=row><a href="marc/v10/Print.csv">Print manifest ↓</a><a href="marc/v10/Record.csv">Measurement sheet ↓</a></div></section>
 <footer class=band><a href="https://github.com/raphaelcharriez/marc/blob/main/PROJECT.md">Current build &amp; next test ↗</a><a class=brand href="#"><i class=eyes></i>marc</a><a href="https://github.com/raphaelcharriez/marc">Browse the design history ↗</a></footer>
 <script>
 function choices(selector,items,choose){const box=document.querySelector(selector);Object.entries(items).forEach(([name,file],i)=>{const b=document.createElement('button');b.textContent=name;b.setAttribute('aria-pressed',i===0);b.onclick=()=>{for(const el of box.children)el.setAttribute('aria-pressed',el===b);choose(name,file);b.scrollIntoView({block:'nearest',inline:'nearest'})};box.append(b)})}
-choices('#views',{Exterior:'Marc',Exploded:'Modules',Inside:'Power',Wiring:'Routes'},(n,f)=>{const r=document.querySelector('#robot');r.src=(f==='Marc'?'marc/v8/S22/':'marc/v8/V8.4/')+f+'.png';r.alt='Marc • '+n})
+choices('#views',{Exterior:'Marc',Exploded:'Modules',Inside:'Power',Deck:'Deck'},(n,f)=>{const r=document.querySelector('#robot');r.src=(f==='Marc'?'marc/v8/S22/':f==='Modules'?'marc/v8/V8.4/':'marc/v10/')+f+'.png';r.alt='Marc • '+n})
 choices('.playlist',{'Free play':'v8/lab/wild/Marc-Wild','Three builds':'v8/lab/Marc-Moves','Giggle':'v4/Giggle','Springs':'motion-lab/springs/Marc-springs','Evolution':'motion-lab/evolution/Marc-evolution','Novelty':'motion-lab/novelty/Marc-novelty','Suspension':'motion-lab/suspension/P2/motion','Stretch':'motion-lab/benchmark/demo/stretch/Preview','Early motion':'motion-lab/Marc-motion','Rise':'v3/rise/Marc-rise'},(n,f)=>{let v=document.querySelector('video');document.querySelector('#title').textContent=n;v.removeAttribute('poster');v.src='marc/'+f+'.mp4';v.play().catch(()=>{})})
 </script></html>
