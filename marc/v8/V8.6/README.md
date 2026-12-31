@@ -1,5 +1,7 @@
 # Marc V8.6 • single rocker fit review
 
+[**V8.7 removable cradle and split adapter**](../V8.7/README.md) · Optional 00C dry fit after Plate 00. Original tub retained. Check floor grip, horn measurements and 6 mm inward slide with a dummy. P13 and P14 are trial patterns. Keep C018 and powered assembly on hold.
+
 **Hold the servo order for seller confirmation.** The [Amazon Stemedu variant](https://www.amazon.com/dp/B0FKY4Z15R) lists a POM horn and 25T Ø5.9 spline. The [FEETECH C018 drawing, pp. 4 and 6](https://akizukidenshi.com/goodsaffix/STS3215-C018.pdf#page=6) specifies the shaft and M3 × 6 center screw. Neither establishes the supplied disc pattern or a usable threaded case mount. No power or load approval.
 
 [Blender assembly](Marc-V8.6.blend) · [Two pattern gauges](00R-patterns-PETG.3mf) · [Pair tests](Checks.csv)
