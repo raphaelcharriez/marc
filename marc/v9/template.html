@@ -1,0 +1,20 @@
+<!doctype html><meta charset=utf-8><meta name="viewport" content="width=device-width"><title>Marc • V9 motion bench</title>
+<style>body{background:#11272a;color:#fff4df;font:16px system-ui;max-width:960px;margin:5vh auto;padding:20px}small,b{color:#ffc16a;letter-spacing:.08em}h1{font-size:clamp(30px,6vw,60px);margin:14px 0}select,button{background:#27484a;color:white;padding:12px;border:0;border-radius:9px;margin:4px}button{cursor:pointer}svg{background:#183638;border-radius:12px;width:100%}table{width:100%;text-align:right;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:10px 3px;border-bottom:1px solid #386061}td:first-child,th:first-child{text-align:left}p{color:#b7cfca}strong{color:#91ead6}section{overflow:auto}</style>
+<small>MARC / V9 &nbsp; • &nbsp; MUJOCO REPLAY</small><h1>What makes Marc bounce?</h1>
+<p>641 moves · 2 surfaces · 3 seconds each. Reducing wheel commands by 15% keeps all 198 original two-surface passes and adds 78.</p>
+<select id="pick" aria-label="Movement"></select><select id="surf" aria-label="Friction"><option>0.25</option><option>0.5</option></select><button id="next">Next new pass →</button>
+<h2 id="title"></h2><p>Original run &nbsp; <b>Rocker effort 0–0.5 N·m</b> &nbsp; <strong>Body pitch ±10°</strong></p>
+<svg viewBox="0 0 900 250" id="chart"></svg>
+<section><table><thead><tr><th>Trial</th><th>Peak N·m</th><th>RMS N·m</th><th>Travel °</th><th>Drive mA</th><th>Screen</th></tr></thead><tbody id="stats"></tbody></table></section>
+<p>Choose the rear friction coefficient above. Screen applies to the selected surface. Travel adds up rocking in both directions. Drive is the higher estimated motor RMS current. Traces sampled every 12 ms. Table uses 4 ms steps. Historical ideal hinge model, unverified on hardware.</p>
+<script>
+const rows=DATA_HERE,tr=TRACE_HERE,ids=Array.from({length:641},(_,i)=>i),pass=(k,i)=>rows[k+i][4]&&rows[k+i+641][4],bonus=ids.filter(i=>pass(2564,i)&&!pass(0,i)).sort((a,b)=>rows[2564+b][8]-rows[2564+a][8])
+const el=id=>document.getElementById(id),pick=el('pick'),surf=el('surf')
+for(let i of new Set([529,599,568,538,633,52,...bonus,...ids]))pick.add(new Option('#'+i+' '+(rows[i][1]||'')+(bonus.includes(i)?' + new':''),i))
+function show(){
+let i=+pick.value,j=i+641*surf.selectedIndex,t=tr[i+'-'+surf.value]
+el('title').textContent=(rows[i][1]||'Move '+i)+' · '+rows[j][5].toFixed(3)+' N·m at '+rows[j][7].toFixed(3)+' s'
+el('chart').innerHTML=[0,1,2,3].map(x=>'<text fill="white" x="'+(12+285*x)+'" y="241">'+x+'s</text>').join('')+'<path stroke="#487272" d="M16 114H880"/>'+['#ffc16a','#91ead6'].map((color,c)=>'<polyline fill="none" stroke="'+color+'" stroke-width="3" points="'+t.map((a,k)=>[16+k*3.456,c?114-10*a[1]:214-400*a[0]].join(',')).join(' ')+'"/>').join('')
+el('stats').innerHTML=['Original','Head +50 g','Wheels 85%'].map((n,k)=>{let a=rows[j+1282*k];return '<tr>'+[n,a[5].toFixed(3),a[6].toFixed(3),a[8].toFixed(1),(1000*a[10]).toFixed(1),a[4]?'Pass':'Hold'].map(v=>'<td>'+v+'</td>').join('')+'</tr>'}).join('')}
+pick.onchange=surf.onchange=show;el('next').onclick=()=>{pick.value=bonus[(bonus.indexOf(+pick.value)+1)%bonus.length];show()};show()
+</script>

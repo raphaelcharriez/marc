@@ -1,5 +1,7 @@
 # Marc • shared project state
 
+[**V9 motion replay**](marc/v9/README.md) · 641 original policies. Wheel commands at 85% add 78 two-surface passes. Prioritize Popcorn and #372 in simulation. Check lug play and tray slip before adding PLA. Historical model only.
+
 [**V8.9 PLA interlock**](marc/v8/V8.9/README.md) · 00E replaces V8.7 hub and disc samples. Fit P14-10 first, inspect flank transfer and measure reversal play. Geometry only. Keep C018 and powered motion on hold pending interface and load tests.
 
 [**V8.8 PLA frame trial**](marc/v8/V8.8/README.md) · Prefer printed ribs and local solid layers over extra metal. Dry-fit 00D instead of both 00C strips. Compare floor flex and slip with a dummy before considering load tests.

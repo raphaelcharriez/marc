@@ -34,7 +34,7 @@ def build(k,mu):
  m=mj.MjModel.from_xml_string(xml)
  if mu==.25:Path(f'v{k}.xml').write_text(xml)
  return m
-def run(k,mu,seed=81):
+def run(k,mu,seed=81,wheel_scale=1.0):
  m=build(k,mu);d=mj.MjData(m);data=[mj.MjData(m) for _ in range(5)]
  # static servo trim to hold body horizontal
  bias=np.zeros(m.nu)
@@ -54,7 +54,7 @@ def run(k,mu,seed=81):
   v=np.tanh(B@p[:,:-1].reshape(b,14,4))*env[None,:,None]
   u=np.broadcast_to(bias,(b,N,m.nu)).copy()
   u[:,:,0]=.413*v[:,:,2]
-  for j,h in enumerate(wh):u[:,:,h]=(v[:,:,0]+(2*j-1)*v[:,:,1])*4.8
+  for j,h in enumerate(wh):u[:,:,h]=(v[:,:,0]+(2*j-1)*v[:,:,1])*4.8*wheel_scale
   for j,h in enumerate(ids):u[:,:,h]-=.098*v[:,:,3]+((1-2*j)*.011*v[:,:,4] if k==2 else 0)
   state=ro.rollout(m,data,np.tile(ini,(b,1)),u,persistent_pool=True)[0]
   q=state[:,:,1:1+m.nq];dq=state[:,:,1+m.nq:]
