@@ -1,5 +1,9 @@
 # Marc • shared project state
 
+[V9.8 harness trial](marc/v9.8/README.md) · [Office kit](office/Marc-V98.zip)
+
+Power gauges and revised leads clear 49 rocker samples. Check actual parts against job 35 before tub 34. Carrier, strain relief and checkout total remain open. Keep V9.3 dry baseline unchanged.
+
 [V9.7 stock battery fit](marc/v9.7/README.md)
 
 Revised tub and removable saddle clear 49 sampled rocker positions. Trial PLA jobs 33 and 32 with a dummy. V9.3 dry baseline unchanged. Check cable exit, protection and office stock before ordering. The $400 cap remains conditional.
