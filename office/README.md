@@ -1,5 +1,10 @@
 # Office bench • Plate 00 and S22 head
 
+## [V9.8 first print](../office/Marc-V98-First-Print.zip) · [Five-page guide](../marc/v9.8/bench/Guide.pdf)
+
+Run job 35, Pilot.stl, 33 and 34 in that order for the isolated chassis trial. The six CAD dimensions, PDF layout and kit archive were checked. Confirm office presets and inspect the local slice before printing. Record two unpowered removal cycles. No change to the V9.3 full dry build.
+
+
 [Stock power review](../marc/stock-power/README.md) · Catalog parts only. V9.6 supplier inquiry retired. No battery purchase or live commissioning yet.
 
 [V9.5 order review](../marc/v9.5/README.md) · [Jobs 30–31 and budget](../office/Marc-V95.zip). Palm Beach Bots approved. Charging equipment is workshop cost. Verify dummy cassette and harness access. Automatic per-cell protection, fuse and total still open.

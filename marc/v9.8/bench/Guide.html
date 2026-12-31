@@ -1,0 +1,80 @@
+<!doctype html><meta charset=utf-8><title>Marc V9.8 | First chassis print</title>
+<style>
+@page{size:letter;margin:0}*{box-sizing:border-box}body{margin:0;background:#e3e9ea;color:#18333c;font:15px/1.42 Arial}section{background:white;width:8.5in;height:11in;padding:48px 54px;margin:auto;break-after:page;position:relative}header,footer{display:flex;justify-content:space-between;font:bold 12px Arial;letter-spacing:1.6px;color:#077670}header{border-top:5px solid;padding-top:14px}footer{position:absolute;bottom:36px;left:54px;right:54px}h1{font-size:34px;letter-spacing:-1px;margin:22px 0 12px}h2{font-size:19px;margin:21px 0 6px}p{margin:7px 0}aside{background:#fff0da;border-left:4px solid #f29827;padding:12px 15px;margin:16px 0}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:4px;border-bottom:1px solid #cedbdc;text-align:left}th{background:#e1f3f0}li{margin:6px 0}ol{padding-left:21px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}img{width:100%;background:#28414b;border-radius:12px}small{color:#48646a}b{color:#056761} @media screen{section{margin:14px auto}}
+</style>
+<section><header>MARC &nbsp; / &nbsp; V9.8 <span>OFFICE BUILD &nbsp; 01</span></header>
+<h1>First chassis print</h1>
+<div class=pair><img src=Close.png><div><b>Today’s goal</b><p>Fit three electrical gauges, a dummy battery and its removable saddle in a PLA tub. Route loose cord and take the assembly apart again.</p>
+<p>Allow time for cooling and inspection between jobs. Check Studio’s estimates before booking the printer. If the visit is short, finish the gauges and pilot first.</p>
+<aside>Unpowered throughout. Leave the battery, charger and power supply at home.</aside></div></div>
+<h2>Pack before leaving</h2>
+<p>□ Office laptop with Bambu Studio and printer access. Extract the whole ZIP locally. Bring an approved transfer card if the printer runs offline.</p>
+<p>□ Plain 1.75 mm PLA, ideally 350 g or more available as a working reserve. Check the actual sliced total including supports. Use the same spool for every job.</p>
+<p>□ Digital calipers, flat reference surface, fine marker, masking tape, labeled bags, tweezers, flush cutters, eye protection and a camera.</p>
+<p>□ Two M3 × 8 mm low-head machine screws plus two spares. Measure 8 mm under the head. Bring a matching hand driver and a smooth 7 mm blunt rod for the access test.</p>
+<p>□ Flexible cord or scrap insulated wire, 0.6 m at 2.5 mm outside diameter and 0.15 m at 4 mm. Bring a second color or mark the return black.</p>
+<p>□ Optional loose, disconnected jack pair, fuse carrier and switch for comparison. The printed blocks alone test reserved space.</p>
+<h2>Before pressing Print</h2>
+<p>Copy Record.csv outside the repo. Log printer model, nozzle, plate, filament and settings. Photograph each part next to a ruler. Keep failed parts for comparison.</p>
+<footer>MECHANICAL TRIAL ONLY<span>1 / 5</span></footer></section>
+<section><header>MARC &nbsp; / &nbsp; V9.8 <span>BAMBU STUDIO</span></header>
+<h1>Start with plain PLA</h1>
+<aside>These trial values assume a 0.4 mm nozzle, textured PEI and ordinary PLA rated for 220 °C. Confirm the exact machine on the printer. If hardware or material differs, use its matching presets and record changes. Avoid PLA-CF for this first comparison.</aside>
+<p>Choose the installed printer and actual plate. Start from its 0.20 mm Standard process and Generic PLA or the matching spool preset. Save a local copy. Import each 3MF as geometry in millimeters. Keep parts separate, centered at 100% with the supplied face down. No auto-orient or scaling.</p>
+<h2>Common settings</h2>
+<table><tr><th>Control</th><th>Trial value</th></tr>
+<tr><td>Layer / first layer</td><td>0.20 / 0.20 mm • fixed height</td></tr>
+<tr><td>Nozzle / textured bed</td><td>220 / 55 °C for first and later layers</td></tr>
+<tr><td>Walls / shells</td><td>4 loops • 5 top layers • 5 bottom layers</td></tr>
+<tr><td>Speeds in mm/s</td><td>First layer 20 • outer 50 • inner 90 • bridge 25</td></tr>
+<tr><td>Dimensional controls</td><td>XY contour and hole compensation 0 • elephant foot 0.15 mm</td></tr>
+<tr><td>Other</td><td>Gyroid • by layer • bed leveling on • leave flow, cooling, acceleration and remaining values at matching defaults</td></tr></table>
+<h2>Print queue</h2>
+<table><tr><th>Order</th><th>File</th><th>Infill</th><th>Support / brim</th></tr>
+<tr><td>1</td><td>35-Gauges-PLA.3mf</td><td>15%</td><td>Off / none</td></tr>
+<tr><td>2</td><td>Pilot.stl • two loose pieces</td><td>20%</td><td>Off / none</td></tr>
+<tr><td>3</td><td>33-Saddle-Dummy-PLA.3mf</td><td>15%</td><td>Off / none</td></tr>
+<tr><td>4</td><td>34-Tub-PLA.3mf</td><td>20%</td><td>See page 3 / outer 5 mm</td></tr></table>
+<h2>Check the preview each time</h2>
+<p>Confirm the object dimensions on page 3. Inspect first-layer contact and all bridges. Check the time and grams. Stop if Studio reports missing layers or geometry repairs that change the shape. Let prints cool fully before measuring.</p>
+<footer>GEOMETRY FILES • SLICE LOCALLY<span>2 / 5</span></footer></section>
+<section><header>MARC &nbsp; / &nbsp; V9.8 <span>PRINT AND INSPECT</span></header>
+<h1>Check the small parts first</h1>
+<table><tr><th>Job</th><th>Part</th><th>Nominal X × Y × Z in mm</th><th>Measured</th></tr>
+<tr><td>35</td><td>Jack</td><td>14 × 48 × 14</td><td>____ / ____ / ____</td></tr>
+<tr><td>35</td><td>Switch</td><td>15 × 22 × 14</td><td>____ / ____ / ____</td></tr>
+<tr><td>35</td><td>Fuse assembly</td><td>17 × 20 × 22</td><td>____ / ____ / ____</td></tr>
+<tr><td>33</td><td>Saddle</td><td>90.4 × 53.8 × 11</td><td>____ / ____ / ____</td></tr>
+<tr><td>33</td><td>Dummy</td><td>73 × 56 × 20</td><td>____ / ____ / ____</td></tr>
+<tr><td>34</td><td>Tub</td><td>149.52 × 133 × 36.6</td><td>____ / ____ / ____</td></tr></table>
+<h2>1 &nbsp; Label and measure job 35</h2>
+<p>Zero the calipers. Measure each block twice away from the first-layer edge. Measure the base separately if it flares. Use ±0.20 mm on each block and dummy dimension as a first-pass review threshold. If exceeded, check scale, extrusion and first-layer flare before printing more. Record actual dimensions before trimming.</p>
+<p>Compare any available parts with their blocks including jack relief, fuse board, pins and switch tabs. Stop for any protrusion beyond the allocated space. Without hardware, record “gauge only”.</p>
+<h2>2 &nbsp; Try the screw stack on Pilot.stl</h2>
+<p>Keep the flat 2.4 mm cap beside the two raised posts during printing. Lay the cooled cap over the posts. A screw should slip through the 3.4 mm clearance hole. Start it square in the 2.56 mm pilot. Turn slowly by hand until the cap just seats. Remove and inspect both posts for cracks, whitening or stripped threads. Test the second hole. If either fails, leave the chassis screws out and use tape.</p>
+<h2>3 &nbsp; Check job 33, then slice job 34</h2>
+<p>The saddle prints flat with bosses up. Check for a straight finger and flat dummy. For the tub, start with normal auto supports, build plate only, 30° threshold, 0.20 mm top Z gap, 2 interface layers and 0.10 mm brim gap. Inspect the raised side ears and underside shelves layer by layer. Keep support out of pilots and enclosed wire passages. Block trapped support locally and recheck for floating islands before printing.</p>
+<footer>DIMENSIONS ARE CAD TARGETS<span>3 / 5</span></footer></section>
+<section><header>MARC &nbsp; / &nbsp; V9.8 <span>BENCH ASSEMBLY</span></header>
+<h1>Seat the three gauges</h1>
+<div class=pair><div><img src=Empty.png><b>01 &nbsp; Clear the tub</b></div><div><img src=Fit.png><b>02 &nbsp; Trial placement</b></div></div>
+<ol>
+<li>Remove the cooled brim and accessible supports. Inspect the floor on a flat surface for rocking or lifted corners. Check the thin battery stops, end posts and wire holes. Photograph any distortion before cleanup.</li>
+<li>Face the tub as shown. The vent slots run along the left and upper edges. The round switch opening is at the upper right. Colors identify parts in the drawings only.</li>
+<li>Place the long purple jack block on the left pad, long axis running from top to bottom. Place the gold fuse block immediately above and to its right, standing 22 mm high. The nominal space between these blocks is only 0.5 mm.</li>
+<li>Place the blue switch block on the upper right pad, long axis running top to bottom. Center it over the 7.6 mm opening. Temporarily hold it with tape across the top. Insert the blunt 7 mm probe from below. It should touch the block without forcing. This checks access only.</li>
+<li>Check that each block sits flat without pushing on another. Mark the locations with tape and lift the blocks back out before threading the cords. Keep tape off bearing surfaces.</li>
+</ol>
+<aside>Record any gap or interference in millimeters and identify which edge touches. Avoid widening holes or sanding a block to make it pass. A bad fit is useful evidence.</aside>
+<footer>TOP VIEW • SAME ORIENTATION THROUGHOUT<span>4 / 5</span></footer></section>
+<section><header>MARC &nbsp; / &nbsp; V9.8 <span>ROUTE AND TEST</span></header>
+<h1>Close, inspect and reopen</h1>
+<div class=pair><div><img src=Cord.png><b>03 &nbsp; Loose mock leads</b></div><div><img src=Close.png><b>04 &nbsp; Dummy and saddle</b></div></div>
+<ol>
+<li>Feed loose 2.5 mm cords through the divider holes before seating the blocks. Run the red path from the jack to the fuse, across the upper battery edge to the switch, then down through the right divider. Route the black return below the red path toward the lower right. The right-hand ends stay loose.</li>
+<li>Refit the gauges. Add a short 4 mm mock battery tail at the jack’s lower end toward the dummy’s lower left edge. Tape cord ends to the outside of the blocks. The solid gauges have no terminals. Leave slack outside the fit area. Routes.csv lists model centerlines, not cut lengths.</li>
+<li>Lower the dummy flat with 73 mm running left to right. Check for side clearance and trapped cords. Orient the orange saddle across the bottom with its finger pointing up the picture. The two outer holes should align without flexing. Check the nominal 1.6 mm gap under the finger.</li>
+<li>If the pilot passed, start both screws in the outer tabs before seating either one. Use only light hand pressure. Leave the four raised shelf and lid bosses empty. Stop at resistance or if the saddle bows.</li>
+<li>Check for pinches, movement and rubbing. Remove both screws, lift the saddle, free the mock tail and lift the dummy straight up. Repeat once. Photograph the routed tub, closed assembly and any marks. Save Record.csv locally.</li></ol>
+<aside><b>Pass for this visit</b> means both cycles are free of forced fits, cracked posts and pinched cords. Log skipped checks separately. Lid closure, loaded rocker travel, electrical ratings and actual retention require later hardware. Keep power disconnected.</aside>
+<footer>KEEP THE MEASUREMENTS WITH THE PARTS<span>5 / 5</span></footer></section>

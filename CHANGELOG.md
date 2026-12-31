@@ -2,6 +2,11 @@
 
 Newest first. [Current decisions](PROJECT.md) · [Full commit history](https://github.com/raphaelcharriez/marc/commits/main/)
 
+
+## [V9.8 first print](office/Marc-V98-First-Print.zip) · [Five-page guide](marc/v9.8/bench/Guide.pdf)
+
+Run job 35, Pilot.stl, 33 and 34 in that order for the isolated chassis trial. The six CAD dimensions, PDF layout and kit archive were checked. Confirm office presets and inspect the local slice before printing. Record two unpowered removal cycles. No change to the V9.3 full dry build.
+
 ## [V9.8 harness trial](marc/v9.8/README.md) · [Office kit](office/Marc-V98.zip)
 
 Power gauges and revised leads clear 49 rocker samples. Check actual parts against job 35 before tub 34. Carrier, strain relief and checkout total remain open. Keep V9.3 dry baseline unchanged.
