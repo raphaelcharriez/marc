@@ -1,5 +1,9 @@
 # Buying for Marc
 
+[V10 first order by supplier](../marc/v10/First-Order.md) · [Full worksheet](../marc/v10/Order.csv)
+
+## Historical buying notes
+
 [Stock power review](../marc/stock-power/README.md) · Catalog parts only. V9.6 supplier inquiry retired. No battery purchase or live commissioning yet.
 
 [V9.5 order review](../marc/v9.5/README.md) · [Jobs 30–31 and budget](../office/archive/Marc-V95.zip). Palm Beach Bots approved. Charging equipment is workshop cost. Verify dummy cassette and harness access. Automatic per-cell protection, fuse and total still open.

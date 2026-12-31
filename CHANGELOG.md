@@ -3,6 +3,10 @@
 Newest first. [Current decisions](PROJECT.md) · [Full commit history](https://github.com/raphaelcharriez/marc/commits/main/)
 
 
+## [V10 first order](marc/v10/First-Order.md)
+
+Grouped 11 bench lines by checkout and verified the $151.70 worksheet total. Included the checklist in the office ZIP. DigiKey prices and an exact Amazon MG90S listing remain unconfirmed. No print changes.
+
 ## [V10 pre-print freeze](marc/v10/README.md)
 
 Consolidated 28 plates, a single [office kit](office/Marc-Office.zip) and [order worksheet](marc/v10/Order.csv). Replaced legacy spacer, cover hardware, belly switch, power bay and Zero layout. Updated Workshop and archived superseded kits. [Checks](marc/v10/Checks.csv) cover nominal clearances and sampled travel. Print only 01 and 02. Neck horn, switch rating, electrical protection, complete routing and final checkout remain open.

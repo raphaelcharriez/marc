@@ -1,6 +1,6 @@
 # Marc • V10 pre-print freeze
 
-[Office ZIP](office/Marc-Office.zip) · [First visit](marc/v10/README.md) · [Order](marc/v10/Order.csv) · [Engineering gates](marc/v10/Engineering.md) · [Changelog](CHANGELOG.md)
+[Office ZIP](office/Marc-Office.zip) · [First visit](marc/v10/README.md) · [First order](marc/v10/First-Order.md) · [Full order](marc/v10/Order.csv) · [Engineering gates](marc/v10/Engineering.md) · [Changelog](CHANGELOG.md)
 
 Galaxy S22, single C018 rocker and Feather ESP32-S3. Print **01 Fit Coupons and 02 S22 Gauge only**. Record bearing spin, spacer, shim, screw pilots and phone measurements. All 26 remaining jobs are held for real hardware, neck clearance and power validation. No powered release. $396.94 modeled including example tax before unquoted costs.
 

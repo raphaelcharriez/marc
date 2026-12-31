@@ -1,5 +1,7 @@
 # Marc V10 • First office visit
 
+[First order by supplier](First-Order.md) · [Full worksheet](Order.csv)
+
 Print **01 and 02 only**. Leave cells disconnected. The 26 files in Phase2-HOLD are engineering candidates. File numbers give the queue order and P numbers identify parts across revisions. Use [Print.csv](Print.csv) to map them.
 
 ![Fit plate components](Fit.png)
