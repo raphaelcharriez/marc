@@ -2,6 +2,10 @@
 
 Newest first. [Current decisions](PROJECT.md) · [Full commit history](https://github.com/raphaelcharriez/marc/commits/main/)
 
+## [V9.7 stock battery fit](marc/v9.7/README.md)
+
+Revised tub and removable saddle clear 49 sampled rocker positions. Trial PLA jobs 33 and 32 with a dummy. V9.3 dry baseline unchanged. Check cable exit, protection and office stock before ordering. The $400 cap remains conditional.
+
 ## [Stock power review](marc/stock-power) • V9.6 follow-up
 
 - Retired the custom pack option. Compared four published builds and screened two stock KBT envelopes. No changes to CAD or battery release.

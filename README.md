@@ -1,5 +1,9 @@
 # Marc   /   V9.3
 
+[V9.7 stock battery fit](marc/v9.7/README.md)
+
+Revised tub and removable saddle clear 49 sampled rocker positions. Trial PLA jobs 33 and 32 with a dummy. V9.3 dry baseline unchanged. Check cable exit, protection and office stock before ordering. The $400 cap remains conditional.
+
 [Stock power review](marc/stock-power/README.md) · Catalog parts only. V9.6 supplier inquiry retired. No battery purchase or live commissioning yet.
 
 [V9.5 order review](marc/v9.5/README.md) · [Jobs 30–31 and budget](office/Marc-V95.zip). Palm Beach Bots approved. Charging equipment is workshop cost. Verify dummy cassette and harness access. Automatic per-cell protection, fuse and total still open.
