@@ -1,5 +1,7 @@
 # Marc   /   V9.3
 
+[V9.5 order review](marc/v9.5/README.md) · [Jobs 30–31 and budget](office/Marc-V95.zip). Palm Beach Bots approved. Charging equipment is workshop cost. Verify dummy cassette and harness access. Automatic per-cell protection, fuse and total still open.
+
 [V9.4 power supplement](marc/v9.4/README.md) · [Budget and gauge ZIP](office/Marc-V94.zip) · [Updated shopping lines](marc/v9.4/Shopping.csv). Keep V9.3 unpowered. Trial 5 V motor rail supersedes 6 V planning. Check P083/P084 with mock leads. Battery supplier and protection unresolved.
 
 **Current dry-build kit • V9.3**　[Office ZIP](office/Marc-V93.zip) · [Bench guide](marc/v9.3/README.md) · [Shopping CSV](marc/v9.3/Shopping.csv) · [Changelog](CHANGELOG.md)

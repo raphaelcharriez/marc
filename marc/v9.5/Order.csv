@@ -1,0 +1,46 @@
+Decision,Item,Qty,Line USD,Link,Source,Check
+Fit first,uxcell 6804-2RS • pair,1,6.79,https://www.amazon.com/dp/B0CRVJ7N8B,Saved Amazon estimate,"20 × 32 × 7 mm, two required for pitch."
+Fit first,uxcell 6805-2RS • four,1,8.59,https://www.amazon.com/dp/B0B5XQZSZT,Saved Amazon estimate,25 × 37 × 7 mm. One neck bearing. Shim remains separate.
+Fit first,uxcell 623ZZ • 15,1,6.99,https://www.amazon.com/dp/B0CJFSCRQD,Saved Amazon estimate,Six 3 × 10 × 4 mm. Test M3 shank and inner race contact. Only for revised wheels.
+Fit first,25 × 35 shim kit • 80,1,14.99,https://www.amazon.com/dp/B0H66XZZ73,Saved Amazon estimate,Use ONE 0.50 mm ring only. Confirm actual thickness and flatness.
+Fit first,M3 × 40 socket • 50,1,5.96,https://www.amazon.com/dp/B0FLKDZRSK,Saved Amazon estimate,Two rear axles. Confirm sleeve lengths.
+Fit first,M3 socket kit • 1015,1,7.99,https://www.amazon.com/dp/B0GDG2WGRV,Saved Amazon estimate,"Check 4 x 8, 2 x 10, 2 x 16, 4 x 25, 16 nuts 5.5 AF. Check separate tray pan heads."
+Fit first,M2 Phillips pan kit • 550,1,7.99,https://www.amazon.com/dp/B0DMF4XHCZ,Saved Amazon estimate,"Check low heads. M2 x 6 (6), x 8 (16), x 10 (8), x 16 (4), nuts (4). Includes provisional rocker hardware."
+After fit,210:1 MP 6V back encoder,2,59.9,https://www.pololu.com/product/5142,Pololu list,One per side. Check availability before submitting.
+After fit,6-pin single-ended lead,2,6,https://www.pololu.com/product/4763,Pololu list,30 cm each. Route before cutting.
+After fit,3 mm hubs • pair,1,9.95,https://www.pololu.com/product/1079,Pololu list,Two hubs and set screws. Imperial wheel holes.
+After fit,M1.6 × 3 • six,1,3.71,https://www.pololu.com/product/1954,Pololu list,Four motor screws needed.
+After fit,#2-56 × 5/16 • 25,1,1.85,https://www.pololu.com/product/1956,Pololu list,Eight imperial hub screws. Do not substitute metric.
+After fit,M3 × 14 socket • 120,1,5.49,https://www.amazon.com/dp/B0F31SWDP3,Saved Amazon estimate,"Twelve needed, eight core and four lid."
+After fit,M3 × 22 socket • 100,1,6.99,https://www.amazon.com/dp/B07CMWNT95,Saved Amazon estimate,One for left pivot. Verify nylon engagement.
+After fit,M3 nylon locknuts • 150,1,4.99,https://www.amazon.com/dp/B0F1MSSVQP,Saved Amazon estimate,Five required for axles and pivot.
+After fit,M2.5 × 8 pan • ten,1,5.69,https://www.amazon.com/dp/B0F1NK4QV5,Saved Amazon estimate,Four for covers. Trial boss depth first.
+After fit,4 inch miniature ties • 200,1,3.99,https://www.amazon.com/dp/B0BC1VH4XB,Saved Amazon estimate,Keep loose on mock loom. Check width against slots.
+After fit,5 mm × 1 mm foam tape • two,1,5.69,https://www.amazon.com/dp/B07L6JKJD1,Saved Amazon estimate,For dummy spacing only. Verify material before PCB use. Too thick for 0.45 mm phone edge gap.
+After fit,M3 button kit • 630,1,8.99,https://www.amazon.com/dp/B0DRYBNWWQ,Saved Amazon estimate,Four each of 6 and 8 mm. Check under-head lengths.
+After fit,M2 × 6 flat • ten,1,4.27,https://www.amazon.com/dp/B07D5TLKHF,Saved Amazon estimate,All ten keepers. Verify 90° seats and flush fit.
+After fit,M3 heat inserts • 150,1,9.99,https://www.amazon.com/dp/B0HC72YYD3,Saved Amazon estimate,"Confirm 4 mm length and 4.6 mm outside diameter, eight needed. Measure before melting."
+Quote,M3 x 8 low pan,4,,,Unpriced,Check spares or source separately for cradle
+Quote,"Thin phone pads, removable tape, insulating pad and trial band material",set,,,Unpriced,"Verify stack, avoid screen pressure. Two 2.5 mm wrap channels."
+Verify layout,DRV8833 carrier,1,10.95,https://www.pololu.com/product/2130,Pololu list,Headerless 12.7 × 20.32 board. Orient long axis along 22 mm allocation.
+Verify layout,Waveshare ESP32-S3-Zero,1,11.51,https://www.amazon.com/dp/B0CS6VS1DJ,Saved Amazon estimate,Headerless. Check board height and USB clearance. Different firmware target from Feather.
+Verify layout,Pololu LSM6DSO carrier,1,19.95,https://www.pololu.com/product/2798,Pololu list,"Optional replacement for 4503. 12.7 × 22.86 × 2.54 mm fits 23 × 26 footprint. Confirm pads, axis mapping and firmware. Do not buy both."
+Verify layout,SG92R positional 180 degrees single,1,14.99,https://www.amazon.com/dp/B0CNXLDF8N,Saved Amazon estimate,Verify physical interface before ordering
+Hold,Stemedu ST-3215-C018 single • 12 V,1,27.99,https://www.amazon.com/dp/B0FKY4Z15R,Saved Amazon estimate,Verify physical interface before ordering
+Hold,2595 headerless level shifter,1,3.49,https://www.pololu.com/product/2595,Pololu list,Signal only. Verify levels and timing.
+Hold,5 V regulator D24V50F5,1,32.95,https://www.pololu.com/product/2851/specs,Pololu list,Bench test before integration
+Hold,WS2811 diffused 5 mm LEDs x10,1,7.84,https://www.pololu.com/product/2535/specs,Pololu list,Bench test before integration
+Hold,Palm Power Gen2 3S 300 mAh,1,12.99,https://palmbeachbots.com/products/palm-power-3s-300mah-xt30-gen2-65c-lipo-battery,Palm Beach Bots,"Hold pending protection, physical fit and charge limits."
+Hold,XT30 male pigtail,1,1.39,https://palmbeachbots.com/products/xt30-connector-male-with-pigtail,Palm Beach Bots,"Hold pending protection, physical fit and charge limits."
+Workshop,SkyRC B6 Neo,1,39.99,https://palmbeachbots.com/products/b6-neo-compact-smart-charger-for-1-6s-lipo-b6neo,Palm Beach Bots,Workshop only. Verify input supply and charging compatibility.
+Workshop,XT30 charging adapter,1,1.99,https://palmbeachbots.com/products/xt30-charging-adapter-for-b6-neo,Palm Beach Bots,Workshop only. Verify input supply and charging compatibility.
+Quote,Per-cell discharge protection with automatic cutoff,1 set,,,Unpriced,"Enter actual cost, zero only if covered"
+Quote,"DC fuse, source holder, switch access and insulation",1 set,,,Unpriced,"Enter actual cost, zero only if covered"
+Quote,"Harness, connectors, strain relief, insulation",1 set,,,Unpriced,"Enter actual cost, zero only if covered"
+Quote,Battery liner and regulator mounting hardware,1 set,,,Unpriced,"Enter actual cost, zero only if covered"
+Quote,"LED buffer, bypass capacitors, pull-up, bus parts",1 set,,,Unpriced,"Enter actual cost, zero only if covered"
+Quote,Horn retainers and wraps if missing,1 set,,,Unpriced,Check actual included hardware before assigning zero.
+Workshop,Charger input supply and cable if missing,1 set,,,Unpriced,"Enter actual cost, zero only if covered"
+Quote,Filament if missing,1 set,,,Unpriced,"Enter actual cost, zero only if covered"
+Quote,Shipping,1 set,,,Unpriced,"Enter actual cost, zero only if covered"
+Hold,FingerTech Mini Power Switch,1,8.89,https://palmbeachbots.com/products/fingertech-mini-power-switch,Palm Beach Bots,"Hold for terminal insulation, accessible installation, rating and load review"

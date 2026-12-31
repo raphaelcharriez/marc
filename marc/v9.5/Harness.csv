@@ -1,0 +1,20 @@
+ID,From,To,Function,Release check
+H01,XT30 mating lead,Source protection assembly,Main DC,Hold until verified polarity and fault protection
+H02,Pack balance lead,Matched per-cell monitor,Cell sense only,Hold pending exact connector and protection architecture
+H03,Protected output,Rated disconnect and distribution,Main bus,Verify reachability and isolation under load
+H04,Distribution,C018 power and return,Rocker,Test braking overshoot and branch protection
+H05,Distribution,2851 input,Buck feed,Verify thermal margin and branch protection
+H06,2851 5 V,2130 VIN and ground,Drive,Check simultaneous starts
+H07,2851 5 V,SG92R power and return,Neck,Confirm servo variant and excursion
+H08,2851 5 V,ESP32-S3-Zero verified supply input,Logic,Confirm USB isolation and reset behavior
+H09,2851 5 V,Ear LEDs and buffer,Lighting,Check level translation and decoupling
+H10,GPIO 4 and 5,AIN1 and AIN2,Left command,Confirm no motion through boot
+H11,GPIO 6 and 7,BIN1 and BIN2,Right command,Confirm no motion through boot
+H12,AOUT pair and BOUT pair,Left and right motors,Drive output,Keep wheel slack through entire pitch travel
+H13,Encoder A and B left then right,GPIO 8 and 9 then 10 and 11,Feedback,Confirm 3.3 V encoder logic
+H14,GPIO 12 and 13,IMU SDA and SCL,I2C,3.3 V only
+H15,GPIO 14,Neck signal,PWM,Verify logic compatibility
+H16,GPIO 15,Buffer to first pixel,LED data,Do not load boot pins
+H17,GPIO 16 UART1 open drain,2595 LV to HV to C018 DATA,Half duplex,Verify HV reference and waveform before attaching bus
+H18,2130 fault,GPIO 2,Active low,10 kΩ pull-up to 3.3 V
+H19,Common signal reference,Logic and actuator grounds,Ground,Keep motor return current out of controller and preserve cutoff isolation

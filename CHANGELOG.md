@@ -2,6 +2,11 @@
 
 Newest first. [Current decisions](PROJECT.md) · [Full commit history](https://github.com/raphaelcharriez/marc/commits/main/)
 
+## [V9.5](marc/v9.5/README.md) • Retention and order gates
+
+- Added optional P085–087 dummy cassette trial, replacing P058 only for this fit check. Checked nominal overlap and vertical access after disassembly. No live battery approval.
+- Approved Palm Beach Bots as a source and excluded charging equipment from robot costs. Added staged shopping and mock harness lists. Remaining budget and protection are unresolved.
+
 ## [V9.4](marc/v9.4/README.md) • Power study
 
 - Added a shared 5 V proposal, third-store price comparison, editable $400 screen and job 30 replacement gauges. V9.3 mechanical baseline unchanged.
