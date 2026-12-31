@@ -1,5 +1,7 @@
 # Marc • shared project state
 
+[**V8.8 PLA frame trial**](marc/v8/V8.8/README.md) · Prefer printed ribs and local solid layers over extra metal. Dry-fit 00D instead of both 00C strips. Compare floor flex and slip with a dummy before considering load tests.
+
 [**V8.7 removable cradle and split adapter**](marc/v8/V8.7/README.md) · Optional 00C dry fit after Plate 00. Original tub retained. Check floor grip, horn measurements and 6 mm inward slide with a dummy. P13 and P14 are trial patterns. Keep C018 and powered assembly on hold.
 
 [**V8.6 rocker review and seller questions**](marc/v8/V8.6/README.md) · Hold C018 pending mounted horn dimensions, threads and approved case attachment. The saved V8.5 hollow bar differs from Plate 04. V8.6 restores the keyed print geometry and four clamps. Check 00R patterns and 01/02 seat before structural prints. Fit checks only.
