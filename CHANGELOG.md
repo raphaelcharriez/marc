@@ -2,6 +2,11 @@
 
 Newest first. [Current decisions](PROJECT.md) · [Full commit history](https://github.com/raphaelcharriez/marc/commits/main/)
 
+## [V9.4](marc/v9.4/README.md) • Power study
+
+- Added a shared 5 V proposal, third-store price comparison, editable $400 screen and job 30 replacement gauges. V9.3 mechanical baseline unchanged.
+- Nominal envelopes and disassembled lift path checked. Supplier approval, retention, current, protection, wiring and thermal tests outstanding. No live power release.
+
 ## [V9.3](marc/v9.3/README.md) • Consolidated dry build
 
 - New [office ZIP](office/Marc-V93.zip), 23-page bench book, exploded views, signal and power maps, hardware counts and staged shopping list. The numbered queue supersedes separate office packs for this trial. Original files and V9.2 CAD are unchanged.
